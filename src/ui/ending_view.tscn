@@ -1,0 +1,167 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://src/ui/manor_theme.tres" id="1_manor_theme"]
+[ext_resource type="Script" path="res://src/ui/ending_view.gd" id="2_ending_view"]
+[ext_resource type="Texture2D" path="res://src/ui/art/desk.webp" id="3_desk"]
+[ext_resource type="Texture2D" path="res://src/ui/art/folder_done.webp" id="4_folder_done"]
+[ext_resource type="Texture2D" path="res://src/ui/art/divider.png" id="5_divider"]
+
+
+[node name="EndingView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+theme = ExtResource("1_manor_theme")
+visible = false
+script = ExtResource("2_ending_view")
+mouse_filter = 0
+clip_contents = true
+
+[node name="Desk" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+expand_mode = 1
+texture = ExtResource("3_desk")
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+color = Color(0.022, 0.013, 0.01, 0.34)
+
+[node name="Row" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -560.0
+offset_top = -290.0
+offset_right = 560.0
+offset_bottom = 290.0
+alignment = 1
+theme_override_constants/separation = 64
+mouse_filter = 2
+
+[node name="Folder" type="TextureRect" parent="Row"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+custom_minimum_size = Vector2(410, 542)
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+texture = ExtResource("4_folder_done")
+
+[node name="Words" type="VBoxContainer" parent="Row/Folder"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.205
+anchor_top = 0.158
+anchor_right = 0.802
+anchor_bottom = 0.32
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+alignment = 1
+mouse_filter = 2
+
+[node name="CaseName" type="Label" parent="Row/Folder/Words"]
+layout_mode = 2
+mouse_filter = 2
+unique_name_in_owner = true
+horizontal_alignment = 1
+autowrap_mode = 3
+theme_override_constants/line_spacing = -5
+theme_type_variation = &"InkLabel"
+
+[node name="Stamp" type="PanelContainer" parent="Row/Folder"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.72
+anchor_right = 0.5
+anchor_bottom = 0.72
+offset_left = -140.0
+offset_top = -38.0
+offset_right = 140.0
+offset_bottom = 38.0
+mouse_filter = 2
+theme_type_variation = &"StampPanel"
+
+[node name="Text" type="Label" parent="Row/Folder/Stamp"]
+layout_mode = 2
+mouse_filter = 2
+horizontal_alignment = 1
+text = "Đã phá án"
+theme_type_variation = &"StampLabel"
+
+[node name="Card" type="PanelContainer" parent="Row"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(600, 0)
+size_flags_vertical = 4
+theme_type_variation = &"CardPanel"
+
+[node name="Box" type="VBoxContainer" parent="Row/Card"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Row/Card/Box"]
+layout_mode = 2
+mouse_filter = 2
+text = "Vụ án khép lại"
+theme_type_variation = &"InkTitle"
+
+[node name="Rule" type="TextureRect" parent="Row/Card/Box"]
+layout_mode = 2
+mouse_filter = 2
+custom_minimum_size = Vector2(0, 30)
+texture = ExtResource("5_divider")
+stretch_mode = 2
+self_modulate = Color(0.45, 0.17, 0.08, 0.8)
+
+[node name="Lines" type="VBoxContainer" parent="Row/Card/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Gap" type="Control" parent="Row/Card/Box"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 10)
+mouse_filter = 2
+
+[node name="CloseButton" type="Button" parent="Row/Card/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(230, 64)
+text = "Cất hồ sơ"
+size_flags_horizontal = 8

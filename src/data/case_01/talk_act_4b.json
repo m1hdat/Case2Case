@@ -1,0 +1,124 @@
+{
+	"johnson": {
+		"greeting": [["calm", "Nghe nói ông vừa đi mua ria giả. Tôi không dám hỏi để làm gì."], ["P", "Để ướm lên một người đã chết, ông bạn ạ."]],
+		"again": [["uneasy", "Sắp xong chưa, ông Poirot?"]],
+		"topics": [
+			{"id": "answer", "ask": "Tổng đài đã trả lời chưa?", "needs": ["asked_exchange"], "picture": "ev_station_call", "important": true, "lines": [
+				["calm", "Rồi. Phiếu ghi cuộc gọi lúc 17:10 đây. Nhưng nó không như ta tưởng."],
+				["uneasy", "Cuộc ấy không đi từ Gorston Hall. Nó gọi tới Gorston Hall, từ đồn cảnh sát Addlesfield."],
+				["P", "Vậy là lúc 17:10 Simeon Lee không gọi cho ai cả. Có người gọi cho ông ấy."],
+				["uneasy", "Chắc Sugden nhớ nhầm. Mấy hôm nay cậu ấy có được ngủ đâu."],
+				["P", "Có thể lắm, ông bạn. Ông cho tôi giữ tờ giấy này nhé."]
+			], "gives": ["ev_station_call"]},
+			{"id": "report_4b", "ask": "Xin mời mọi người vào phòng khách.", "needs": ["Q3", "Q4", "Q5", "Q6", "Q7"], "important": true, "lines": [
+				["uneasy", "Ông biết là ai rồi sao?"],
+				["P", "Tôi biết từ lúc một cái mặt trong tranh mọc thêm bộ ria."],
+				["calm", "Tôi sẽ bảo Sugden gọi mọi người."],
+				["P", "Phải. Nhất là Sugden."]
+			], "gives": ["report_4b"]}
+		]
+	},
+	"pilar": {
+		"greeting": [["smile", "Ông vào đây! Lydia cho tôi thổi bóng. Ở chỗ tôi không có thứ này."]],
+		"again": [["calm", "Ông đi nhẹ như mèo ấy."]],
+		"topics": [
+			{"id": "balloon", "ask": "Cô thổi một quả cho tôi xem nào.", "not": ["st_pilar_balloon"], "important": true, "lines": [
+				["smile", "Nhìn này, to chưa—"],
+				["N", "Quả bóng chạm vào cành ô rô.", "pop"],
+				["shock", "Ôi! Nổ mất rồi..."],
+				["calm", "Ơ. Cái mẩu này giống hệt thứ tôi nhặt trong phòng ông ngoại. Chỉ khác là cái kia hồng sẫm."],
+				["P", "Mỏng và nhăn như thế này sao?"],
+				["calm", "Đúng thế. Với một cái chốt gỗ nhỏ nữa."],
+				["P", "Suỵt. Cô nói khẽ thôi. Căn nhà này lúc nào cũng có cửa để ngỏ, và có tai sau những cánh cửa ấy."]
+			], "gives": ["st_pilar_balloon"]},
+			{"id": "trap", "ask": "Cô có sao không?", "needs": ["ball_trap"], "lines": [
+				["shock", "Tôi vừa đẩy cửa thì nó rơi xuống! Váy tôi vướng vào cái đinh, nếu không thì trúng đầu tôi rồi."],
+				["P", "Tạ ơn cái đinh, thưa cô. Có người đã đặt quả cầu ở đó, và biết cô sẽ về phòng."],
+				["uneasy", "Nhưng tôi có làm gì đâu!"],
+				["P", "Cô đã nói. Đôi khi thế là đủ."]
+			]}
+		],
+		"press": [
+			{"id": "name", "claim": "st_pilar_family", "accept": ["ob_jennifer"], "needs": ["ev_ball"], "lines": [
+				["P", "Mẹ mắt xanh. Cha mắt xanh. Hai người như thế không thể có một đứa con mắt nâu, thưa cô."],
+				["uneasy", "..."],
+				["calm", "Tôi không phải Pilar. Pilar chết rồi. Xe chúng tôi trúng bom ở Tây Ban Nha. Tôi là Conchita Lopez."],
+				["uneasy", "Tôi cầm hộ chiếu của cô ấy. Tôi nghĩ sang Anh thì sẽ có một ông ngoại giàu, và một mái nhà."],
+				["P", "Rồi cô lại quý ông ấy thật."],
+				["uneasy", "Vâng. Ông ấy làm tôi cười. Lâu lắm rồi chẳng có ai làm được thế."]
+			], "gives": ["st_pilar_name"], "wrong": [
+				["calm", "Tôi là Pilar. Hộ chiếu ghi thế còn gì."]
+			]}
+		]
+	},
+	"lydia": {
+		"greeting": [["smile", "Tôi mang bóng bay với pháo giấy ra. Bữa tiệc Giáng sinh thì chẳng còn, nhưng căn nhà này cần một chút màu."]],
+		"again": [["calm", "Vâng, ông Poirot?"]],
+		"topics": [
+			{"id": "box", "ask": "Bà cất những thứ này ở đâu?", "lines": [
+				["calm", "Trong cái kho ở đầu kia của nhà. Bóng bay, pháo giấy, người tuyết bằng bông. Alfred vẫn thích chúng, như trẻ con."]
+			]}
+		]
+	},
+	"stephen": {
+		"greeting": [["smile", "Cô ấy thổi vỡ ba quả rồi. Tôi được giao việc buộc dây."]],
+		"again": [["calm", "Vâng, thưa ông?"]],
+		"topics": [
+			{"id": "guard", "ask": "Anh đứng canh ở đây à?", "needs": ["ball_trap"], "lines": [
+				["uneasy", "Tôi nghe tiếng rơi thì chạy lên ngay. Kẻ nào làm việc này thì phải bước qua tôi trước đã."]
+			]}
+		]
+	},
+	"sugden": {
+		"greeting": [["calm", "Chào ông. Vụ này kéo dài quá, phải không ạ?"], ["P", "Tôi nghĩ nó sắp xong rồi, thanh tra."]],
+		"again": [["calm", "Vâng, thưa ông?"]],
+		"topics": [
+			{"id": "trap", "ask": "Có người vừa định giết cô Pilar.", "needs": ["ev_ball"], "lines": [
+				["shock", "Quả cầu đá ấy ạ? Chắc là tai nạn thôi, thưa ông."],
+				["P", "Quả cầu đá thì không tự leo lên cánh cửa."],
+				["uneasy", "Vâng... không ạ."]
+			]}
+		]
+	},
+	"harry": {
+		"greeting": [["calm", "Một căn nhà toàn người thừa kế. Ông mà không nhanh thì chúng tôi tự giết nhau mất."]],
+		"again": [["smile", "Ông vẫn đi loanh quanh à?"]],
+		"topics": []
+	},
+	"alfred": {
+		"greeting": [["calm", "Lydia muốn trang trí lại phòng khách. Tôi mừng là cô ấy còn sức."]],
+		"again": [["calm", "Tôi chờ tin ông."]],
+		"topics": []
+	},
+	"george": {
+		"greeting": [["calm", "Ông nói ông sắp kết luận? Tôi mong là một kẻ lang thang nào đó."], ["P", "Tôi e là không được như ý ngài."]],
+		"again": [["angry", "Nhanh lên giúp cho."]],
+		"topics": []
+	},
+	"magdalene": {
+		"greeting": [["calm", "Bóng bay với chẳng bóng bay. Trong khi cả nhà đang bị nghi là giết người."]],
+		"again": [["calm", "Vâng?"]],
+		"topics": []
+	},
+	"david": {
+		"greeting": [["calm", "Tôi vừa ngồi trong phòng mẹ. Nó chỉ còn là một căn phòng thôi, ông ạ."]],
+		"again": [["calm", "Vâng?"]],
+		"topics": []
+	},
+	"hilda": {
+		"greeting": [["calm", "Nói ra rồi, tôi thấy nhẹ hẳn. Cảm ơn ông đã không la mắng tôi."]],
+		"again": [["calm", "Vâng, thưa ông."]],
+		"topics": []
+	},
+	"tressilian": {
+		"greeting": [["calm", "Tôi vẫn rung chiêng đúng giờ, thưa ông. Có thế thì nhà này mới còn ra một cái nhà."]],
+		"again": [["calm", "Thưa ông?"]],
+		"topics": [
+			{"id": "ball", "ask": "Ông có thấy thiếu thứ gì ở cửa trước không?", "needs": ["ball_trap"], "lines": [
+				["uneasy", "Quả cầu đá, thưa ông! Mất một quả rồi. Sáng nay tôi quét bậc cửa, vẫn còn đủ cả hai."],
+				["sad", "Từ hôm ông chủ mất, tôi cứ như đi trong mơ. Có lúc tôi chẳng còn dám tin mắt mình nữa."],
+				["P", "Ông sai rồi, ông Tressilian. Mắt ông tốt hơn ông tưởng nhiều. Cứ tin nó đi."]
+			]}
+		]
+	}
+}

@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://src/levels/materials/twigs.gdshader" id="e1"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/foliage.png" id="e2"]
+
+
+[resource]
+shader = ExtResource("e1")
+shader_parameter/tint = Color(0.8, 0.8, 0.85, 1)
+shader_parameter/sway = 0.03
+shader_parameter/albedo_tex = ExtResource("e2")

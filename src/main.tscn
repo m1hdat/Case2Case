@@ -1,0 +1,334 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/main.gd" id="1_main"]
+[ext_resource type="Theme" path="res://src/ui/manor_theme.tres" id="2_manor_theme"]
+[ext_resource type="Resource" path="res://src/config/control_config.tres" id="3_control_config"]
+[ext_resource type="PackedScene" path="res://src/levels/gorston_hall.tscn" id="4_gorston_hall"]
+[ext_resource type="PackedScene" path="res://src/player/player.tscn" id="5_player"]
+[ext_resource type="Script" path="res://src/case/case_director.gd" id="6_case_director"]
+[ext_resource type="Script" path="res://src/audio/sounds.gd" id="7_sounds"]
+[ext_resource type="Resource" path="res://src/config/sound_mix.tres" id="7_mix"]
+[ext_resource type="Script" path="res://src/audio/ambience.gd" id="8_ambience"]
+[ext_resource type="Shader" path="res://src/ui/film_overlay.gdshader" id="9_film_overlay"]
+[ext_resource type="Script" path="res://src/ui/touch_controls.gd" id="10_touch_controls"]
+[ext_resource type="Script" path="res://src/ui/hotspot_marker.gd" id="11_hotspot_marker"]
+[ext_resource type="PackedScene" path="res://src/ui/hud.tscn" id="12_hud"]
+[ext_resource type="PackedScene" path="res://src/ui/clue_view.tscn" id="13_clue_view"]
+[ext_resource type="PackedScene" path="res://src/ui/dialogue_view.tscn" id="14_dialogue_view"]
+[ext_resource type="PackedScene" path="res://src/ui/notebook_view.tscn" id="15_notebook_view"]
+[ext_resource type="PackedScene" path="res://src/ui/inspector_view.tscn" id="16_inspector_view"]
+[ext_resource type="PackedScene" path="res://src/ui/piece_picker.tscn" id="17_piece_picker"]
+[ext_resource type="PackedScene" path="res://src/ui/suspect_picker.tscn" id="18_suspect_picker"]
+[ext_resource type="PackedScene" path="res://src/ui/story_view.tscn" id="19_story_view"]
+[ext_resource type="Script" path="res://src/ui/note_toasts.gd" id="20_note_toasts"]
+[ext_resource type="PackedScene" path="res://src/ui/title_menu.tscn" id="21_title_menu"]
+[ext_resource type="PackedScene" path="res://src/ui/case_select.tscn" id="22_case_select"]
+[ext_resource type="PackedScene" path="res://src/ui/pause_view.tscn" id="23_pause_view"]
+[ext_resource type="PackedScene" path="res://src/ui/ending_view.tscn" id="24_ending_view"]
+[ext_resource type="Script" path="res://src/flow/film_player.gd" id="25_film_player"]
+[ext_resource type="PackedScene" path="res://src/ui/film_view.tscn" id="26_film_view"]
+[ext_resource type="Script" path="res://src/effects/render_scaler.gd" id="27_render_scaler"]
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 1
+background_color = Color(0, 0, 0, 1)
+ambient_light_source = 1
+reflected_light_source = 1
+tonemap_mode = 2
+tonemap_exposure = 1.45
+tonemap_white = 5.0
+glow_enabled = true
+glow_intensity = 0.7
+glow_bloom = 0.04
+glow_hdr_threshold = 0.95
+fog_enabled = true
+fog_light_color = Color(0.12, 0.09, 0.1, 1)
+fog_light_energy = 0.6
+fog_density = 0.012
+adjustment_enabled = true
+adjustment_contrast = 1.03
+adjustment_saturation = 0.98
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2"]
+shader = ExtResource("9_film_overlay")
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_main")
+theme = ExtResource("2_manor_theme")
+config = ExtResource("3_control_config")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_1")
+
+[node name="GorstonHall" parent="." instance=ExtResource("4_gorston_hall")]
+
+[node name="Player" parent="." instance=ExtResource("5_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.02, 6.6)
+
+[node name="CaseDirector" type="Node3D" parent="."]
+script = ExtResource("6_case_director")
+
+[node name="Sounds" type="Node" parent="."]
+script = ExtResource("7_sounds")
+mix = ExtResource("7_mix")
+
+[node name="Ambience" type="Node" parent="."]
+script = ExtResource("8_ambience")
+outdoor_zones = PackedStringArray("garden")
+wind_levels_db = Dictionary[StringName, float]({&"garden": -10.0, &"nursery": -15.0, &"back_stairs": -18.0, &"store": -19.0, &"west_a": -21.0, &"west_b": -21.0, &"east": -21.0, &"guest_hall": -21.0, &"passage": -21.0, &"landing": -23.0, &"ballroom": -23.0})
+indoor_strays = PackedStringArray("creak_1", "creak_2", "creak_3", "creak_4", "gust_1", "gust_2", "gust_3")
+outdoor_strays = PackedStringArray("owl_1", "owl_2", "gust_2")
+
+[node name="FilmPlayer" type="Node3D" parent="."]
+script = ExtResource("25_film_player")
+
+[node name="RenderScaler" type="Node" parent="." node_paths=PackedStringArray("covers")]
+script = ExtResource("27_render_scaler")
+covers = [NodePath("../UI/Fade"), NodePath("../UI/StoryView"), NodePath("../UI/TitleMenu"), NodePath("../UI/PauseView"), NodePath("../UI/EndingView"), NodePath("../UI/CaseSelect")]
+
+[node name="Overlay" type="CanvasLayer" parent="."]
+layer = 0
+
+[node name="Film" type="ColorRect" parent="Overlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+material = SubResource("ShaderMaterial_2")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="TouchControls" type="Control" parent="UI"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+script = ExtResource("10_touch_controls")
+config = ExtResource("3_control_config")
+
+[node name="HotspotMarker" type="Control" parent="UI"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+theme = ExtResource("2_manor_theme")
+script = ExtResource("11_hotspot_marker")
+
+[node name="Hud" parent="UI" instance=ExtResource("12_hud")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+
+[node name="ClueView" parent="UI" instance=ExtResource("13_clue_view")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="DialogueView" parent="UI" instance=ExtResource("14_dialogue_view")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="NotebookView" parent="UI" instance=ExtResource("15_notebook_view")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="InspectorView" parent="UI" instance=ExtResource("16_inspector_view")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="PiecePicker" parent="UI" instance=ExtResource("17_piece_picker")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="SuspectPicker" parent="UI" instance=ExtResource("18_suspect_picker")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="Fade" type="ColorRect" parent="UI"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="StoryView" parent="UI" instance=ExtResource("19_story_view")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="FilmView" parent="UI" instance=ExtResource("26_film_view")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="Toasts" type="Control" parent="UI"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 14.0
+offset_bottom = 120.0
+mouse_filter = 2
+theme = ExtResource("2_manor_theme")
+script = ExtResource("20_note_toasts")
+
+[node name="TitleMenu" parent="UI" instance=ExtResource("21_title_menu")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="PauseView" parent="UI" instance=ExtResource("23_pause_view")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="EndingView" parent="UI" instance=ExtResource("24_ending_view")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="CaseSelect" parent="UI" instance=ExtResource("22_case_select")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0

@@ -1,0 +1,190 @@
+[
+	{
+		"id": "act_1", "chapter": 1, "title": "Nhà họ Lee", "date": "22/12", "kind": "story", "film": "intro"
+	},
+	{
+		"id": "act_2", "chapter": 2, "title": "Căn phòng khoá trái", "date": "24/12", "clock": ["22:10", "23:45"], "kind": "play", "music": "house_theme",
+		"start": [-0.4, 0.02, 6.6, 180],
+		"props": ["prop_body", "prop_ball_left", "prop_ball_right"],
+		"locked": [
+			{"door": "pilar", "text": "Phòng của Pilar Estravados. Đêm nay tôi chưa có lý do gõ cửa."},
+			{"door": "alfred", "text": "Phòng của Alfred và Lydia. Đêm nay hãy để họ yên."},
+			{"door": "george", "text": "Phòng của George và Magdalene. Cửa khoá."},
+			{"door": "david", "text": "Phòng của David và Hilda. Khuya thế này, tôi không nên gõ cửa."},
+			{"door": "harry", "text": "Phòng của Harry. Khoá. Việc của tôi đêm nay ở đầu kia nhà."},
+			{"door": "stephen", "text": "Phòng của Stephen Farr, người khách từ Nam Phi. Cửa khoá."},
+			{"door": "poirot", "text": "Một phòng khách còn để trống. Cửa khoá."}
+		],
+		"visits": {"simeon": "at_simeon"},
+		"people": [
+			{"person": "johnson", "zone": "hall", "at": [2.7, 0, 3.4], "yaw": -41},
+			{"person": "sugden", "zone": "simeon", "at": [-13.3, 4, 5.2], "yaw": 155},
+			{"person": "doctor", "zone": "simeon", "at": [-9.4, 4, 2.95], "yaw": -72},
+			{"person": "lydia", "zone": "drawing", "at": [1.9, 0, -13.7], "yaw": -10}
+		],
+		"objectives": [
+			{"text": "Nói chuyện với đại tá Johnson ở sảnh", "done": ["st_johnson_door"]},
+			{"text": "Lên phòng Simeon, cuối hành lang bên trái tầng trên", "done": ["at_simeon"]},
+			{"text": "Khám căn phòng", "done": ["ev_furniture", "ev_blood", "ev_window", "ev_safe", "ev_key"]},
+			{"text": "Hỏi bác sĩ và thanh tra Sugden", "done": ["st_doctor", "st_sugden_visit", "st_sugden_diamonds"]},
+			{"text": "Xuống phòng khách, hỏi Lydia đã ở đâu và thấy những gì", "done": ["st_lydia_alibi", "st_lydia_blood"]},
+			{"text": "Mở sổ tay, trả lời các câu hỏi", "done": ["Q1", "Q2", "Q4"]},
+			{"text": "Báo lại với đại tá Johnson", "done": ["report_2"]}
+		],
+		"end": ["report_2"]
+	},
+	{
+		"id": "act_3", "chapter": 3, "title": "Những lời khai", "date": "25/12", "clock": ["17:20", "22:05"], "kind": "play", "picture_music": "story_theme", "music": "inquiry_theme",
+		"pictures": [
+			{"image": "pond", "text": "Trưa Giáng sinh, trời nắng. Từ sân hiên, tôi thấy Pilar đi dạo bên hồ với một người đàn ông cao lớn. Stephen Farr, tôi nghĩ vậy.", "gives": ["ob_pond"]},
+			{"image": "pond_harry", "text": "Rồi người ấy ngửa cổ ra sau mà cười, và quay mặt lại. Đó là Harry. Tôi hiếm khi nhìn nhầm người như thế."},
+			{"image": "evening", "text": "Chiều xuống nhanh. Cả nhà ở lại Gorston Hall theo yêu cầu của cảnh sát. Đã đến lúc hỏi từng người."}
+		],
+		"start": [-0.4, 0.02, 6.6, 180],
+		"props": ["prop_ball_left", "prop_ball_right"],
+		"people": [
+			{"person": "johnson", "zone": "hall", "at": [2.7, 0, 3.4], "yaw": -41},
+			{"person": "sugden", "zone": "hall", "at": [-2.2, 0, -5.4], "yaw": 8},
+			{"person": "harry", "zone": "hall", "at": [-5.6, 0, -1.5], "yaw": 50},
+			{"person": "alfred", "zone": "study", "at": [-10.0, 0, -5.3], "yaw": 82},
+			{"person": "george", "zone": "dining", "at": [-8.9, 0, 3.2], "yaw": 39},
+			{"person": "tressilian", "zone": "pantry", "at": [-10.0, 0, 0.1], "yaw": -118},
+			{"person": "lydia", "zone": "drawing", "at": [1.9, 0, -13.7], "yaw": -10},
+			{"person": "magdalene", "zone": "drawing", "at": [-0.4, 0, -8.7], "yaw": 40},
+			{"person": "pilar", "zone": "drawing", "at": [2.9, 0, -11.0], "yaw": -30},
+			{"person": "david", "zone": "music", "at": [10.3, 0, -9.7], "yaw": -112},
+			{"person": "hilda", "zone": "music", "at": [7.5, 0, -10.0], "yaw": -142},
+			{"person": "stephen", "zone": "ballroom", "at": [16.1, 0, 3.7], "yaw": -104},
+			{"person": "horbury", "zone": "servants", "at": [-8.95, 0, -8.75], "yaw": 65}
+		],
+		"locked": [{"door": "poirot", "text": "Một phòng khách còn để trống. Cửa khoá."}],
+		"objectives": [
+			{"text": "Xem giấy của tổng đài, chỗ đại tá Johnson", "done": ["ev_exchange"]},
+			{"text": "Hỏi người nhà họ Lee: lúc 21:15 đêm ấy họ ở đâu", "done": ["st_alfred_alibi", "st_lydia_scream", "st_george_call", "st_magdalene_call", "st_david_piano", "st_hilda_alibi", "st_harry_alibi", "st_pilar_alibi"]},
+			{"text": "Hỏi Stephen Farr, bên máy hát trong phòng khiêu vũ", "done": ["st_stephen_alibi"]},
+			{"text": "Hỏi người làm: Tressilian ở buồng quản gia, Horbury ở phòng gia nhân", "done": ["st_tressilian_visit", "st_horbury_cinema"]},
+			{"text": "Horbury hay nghe lỏm. Hỏi xem anh ta đã nghe được gì", "done": ["st_horbury_call"]},
+			{"text": "Tổng đài chỉ ghi một cuộc gọi. Chất vấn George và Magdalene", "done": ["st_george_truth", "st_magdalene_truth"]},
+			{"text": "Magdalene có vẻ biết thêm gì đó. Hỏi bà ta", "done": ["st_magdalene_pickup"]},
+			{"text": "Hỏi Pilar về vật cô nhặt được", "done": ["st_pilar_pickup"]},
+			{"text": "Đòi Sugden vật ông ta đã giữ", "done": ["ev_fake"]},
+			{"text": "Lên phòng Simeon, tìm xem mẩu cao su hồng từ đâu ra", "done": ["ev_sponge"]},
+			{"text": "Ra sân hiên, xem các tiểu cảnh của Lydia", "done": ["ev_pebbles"]},
+			{"text": "Cho đại tá Johnson xem thứ tôi tìm được", "done": ["report_3"]}
+		],
+		"end": ["report_3"]
+	},
+	{
+		"id": "act_4a", "chapter": 4, "title": "Ba bức tượng", "date": "26/12", "clock": ["17:05", "22:20"], "kind": "play", "picture_music": "story_theme", "music": "house_theme",
+		"pictures": [
+			{"image": "telegram", "text": "26/12. Nhiều người trong nhà vẫn giữ lại một điều gì đó. Tôi nhờ đại tá đánh điện sang Nam Phi."}
+		],
+		"start": [-0.4, 0.02, 6.6, 180],
+		"props": ["prop_name_card", "prop_ball_left", "prop_ball_right"],
+		"people": [
+			{"person": "johnson", "zone": "hall", "at": [2.7, 0, 3.4], "yaw": -41},
+			{"person": "harry", "zone": "hall", "at": [-5.6, 0, -1.5], "yaw": 50},
+			{"person": "tressilian", "zone": "hall", "at": [-2.2, 0, -5.6], "yaw": 8},
+			{"person": "alfred", "zone": "study", "at": [-10.0, 0, -5.3], "yaw": 82},
+			{"person": "lydia", "zone": "drawing", "at": [1.9, 0, -13.7], "yaw": -10},
+			{"person": "george", "zone": "dining", "at": [-8.9, 0, 3.2], "yaw": 39},
+			{"person": "magdalene", "zone": "dining", "at": [-8.8, 0, 7.0], "yaw": 140},
+			{"person": "pilar", "zone": "passage", "at": [-5.9, 0, -9.9], "yaw": -52},
+			{"person": "stephen", "zone": "music", "at": [11.6, 0, -12.6], "yaw": -84},
+			{"person": "david", "zone": "music", "at": [10.3, 0, -9.7], "yaw": -112},
+			{"person": "hilda", "zone": "music", "at": [7.5, 0, -10.0], "yaw": -142},
+			{"person": "sugden", "zone": "east", "at": [14.4, 4, -6.0], "yaw": -70, "not": ["test_ready"]},
+			{"person": "sugden", "zone": "west_b", "at": [-12.1, 4, 1.0], "yaw": 160, "needs": ["ev_scream_test"]}
+		],
+		"locked": [{"door": "pilar", "text": "Sugden đang ở trong đó, vểnh tai nghe. Tôi phải sang phòng Simeon.", "needs": ["test_ready"], "not": ["ev_scream_test"]}],
+		"objectives": [
+			{"text": "Đọc điện tín từ Nam Phi, chỗ đại tá Johnson", "done": ["ev_telegram"]},
+			{"text": "Nhờ đại tá hỏi tổng đài về cuộc gọi lúc 17:10", "done": ["asked_exchange"]},
+			{"text": "Xem các bức chân dung ở hành lang cửa vườn", "done": ["ev_portrait", "ob_jennifer"]},
+			{"text": "Chất vấn Stephen: anh ta là ai, và đến đây vì sao", "done": ["st_stephen_grant", "st_stephen_truth"]},
+			{"text": "Hỏi Stephen đã thấy gì trên hành lang", "done": ["st_stephen_three"]},
+			{"text": "Nhờ Sugden thử tiếng thét, ở cửa phòng Pilar", "done": ["test_ready"]},
+			{"text": "Vào phòng Simeon và hét một tiếng", "done": ["ev_scream_test"]},
+			{"text": "Chất vấn Pilar: cô ở đâu lúc 21:15?", "done": ["st_pilar_truth"]},
+			{"text": "Có một người phụ nữ trước cửa phòng Simeon. Chất vấn người ấy", "done": ["st_hilda_truth"]},
+			{"text": "Nói lại với đại tá Johnson", "done": ["report_4a"]}
+		],
+		"end": ["report_4a"]
+	},
+	{
+		"id": "act_4b", "chapter": 4, "title": "Quả bóng bay", "date": "27/12", "clock": ["16:40", "20:10"], "kind": "play", "picture_music": "story_theme", "music": "inquiry_theme",
+		"pictures": [
+			{"image": "village", "text": "27/12. Làng nằm ngay dưới chân dốc, đi bộ năm phút. Tôi xuống đó mua một bộ ria giả. Người bán hàng nhìn bộ ria thật của tôi, rồi không hỏi gì.", "gives": ["has_moustache"]}
+		],
+		"start": [-0.4, 0.02, 6.6, 180],
+		"props": ["prop_name_card", "prop_balloons", "prop_ball_left", "prop_ball_right"],
+		"props_after": {"ball_trap": ["prop_ball_fallen"]},
+		"props_gone": {"ball_trap": ["prop_ball_left"]},
+		"events": [
+			{"needs": ["st_pilar_balloon"], "gives": ["ball_trap"], "fade": true, "lines": [
+				["N", "Pilar và Stephen còn đuổi theo mấy quả bóng bay thêm gần một giờ nữa. Rồi cô về phòng mình.", ""],
+				["N", "Tôi ngồi lại bên lò sưởi, với một mẩu cao su trong tay.", ""],
+				["N", "Trên gác, có thứ gì rất nặng vừa rơi xuống.", "thud"]
+			]}
+		],
+		"people": [
+			{"person": "johnson", "zone": "hall", "at": [2.7, 0, 3.4], "yaw": -41},
+			{"person": "harry", "zone": "hall", "at": [-5.6, 0, -1.5], "yaw": 50},
+			{"person": "tressilian", "zone": "dining", "at": [-8.8, 0, 7.0], "yaw": 140},
+			{"person": "alfred", "zone": "study", "at": [-10.0, 0, -5.3], "yaw": 82},
+			{"person": "george", "zone": "dining", "at": [-8.9, 0, 3.2], "yaw": 39},
+			{"person": "magdalene", "zone": "drawing", "at": [-0.4, 0, -8.7], "yaw": 40},
+			{"person": "lydia", "zone": "drawing", "at": [4.5, 0, -10.6], "yaw": -62},
+			{"person": "david", "zone": "music", "at": [10.3, 0, -9.7], "yaw": -112},
+			{"person": "hilda", "zone": "music", "at": [7.5, 0, -10.0], "yaw": -142},
+			{"person": "stephen", "zone": "east", "at": [14.2, 4, -6.0], "yaw": -70, "needs": ["ball_trap"]},
+			{"person": "stephen", "zone": "drawing", "at": [1.5, 0, -12.6], "yaw": -8},
+			{"person": "pilar", "zone": "pilar", "at": [18.3, 4, -5.1], "yaw": -96, "needs": ["ball_trap"]},
+			{"person": "pilar", "zone": "drawing", "at": [2.9, 0, -11.0], "yaw": -30},
+			{"person": "sugden", "zone": "hall", "at": [-2.2, 0, -5.4], "yaw": 8}
+		],
+		"objectives": [
+			{"text": "Đọc phiếu của tổng đài, chỗ đại tá Johnson", "done": ["ev_station_call"]},
+			{"text": "Ướm bộ ria giả lên chân dung Simeon ở hành lang cửa vườn", "done": ["ev_moustache"]},
+			{"text": "Vào phòng khách, xem Pilar đang làm gì với đống bóng bay", "done": ["st_pilar_balloon"]},
+			{"text": "Có tiếng động lớn trên gác! Lên phòng Pilar, đầu kia của nhà", "done": ["ev_ball"]},
+			{"text": "Hỏi Pilar cô thật sự là ai", "done": ["st_pilar_name"]},
+			{"text": "Mở sổ tay, trả lời hết các câu hỏi", "done": ["Q7", "Q6", "Q3", "Q5"]},
+			{"text": "Nhờ đại tá Johnson mời mọi người vào phòng khách", "done": ["report_4b"]}
+		],
+		"end": ["report_4b"]
+	},
+	{
+		"id": "act_5", "chapter": 5, "title": "Mọi người có mặt", "date": "27/12", "clock": ["20:30", "21:15"], "kind": "finale", "music": "finale_theme",
+		"start": [-2.9, 0.02, -11.3, 270],
+		"props": ["prop_name_card", "prop_balloons", "prop_ball_right"],
+		"people": [
+			{"person": "johnson", "zone": "drawing", "at": [-0.3, 0, -13.6], "yaw": -50},
+			{"person": "alfred", "zone": "drawing", "at": [1.9, 0, -12.4], "yaw": -78},
+			{"person": "lydia", "zone": "drawing", "at": [2.0, 0, -13.4], "yaw": -70},
+			{"person": "hilda", "zone": "drawing", "at": [2.3, 0, -11.4], "yaw": -88},
+			{"person": "david", "zone": "drawing", "at": [3.1, 0, -11.9], "yaw": -86},
+			{"person": "george", "zone": "drawing", "at": [2.2, 0, -10.0], "yaw": -104},
+			{"person": "magdalene", "zone": "drawing", "at": [3.1, 0, -10.5], "yaw": -98},
+			{"person": "harry", "zone": "drawing", "at": [1.2, 0, -9.0], "yaw": -120},
+			{"person": "stephen", "zone": "drawing", "at": [3.8, 0, -9.4], "yaw": -110},
+			{"person": "pilar", "zone": "drawing", "at": [4.4, 0, -10.4], "yaw": -100},
+			{"person": "tressilian", "zone": "drawing", "at": [4.6, 0, -11.7], "yaw": -90},
+			{"person": "horbury", "zone": "drawing", "at": [1.2, 0, -13.9], "yaw": -58},
+			{"person": "sugden", "zone": "drawing", "at": [-0.6, 0, -8.6], "yaw": -140}
+		],
+		"objectives": [{"text": "Vạch mặt hung thủ", "done": ["case_closed"]}],
+		"end": ["case_closed"]
+	},
+	{
+		"id": "act_6", "chapter": 5, "label": "Đoạn kết", "title": "Mỗi người một ngả", "date": "28/12", "kind": "story", "picture_music": "epilogue_theme",
+		"pictures": [
+			{"image": "conchita", "text": "Lydia vẫn gọi cô là Pilar. Conchita sẽ cưới Stephen, và hai người sẽ về Nam Phi. Cô xin được quay lại đây, vào một mùa Giáng sinh tử tế hơn."},
+			{"image": "brothers", "text": "Harry đi Hawaii. Trước khi lên đường, anh xin lỗi Alfred, có hơi ngượng. David từ chối mang theo bất cứ thứ gì của ngôi nhà. Anh nói mình thấy nhẹ nhõm."},
+			{"image": "terrace", "text": "Còn mười một phút của George? Lydia biết từ đầu: đêm ấy ông lục bàn giấy của Alfred. George vẫn một mực chối."},
+			{"image": "terrace", "text": "Alfred và Lydia sẽ bán Gorston Hall. Bên bồn đá, Lydia bắt đầu một khu vườn mới. Một vườn địa đàng, bà nói, và lần này không có rắn."},
+			{"image": "johnson", "text": "Người ta vét hồ, và vớt lên một con dao cạo với một cái lọ còn vương máu. Đại tá Johnson nhìn vào lò sưởi rất lâu. Một cảnh sát, ông lẩm bẩm."},
+			{"image": "johnson", "text": "Tôi nâng ly với ông. Và thầm nhớ hệ thống sưởi trung tâm ở nhà mình."}
+		]
+	}
+]

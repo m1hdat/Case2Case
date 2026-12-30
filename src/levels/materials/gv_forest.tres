@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://src/levels/materials/forest.gdshader" id="e1"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/forest.png" id="e2"]
+
+
+[resource]
+shader = ExtResource("e1")
+shader_parameter/forest_tex = ExtResource("e2")

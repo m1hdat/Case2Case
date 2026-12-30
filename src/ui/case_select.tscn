@@ -1,0 +1,241 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://src/ui/manor_theme.tres" id="1_manor_theme"]
+[ext_resource type="Script" path="res://src/ui/case_select.gd" id="2_case_select"]
+[ext_resource type="Texture2D" path="res://src/ui/art/desk.webp" id="3_desk"]
+[ext_resource type="Texture2D" path="res://src/ui/icons/back.svg" id="4_back"]
+
+
+[node name="CaseSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+theme = ExtResource("1_manor_theme")
+visible = false
+script = ExtResource("2_case_select")
+mouse_filter = 0
+clip_contents = true
+
+[node name="Desk" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+expand_mode = 1
+texture = ExtResource("3_desk")
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+color = Color(0.022, 0.013, 0.01, 0.0)
+
+[node name="Heading" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = 2.0
+offset_right = 0.0
+offset_bottom = 58.0
+mouse_filter = 2
+horizontal_alignment = 1
+theme_override_colors/font_outline_color = Color(0.022, 0.013, 0.01, 0.8)
+theme_override_constants/outline_size = 10
+text = "Hồ sơ vụ án"
+theme_type_variation = &"TitleLabel"
+
+[node name="Folders" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+
+[node name="Sheet" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -830.0
+offset_top = 26.0
+offset_right = -34.0
+offset_bottom = -22.0
+theme_type_variation = &"CardPanel"
+visible = false
+
+[node name="Box" type="VBoxContainer" parent="Sheet"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="CaseName" type="Label" parent="Sheet/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"InkTitle"
+
+[node name="CasePlace" type="Label" parent="Sheet/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"InkSmall"
+
+[node name="Scroll" type="ScrollContainer" parent="Sheet/Box"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+scroll_deadzone = 14
+
+[node name="Chapters" type="VBoxContainer" parent="Sheet/Box/Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="Row" type="HBoxContainer" parent="Sheet/Box"]
+layout_mode = 2
+alignment = 2
+theme_override_constants/separation = 14
+
+[node name="RestartButton" type="Button" parent="Sheet/Box/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 60)
+text = "Điều tra lại từ đầu"
+theme_type_variation = &"InkButton"
+
+[node name="PlayButton" type="Button" parent="Sheet/Box/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(230, 62)
+text = "Tiếp tục"
+
+[node name="BackButton" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 28.0
+offset_top = 18.0
+offset_right = 100.0
+offset_bottom = 90.0
+custom_minimum_size = Vector2(72, 72)
+text = ""
+icon = ExtResource("4_back")
+expand_icon = true
+icon_alignment = 1
+theme_type_variation = &"IconButton"
+
+[node name="Confirm" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+visible = false
+mouse_filter = 0
+
+[node name="Dark" type="ColorRect" parent="Confirm"]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+color = Color(0.022, 0.013, 0.01, 0.62)
+
+[node name="Panel" type="PanelContainer" parent="Confirm"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -350.0
+offset_top = -140.0
+offset_right = 350.0
+offset_bottom = 140.0
+theme_type_variation = &"CardPanel"
+
+[node name="Box" type="VBoxContainer" parent="Confirm/Panel"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 22
+
+[node name="Question" type="Label" parent="Confirm/Panel/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+autowrap_mode = 3
+horizontal_alignment = 1
+theme_type_variation = &"InkLabel"
+
+[node name="Row" type="HBoxContainer" parent="Confirm/Panel/Box"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 18
+
+[node name="NoButton" type="Button" parent="Confirm/Panel/Box/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(170, 62)
+text = "Thôi"
+theme_type_variation = &"InkButton"
+
+[node name="YesButton" type="Button" parent="Confirm/Panel/Box/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(210, 62)
+text = "Đồng ý"

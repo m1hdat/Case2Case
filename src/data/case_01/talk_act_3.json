@@ -1,0 +1,312 @@
+{
+	"johnson": {
+		"greeting": [
+			["calm", "Chào ông Poirot. Tổng đài vừa gửi giấy tới. Ông sẽ thích cho xem."]
+		],
+		"again": [["calm", "Thế nào rồi, ông bạn?"]],
+		"topics": [
+			{"id": "exchange", "ask": "Giấy của tổng đài viết gì?", "picture": "ev_exchange", "important": true, "lines": [
+				["calm", "Từ sau bữa tối cho tới lúc gọi cảnh sát, chỉ có đúng một cuộc. Đi Westeringham, lúc 20:59, dứt lúc 21:04."],
+				["calm", "Westeringham là khu bầu cử của George Lee."],
+				["P", "Một cuộc gọi. Để xem có mấy người nhận là mình đã gọi."]
+			], "gives": ["ev_exchange"]},
+			{"id": "advice", "ask": "Tôi nên hỏi họ điều gì?", "lines": [
+				["calm", "Hỏi họ ở đâu lúc 21:15, dĩ nhiên rồi. Và tiếng thét nghe ra sao."],
+				["calm", "Cả vụ kim cương nữa. Tôi muốn biết có ai nghe ông cụ nói là bị mất không."]
+			]},
+			{"id": "report_3", "ask": "Tôi có thứ này cho ông xem.", "needs": ["st_george_truth", "st_magdalene_truth", "ev_sponge", "ev_pebbles", "st_horbury_cinema", "st_horbury_call"], "important": true, "lines": [
+				["uneasy", "Trời đất! Kim cương! Nằm trong một chậu sỏi ngoài hiên?"],
+				["P", "Nếu là trộm, hắn đã mang chúng đi. Kẻ này chỉ cần chúng biến mất."],
+				["calm", "Nghĩa là có người muốn ta tin đây là một vụ trộm."],
+				["P", "Phải. Và tôi có một mẩu cao su mà tôi không tin."],
+				["smile", "Mai ta tính tiếp. Đêm nay ông phải uống với tôi một ly."]
+			], "gives": ["report_3"]}
+		]
+	},
+	"alfred": {
+		"greeting": [
+			["sad", "Ông Poirot. Xin ông cứ hỏi. Tôi muốn việc này sáng tỏ, dù có thế nào."]
+		],
+		"again": [["sad", "Tôi vẫn ở đây, thưa ông."]],
+		"topics": [
+			{"id": "alibi", "ask": "Đêm ấy, lúc 21:15, ông ở đâu?", "lines": [
+				["calm", "Trong phòng ăn, với Harry. Chúng tôi... đang cãi nhau."],
+				["sad", "Rồi trên đầu đổ ầm một cái. Phòng cha tôi ở ngay phía trên."]
+			], "gives": ["st_alfred_alibi"]},
+			{"id": "scream", "ask": "Tiếng thét nghe thế nào?", "lines": [
+				["sad", "Như tiếng một người hấp hối, đau đớn lắm. Tôi vẫn còn nghe thấy nó."]
+			], "gives": ["st_alfred_scream"]},
+			{"id": "diamonds", "ask": "Cha ông có nói bị mất kim cương không?", "lines": [
+				["calm", "Mất ư? Không. Cha quý chúng lắm, hay lấy ra ngắm. Nếu mất thì ông đã nói với tôi."]
+			], "gives": ["st_alfred_diamonds"]},
+			{"id": "afternoon", "ask": "Chiều hôm ấy đã xảy ra chuyện gì?", "lines": [
+				["calm", "Ba rưỡi, cha gọi cả nhà lên. Ông đang nói điện thoại với luật sư, về chuyện đổi di chúc."],
+				["sad", "Ông để chúng tôi nghe hết, rồi mắng từng người. Cả mẹ tôi, người đã khuất, ông cũng không tha."],
+				["angry", "Ông còn khoe ngoài kia ông có những đứa con khá hơn chúng tôi nhiều."],
+				["P", "Những đứa con ngoài giá thú?"],
+				["sad", "Ông thích nói thế để chọc tức chúng tôi. Rồi ông bảo tối đó không ai phải lên nữa."]
+			], "gives": ["st_alfred_family"]}
+		]
+	},
+	"lydia": {
+		"greeting": [["calm", "Ông lại đến. Chắc là để hỏi về tiếng thét."]],
+		"again": [["calm", "Vâng, ông Poirot?"]],
+		"topics": [
+			{"id": "scream", "ask": "Tiếng thét nghe thế nào, thưa bà?", "lines": [
+				["uneasy", "Như một linh hồn dưới địa ngục."],
+				["calm", "Tôi vốn không tin có địa ngục. Cho tới đêm ấy."]
+			], "gives": ["st_lydia_scream"]},
+			{"id": "diamonds", "ask": "Bà có nghe nói mất kim cương không?", "lines": [
+				["smile", "Ông cụ mà mất một cái cúc áo thì cả nhà đã phải bò ra tìm. Không, tôi chẳng nghe gì cả."]
+			], "gives": ["st_lydia_diamonds"]},
+			{"id": "troughs", "ask": "Mấy khu vườn nhỏ ngoài hiên là của bà?", "lines": [
+				["smile", "Trò tiêu khiển của tôi. Có sa mạc, có Bắc Cực, có cả vườn Nhật."],
+				["calm", "Cái Biển Chết thì chưa xong, ông đừng nhìn vội nhé. Nó ở tận đầu kia sân hiên."],
+				["P", "Bà vừa cấm tôi nhìn. Bây giờ thì tôi phải nhìn thôi."]
+			]}
+		]
+	},
+	"george": {
+		"greeting": [
+			["calm", "George Lee, nghị sĩ Quốc hội. Tôi trông đợi một cuộc điều tra kín đáo."],
+			["P", "Kín đáo là nghề của tôi, thưa ngài."]
+		],
+		"again": [["calm", "Tôi bận lắm, xin ông nói ngắn thôi."]],
+		"topics": [
+			{"id": "alibi", "ask": "Lúc 21:15 ngài ở đâu?", "lines": [
+				["calm", "Trong phòng làm việc, gọi đường dài về Westeringham. Việc công."],
+				["uneasy", "Tôi vừa nói xong, tay còn cầm ống nghe, thì có tiếng đổ vỡ. Thật kinh khủng."]
+			], "gives": ["st_george_call"]},
+			{"id": "scream", "ask": "Còn tiếng thét?", "lines": [
+				["angry", "Tôi lạnh cả sống lưng. Rõ ràng là có thằng điên nào trốn viện rồi lọt vào đây!"],
+				["P", "Một thằng điên biết khoá cửa rất khéo, thưa ngài."]
+			]},
+			{"id": "diamonds", "ask": "Ngài có biết chuyện mất kim cương?", "lines": [
+				["angry", "Mười nghìn bảng? Tôi vẫn bảo cha để trong phòng là dại! Mà mất hồi nào? Chẳng ai nói với tôi một lời."]
+			], "gives": ["st_george_diamonds"]}
+		],
+		"press": [
+			{"id": "call", "claim": "st_george_call", "accept": ["ev_exchange"], "lines": [
+				["P", "Cuộc gọi của ngài dứt lúc 21:04. Tiếng đổ vỡ là lúc 21:15."],
+				["uneasy", "À... thế à? Vậy chắc là tôi đang cân nhắc có nên gọi thêm một cuộc nữa không. Gọi đường dài tốn lắm."],
+				["P", "Ngài cân nhắc suốt mười một phút?"],
+				["angry", "Ông dám nghi ngờ lời một nghị sĩ à? Tôi sẽ đưa lối tra hỏi này ra trước Nghị viện!"],
+				["P", "Vâng, thưa ngài. Còn tôi thì ghi vào sổ: mười một phút, chưa có lời giải thích."]
+			], "gives": ["st_george_truth"], "wrong": [
+				["angry", "Cái đó thì dính dáng gì đến cuộc gọi của tôi? Ông làm mất thì giờ của tôi quá."]
+			]}
+		]
+	},
+	"magdalene": {
+		"greeting": [
+			["uneasy", "Ôi, ông Poirot! Cả đêm tôi không chợp mắt. Trông tôi chắc tệ lắm."],
+			["P", "Bà trông như một bức tranh, thưa bà. Một bức tranh đang lo lắng."]
+		],
+		"again": [["calm", "Ông lại muốn hỏi tôi sao?"]],
+		"topics": [
+			{"id": "alibi", "ask": "Bà ở đâu lúc 21:15?", "lines": [
+				["calm", "Ở phòng khách, tôi nghĩ vậy."],
+				["P", "Bà nghĩ vậy?"],
+				["uneasy", "À không, tôi ngốc quá. Tôi đang gọi điện về Westeringham, trong phòng làm việc. Có một mình tôi thôi."],
+				["uneasy", "Rồi nghe tiếng động kinh khủng ấy. Tôi suýt đánh rơi ống nghe."]
+			], "gives": ["st_magdalene_call"]},
+			{"id": "diamonds", "ask": "Bà có nghe nói mất kim cương không?", "lines": [
+				["uneasy", "Kim cương? Kim cương thật ư? Trời ơi. Không, bố chồng tôi chưa từng hé răng, nói gì đến chuyện mất."]
+			], "gives": ["st_magdalene_diamonds"]},
+			{"id": "pickup", "ask": "Bà có để ý thấy điều gì lạ không?", "needs": ["st_magdalene_truth"], "important": true, "lines": [
+				["calm", "À, có! Lúc cả nhà ùa vào phòng, Pilar cúi xuống chộp thứ gì đó dưới sàn. Nhỏ xíu thôi."],
+				["calm", "Tôi không nhìn lầm được. Đêm ấy có mỗi cô ta mặc váy trắng. Rồi ông thanh tra bắt cô ta đưa lại."],
+				["P", "Lạ nhỉ. Thanh tra không hề kể với tôi chuyện ấy."]
+			], "gives": ["st_magdalene_pickup"]}
+		],
+		"press": [
+			{"id": "call", "claim": "st_magdalene_call", "needs": ["ev_exchange"], "accept": ["ev_exchange", "st_george_call", "st_george_truth"], "lines": [
+				["P", "Cả buổi tối chỉ có một cuộc gọi đi Westeringham, thưa bà. Và người gọi là chồng bà."],
+				["angry", "Các ông đi dò cả điện thoại à?"],
+				["uneasy", "Thôi được. Tôi định gọi cho một người bạn. Một người đàn ông. Nhưng George đang dùng máy."],
+				["uneasy", "Tôi nấp ở chỗ treo áo dưới gầm cầu thang mà chờ. Tôi canh cửa phòng làm việc suốt, anh ấy có chịu ra đâu."],
+				["uneasy", "Ông đừng nói với George nhé? Tôi còn nợ nần nữa."],
+				["P", "Tôi đi tìm kẻ giết người, thưa bà. Còn trái tim của bà thì tôi không điều tra."]
+			], "gives": ["st_magdalene_truth"], "wrong": [
+				["calm", "Tôi không hiểu, thưa ông. Cái đó thì liên quan gì đến tôi?"]
+			]}
+		]
+	},
+	"david": {
+		"greeting": [["calm", "Ông cứ hỏi. Tôi bình tĩnh lắm. Lạ thật, phải không?"]],
+		"again": [["calm", "Vâng?"]],
+		"topics": [
+			{"id": "alibi", "ask": "Anh ở đâu lúc 21:15?", "lines": [
+				["calm", "Ở đây, ngồi chơi đàn. Khúc nhạc tang lễ của Handel. Hilda ngồi cạnh tôi suốt."],
+				["P", "Nhạc tang lễ, vào đêm Giáng sinh?"],
+				["sad", "Tôi nghĩ đến mẹ tôi."]
+			], "gives": ["st_david_piano"]},
+			{"id": "scream", "ask": "Tiếng thét nghe thế nào?", "lines": [
+				["uneasy", "Như một linh hồn bị đày dưới địa ngục."],
+				["calm", "Cha tôi thì còn có thể ở đâu được nữa?"]
+			], "gives": ["st_david_scream"]},
+			{"id": "father", "ask": "Anh không yêu quý cha mình.", "lines": [
+				["sad", "Ông ấy giết mẹ tôi, thưa ông. Không phải bằng dao. Bằng nhiều năm trời."],
+				["calm", "Vậy mà từ đêm ấy tôi lại thấy nhẹ người. Ông muốn nghĩ sao thì nghĩ."]
+			]}
+		]
+	},
+	"hilda": {
+		"greeting": [["calm", "Chào ông. Xin ông nhẹ nhàng với David một chút. Anh ấy đã khổ nhiều rồi."]],
+		"again": [["calm", "Tôi nghe đây, thưa ông."]],
+		"topics": [
+			{"id": "alibi", "ask": "Còn bà, lúc 21:15?", "lines": [
+				["uneasy", "Tôi ngồi đây, nghe chồng tôi chơi đàn. Cho tới khi có tiếng đổ vỡ."],
+				["P", "Bà ấy nhìn sang chồng trước khi trả lời. Tôi sẽ nhớ điều đó.", "thought"]
+			], "gives": ["st_hilda_alibi"]},
+			{"id": "scream", "ask": "Tiếng thét nghe thế nào?", "lines": [
+				["sad", "Như một thứ không có linh hồn. Nó giống tiếng thú hơn là tiếng người."]
+			], "gives": ["st_hilda_scream"]},
+			{"id": "simeon", "ask": "Bà nghĩ gì về ông cụ?", "lines": [
+				["calm", "Một người bất hạnh, và muốn ai cũng bất hạnh như mình."],
+				["uneasy", "Chiều hôm ấy tôi nán lại sau cùng. Tôi bảo ông là tôi sợ. Không phải sợ ông, mà sợ cho ông."]
+			]}
+		]
+	},
+	"harry": {
+		"greeting": [
+			["smile", "Ông Poirot! Đứa con hoang đàng trở về, thế là người ta mổ con bê béo. Chỉ có điều lần này họ mổ nhầm ông già."]
+		],
+		"again": [["smile", "Lại là ông à? Mời ông sưởi ấm."]],
+		"topics": [
+			{"id": "alibi", "ask": "Anh ở đâu lúc 21:15?", "lines": [
+				["calm", "Trong phòng ăn, cãi nhau với ông anh quý hoá. Alfred không chịu nổi chuyện tôi về ở hẳn."],
+				["calm", "Rồi trên đầu đổ ầm ầm. Chúng tôi quên luôn chuyện cãi nhau."]
+			], "gives": ["st_harry_alibi"]},
+			{"id": "scream", "ask": "Tiếng thét nghe thế nào?", "lines": [
+				["calm", "Ông đã nghe người ta chọc tiết lợn bao giờ chưa? Y như thế."]
+			], "gives": ["st_harry_scream"]},
+			{"id": "pond", "ask": "Trưa Giáng sinh, người đi với Pilar bên hồ là anh à?", "lines": [
+				["smile", "Cậu cháu tôi đi dạo thôi. Ông nhầm tôi với anh chàng Farr à? Anh ta đẹp trai đấy, tôi không giận đâu."],
+				["P", "Anh ta ngửa hẳn cổ ra sau mà cười, rồi lấy ngón tay quệt dọc quai hàm.", "thought"]
+			], "gives": ["ob_harry"]}
+		]
+	},
+	"stephen": {
+		"greeting": [["calm", "Chào ông. Tôi chỉ đang xem tranh thôi."]],
+		"again": [["calm", "Vâng, thưa ông?"]],
+		"topics": [
+			{"id": "who", "ask": "Anh đến Gorston Hall vì sao?", "lines": [
+				["smile", "Cha tôi là Ebenezer Farr, ngày xưa làm ăn với ông Lee ở Nam Phi. Tôi là con trai duy nhất."],
+				["calm", "Tôi sang Anh chơi, ghé thăm một chút. Ông ấy giữ tôi lại ăn Giáng sinh."]
+			], "gives": ["st_stephen_name"]},
+			{"id": "alibi", "ask": "Anh ở đâu lúc 21:15?", "lines": [
+				["calm", "Trong phòng khiêu vũ, bật máy hát một mình. Nhạc to lắm, dưới phòng gia nhân ai cũng nghe thấy."],
+				["P", "Anh ta vừa nghĩ vừa vuốt dọc quai hàm. Cử chỉ ấy tôi đã thấy ở đâu rồi?", "thought"]
+			], "gives": ["st_stephen_alibi", "ob_stephen"]},
+			{"id": "door", "ask": "Anh là người phá cửa?", "lines": [
+				["calm", "Tôi với Harry. Cái ghế dài gỗ sồi nặng khủng khiếp, mà cái cửa còn lì hơn."]
+			]}
+		]
+	},
+	"pilar": {
+		"greeting": [
+			["calm", "Ông cũng là người nước ngoài. Ở đây họ nhìn chúng ta như nhìn khỉ trong chuồng."],
+			["P", "Tôi quen rồi, thưa cô. Và khỉ thì nhìn thấy được nhiều thứ lắm."]
+		],
+		"again": [["calm", "Ông muốn gì nữa?"]],
+		"topics": [
+			{"id": "who", "ask": "Cô mới đến đây lần đầu?", "lines": [
+				["calm", "Lần đầu. Mẹ tôi là Jennifer Lee, bà bỏ nhà theo cha tôi sang Tây Ban Nha. Mẹ mất rồi, cha tôi cũng vậy."]
+			], "gives": ["st_pilar_family"]},
+			{"id": "alibi", "ask": "Cô ở đâu lúc 21:15?", "lines": [
+				["calm", "Trong phòng tôi, đầu kia của nhà. Tôi nghe tiếng thét, thế là chạy tới."]
+			], "gives": ["st_pilar_alibi"]},
+			{"id": "grandfather", "ask": "Cô có quý ông ngoại không?", "lines": [
+				["smile", "Có chứ. Ông xấu tính, nhưng vui. Hồi trẻ chắc ông đẹp trai lắm."],
+				["smile", "Đẹp trai như ông Sugden ấy. Tôi nói thẳng với ông ta như thế, và ông ta đỏ bừng cả mặt."],
+				["P", "Như thanh tra Sugden. Thú vị thật.", "thought"]
+			], "gives": ["st_pilar_handsome"]},
+			{"id": "pickup", "ask": "Cô đã nhặt thứ gì trong phòng ông?", "needs": ["st_magdalene_pickup"], "important": true, "lines": [
+				["shock", "Ai nói với ông?"],
+				["uneasy", "Một mẩu cao su mỏng dính, nhăn nhúm, với một cái chốt gỗ bé tí. Nằm ngay dưới sàn."],
+				["calm", "Tôi vừa nhặt thì ông Sugden bắt đưa lại. Mấy thứ ấy có đáng đồng nào đâu, ông ta giữ làm gì?"]
+			], "gives": ["st_pilar_pickup"]}
+		]
+	},
+	"sugden": {
+		"greeting": [["calm", "Chúc ông Giáng sinh vui vẻ, thưa ông. Nếu nói thế được trong căn nhà này."]],
+		"again": [["calm", "Vâng, thưa ông?"]],
+		"topics": [
+			{"id": "county", "ask": "Ông có biết Simeon Lee từ trước không?", "lines": [
+				["calm", "Tôi là người hạt bên cạnh, thưa ông. Nhưng chuyện về ông ấy thì ai mà chẳng nghe."],
+				["calm", "Hồi trẻ ông ấy lắm gái. Đưa cho họ một món tiền, gả cho ai đó, thế là xong chuyện."],
+				["calm", "Mà nghe đâu ông ấy thù dai lắm. Ai làm hại mình thì ông ấy đợi, có khi cả chục năm, rồi mới trả."],
+				["P", "Ông ấy vừa nói vừa lấy ngón tay vuốt dọc quai hàm.", "thought"]
+			], "gives": ["st_sugden_county", "ob_sugden"]},
+			{"id": "horbury", "ask": "Lời khai của Horbury có đúng không?", "needs": ["st_horbury_cinema"], "lines": [
+				["calm", "Đúng, thưa ông. Cô bạn gái xác nhận. Người bán vé ở rạp cũng nhớ mặt anh ta."]
+			]},
+			{"id": "call", "ask": "Horbury có nghe ông Lee nói chuyện điện thoại, lúc 17:10.", "needs": ["st_horbury_call"], "lines": [
+				["calm", "Đó là lúc ông Lee gọi cho tôi, thưa ông. Giờ giấc khớp cả."],
+				["P", "Anh ta không biết ở đầu dây bên kia là ai."],
+				["calm", "Thì là tôi đấy ạ."]
+			], "gives": ["st_sugden_call"]},
+			{"id": "pickup", "ask": "Pilar nhặt được gì, mà ông không nói với tôi?", "needs": ["st_pilar_pickup"], "important": true, "lines": [
+				["uneasy", "À, chuyện ấy. Tôi định báo rồi lại quên mất."],
+				["calm", "Đây, thưa ông. Một mẩu cao su với cái chốt gỗ. Chẳng có nghĩa gì cả."],
+				["P", "Có thể. Ông cho tôi giữ chúng nhé?"],
+				["smile", "Xin mời ông."]
+			], "gives": ["ev_fake"], "inspect": "ev_fake"}
+		]
+	},
+	"tressilian": {
+		"greeting": [["sad", "Gần bốn mươi năm, thưa ông. Tôi hầu hạ trong nhà này gần bốn mươi năm rồi."]],
+		"again": [["calm", "Tôi giúp được gì, thưa ông?"]],
+		"topics": [
+			{"id": "visit", "ask": "Tối ấy ai là người cuối cùng gặp ông chủ?", "lines": [
+				["calm", "Thưa, có ông thanh tra, đến ngay trước 20:00. Ông ấy quyên tiền cho trại mồ côi."],
+				["calm", "Tôi đưa ông ấy lên phòng ông chủ, rồi xuống lo bữa tối."],
+				["uneasy", "Tôi vừa nhắc tới cảnh sát thì Horbury đánh rơi một cái tách. Mười một năm nay tôi chưa để vỡ cái nào."],
+				["P", "Sau thanh tra, còn ai lên phòng ông chủ nữa không?"],
+				["uneasy", "Theo tôi biết thì không, thưa ông."]
+			], "gives": ["st_tressilian_visit"]},
+			{"id": "doors", "ask": "Cửa nẻo đêm ấy ra sao?", "lines": [
+				["calm", "Đều khoá và cài then từ bên trong, thưa ông. Chính tay tôi làm. Còn cửa sau thì nhà bếp lúc nào cũng có người."],
+				["calm", "Khi chuông reo thì ai nấy đang ở trên gác, nên mấy phút sau mới có người ra mở cho ông thanh tra."]
+			], "gives": ["st_tressilian_doors"]},
+			{"id": "lydia", "ask": "Ngay trước lúc 21:15, ông có thấy ai không?", "lines": [
+				["calm", "Tôi vào phòng khách lấy khay cà phê. Bà Lydia đứng ở cửa sổ đằng xa, vén rèm nhìn ra ngoài."],
+				["calm", "Chỉ một hai phút sau thì trên gác đổ ầm ầm."],
+				["P", "Ông nhìn rõ mặt bà ấy chứ?"],
+				["uneasy", "Thưa... tôi nhìn thấy cái váy của bà. Mắt tôi kém lắm rồi, thưa ông."]
+			], "gives": ["st_tressilian_lydia"]},
+			{"id": "same", "ask": "Ông có vẻ đang băn khoăn điều gì?", "lines": [
+				["uneasy", "Mắt tôi kém rồi, thưa ông. Chuông reo, tôi mở cửa cho cậu Harry. Hôm khác, tôi mở cửa cho ông Farr."],
+				["uneasy", "Vậy mà cứ như tôi đã làm việc ấy rồi. Vẫn người ấy, đứng ở bậc cửa ấy."],
+				["P", "Ông đừng xin lỗi. Có khi mắt ông thấy được điều mà người khác bỏ qua."]
+			], "gives": ["st_tressilian_same"]}
+		]
+	},
+	"horbury": {
+		"greeting": [["calm", "Thưa ông, tôi chỉ là người hầu. Tôi có biết gì đâu."]],
+		"again": [["calm", "Thưa ông?"]],
+		"topics": [
+			{"id": "cinema", "ask": "Tối ấy anh ở đâu?", "lines": [
+				["calm", "Tôi ra khỏi nhà ngay trước 20:00, thưa ông. Rạp phim ở ngay dưới dốc, đi bộ năm phút. Tôi đi với bạn gái."],
+				["P", "Năm phút. Vậy thì quay về cũng nhanh lắm nhỉ."],
+				["uneasy", "Tôi ngồi tới hết phim, thưa ông! Cô ấy làm chứng. Người bán vé cũng nhớ mặt tôi."]
+			], "gives": ["st_horbury_cinema"]},
+			{"id": "cup", "ask": "Nghe nói có cảnh sát, anh đánh rơi một cái tách.", "needs": ["st_tressilian_visit"], "lines": [
+				["uneasy", "Tay tôi trơn, thưa ông. Với lại nghe tới cảnh sát, ai mà chẳng giật mình."],
+				["P", "Người ta chỉ giật mình khi nhớ ra một chuyện gì đó."]
+			]},
+			{"id": "call", "ask": "Hôm ấy anh có tình cờ nghe thấy gì không?", "important": true, "lines": [
+				["calm", "Dạ không. Tôi không có thói quen nghe lỏm, thưa ông."],
+				["P", "Tất nhiên rồi. Nhưng có những cánh cửa rất mỏng."],
+				["uneasy", "Thì... khoảng 17:10 ông chủ nói chuyện điện thoại. Tôi nghe được mấy chữ: trộm cắp, rồi kim cương."],
+				["uneasy", "Ông ấy bảo không biết phải nghi ai. Rồi hẹn người ta 20:00 tối đó. Còn ai gọi cho ai thì tôi chịu."]
+			], "gives": ["st_horbury_call"]},
+			{"id": "last", "ask": "Lần cuối anh thấy ông chủ là khi nào?", "lines": [
+				["calm", "19:30, thưa ông. Tôi dọn khay bữa tối, để sẵn chai sherry với hai cái ly theo lời ông ấy, rồi lui."],
+				["P", "Hai cái ly. Vậy là ông ấy đang đợi khách. Trông ông ấy thế nào?"],
+				["calm", "Lặng lẽ, như đang nghĩ ngợi. Hơn 18:00 cậu Harry ở đó đi ra, cười ngửa cả cổ, còn ông chủ thì đã ngồi im như thế rồi."]
+			]}
+		]
+	}
+}

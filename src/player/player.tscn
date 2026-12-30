@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/player/player.gd" id="e1"]
+[ext_resource type="Resource" path="res://src/config/control_config.tres" id="e2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
+radius = 0.3
+height = 1.7
+
+[node name="Player" type="CharacterBody3D"]
+floor_snap_length = 0.35
+script = ExtResource("e1")
+config = ExtResource("e2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, -0, -0, 0, 1, 0, 0.85, 0)
+shape = SubResource("CapsuleShape3D_1")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, -0, -0, 0, 1, 0, 1.62, 0)
+fov = 62.0
+near = 0.05
+far = 620.0

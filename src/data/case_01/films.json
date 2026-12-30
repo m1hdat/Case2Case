@@ -1,0 +1,142 @@
+{
+	"intro": [
+		{
+			"id": "mountain", "music": "story_theme", "seconds": 9.0, "light": 1.25,
+			"stand": [0.7, -1.0, -46.0],
+			"eye": [[-21.0, 8.4, -56.0], [-9.0, 5.2, -51.0]], "look": [[2.6, 3.6, -12.0], [1.0, 4.2, -14.0]], "fov": 46,
+			"caption": "Tháng Mười Hai, nước Anh. Trên sườn núi, giữa rừng, Gorston Hall đợi khách về ăn Giáng sinh."
+		},
+		{
+			"id": "tressilian", "seconds": 5.5, "light": 1.2,
+			"stand": [-2.6, 0.0, 3.4],
+			"eye": [[-3.2, 1.45, 2.9], [-2.7, 1.48, 3.4]], "look": [[-0.3, 1.36, 6.4], [-0.3, 1.38, 6.4]], "fov": 38,
+			"people": [{"id": "tressilian", "at": [-0.9, 0.0, 6.1], "yaw": 212, "see": [-2.7, 1.5, 3.4]}],
+			"card": {"name": "Tressilian", "note": "Quản gia. Gần bốn mươi năm trong nhà này."}
+		},
+		{
+			"id": "simeon", "picture": "simeon", "zoom": 1.12, "seconds": 9.0,
+			"caption": "Chủ nhà là Simeon Lee, triệu phú kim cương, già yếu và gần như không rời khỏi phòng. Năm nay ông gọi tất cả các con về."
+		},
+		{
+			"id": "alfred", "seconds": 5.5, "light": 1.15,
+			"stand": [-1.5, 0.0, 1.4],
+			"eye": [[-1.9, 1.5, 0.9], [-1.5, 1.52, 1.5]], "look": [[-0.2, 1.36, 4.1], [-0.2, 1.38, 4.1]], "fov": 36,
+			"people": [
+				{"id": "alfred", "at": [-0.75, 0.0, 3.95], "yaw": 200, "see": [-1.5, 1.5, 1.5]},
+				{"id": "lydia", "at": [-0.05, 0.0, 4.25], "yaw": 205, "see": [-0.8, 1.6, 3.6]}
+			],
+			"card": {"name": "Alfred và Lydia", "note": "Con trai cả và vợ. Sống ở đây từ trước."}
+		},
+		{
+			"id": "george", "seconds": 5.5,
+			"stand": [0.6, 0.0, -11.0],
+			"eye": [[2.4, 1.45, -10.2], [1.9, 1.48, -10.6]], "look": [[-1.4, 1.36, -13.0], [-1.4, 1.38, -13.0]], "fov": 36,
+			"people": [
+				{"id": "george", "at": [-1.1, 0.0, -13.1], "yaw": 52, "see": [1.9, 1.5, -10.6]},
+				{"id": "magdalene", "at": [-1.75, 0.0, -12.6], "yaw": 62, "see": [1.9, 1.5, -10.6]}
+			],
+			"card": {"name": "George và Magdalene", "note": "Con trai thứ, nghị sĩ hạt Westeringham, và người vợ trẻ."}
+		},
+		{
+			"id": "david", "seconds": 5.5,
+			"stand": [11.6, 0.0, -11.6],
+			"eye": [[12.4, 1.45, -12.5], [12.0, 1.48, -12.1]], "look": [[10.6, 1.34, -9.6], [10.6, 1.36, -9.6]], "fov": 36,
+			"people": [
+				{"id": "david", "at": [9.95, 0.0, -9.75], "yaw": 138, "see": [10.2, 0.9, -11.2]},
+				{"id": "hilda", "at": [10.7, 0.0, -9.4], "yaw": 158, "see": [10.0, 1.6, -9.9]}
+			],
+			"card": {"name": "David và Hilda", "note": "Anh xa nhà từ khi mẹ mất. Lần này anh về, vì vợ khuyên."}
+		},
+		{
+			"id": "harry", "seconds": 5.5, "light": 1.25,
+			"stand": [-1.2, 0.0, 4.4],
+			"eye": [[-3.1, 1.15, 4.5], [-2.8, 1.18, 4.8]], "look": [[-0.5, 1.36, 6.9], [-0.5, 1.4, 6.9]], "fov": 36,
+			"people": [{"id": "harry", "at": [-0.95, 0.0, 6.75], "yaw": 214, "see": [-2.8, 1.4, 4.8]}],
+			"card": {"name": "Harry", "note": "Đứa con phóng đãng. Trở lại mà không ai được báo trước."}
+		},
+		{
+			"id": "pilar", "seconds": 5.5,
+			"stand": [-5.6, 0.0, -11.6],
+			"eye": [[-5.4, 1.5, -13.4], [-5.45, 1.52, -12.8]], "look": [[-5.9, 1.45, -9.9], [-5.9, 1.47, -9.9]], "fov": 36,
+			"people": [{"id": "pilar", "at": [-5.9, 0.0, -9.9], "yaw": 215, "see": [-6.8, 1.9, -10.6]}],
+			"cues": [{"at": 2.2, "turn": {"pilar": [-5.45, 1.52, -12.8]}}],
+			"card": {"name": "Pilar", "note": "Cháu ngoại, từ Tây Ban Nha. Chưa ai trong nhà từng gặp."}
+		},
+		{
+			"id": "stephen", "seconds": 5.5,
+			"stand": [13.6, 0.0, 2.6],
+			"eye": [[12.6, 1.4, 2.0], [13.1, 1.44, 2.3]], "look": [[16.0, 1.4, 3.8], [16.0, 1.42, 3.8]], "fov": 38,
+			"people": [{"id": "stephen", "at": [16.1, 0.0, 3.7], "yaw": 244, "see": [13.1, 1.5, 2.3]}],
+			"card": {"name": "Stephen Farr", "note": "Khách từ Nam Phi. Nói mình là con một người bạn cũ của Simeon."}
+		},
+		{
+			"id": "horbury", "music": "", "seconds": 5.5, "light": 0.72,
+			"stand": [-9.0, 4.0, -5.5],
+			"eye": [[-8.2, 5.5, -5.7], [-8.8, 5.5, -5.6]], "look": [[-12.6, 5.45, -5.4], [-12.6, 5.45, -5.4]], "fov": 34,
+			"people": [{"id": "horbury", "at": [-12.0, 4.0, -5.35], "yaw": 92, "see": [-8.8, 5.5, -5.6]}],
+			"card": {"name": "Horbury", "note": "Người hầu riêng của Simeon. Đi lại êm như mèo."}
+		},
+		{
+			"id": "quarrel", "seconds": 9.0, "light": 0.82,
+			"stand": [-9.0, 4.0, 4.5],
+			"eye": [[-8.7, 5.5, 4.5], [-9.3, 5.48, 4.55]], "look": [[-13.8, 5.0, 4.85], [-13.8, 5.05, 4.95]], "fov": 46,
+			"people": [
+				{"id": "alfred", "at": [-12.0, 4.0, 4.0], "yaw": 88, "see": [-9.0, 5.1, 4.4]},
+				{"id": "lydia", "at": [-12.9, 4.0, 4.35], "yaw": 86, "see": [-11.0, 5.3, 4.0]},
+				{"id": "george", "at": [-12.3, 4.0, 4.95], "yaw": 92, "see": [-9.0, 5.1, 4.4]},
+				{"id": "magdalene", "at": [-13.1, 4.0, 5.35], "yaw": 94, "see": [-9.0, 5.1, 4.4]},
+				{"id": "david", "at": [-12.2, 4.0, 5.95], "yaw": 100, "see": [-11.5, 4.6, 6.0]},
+				{"id": "hilda", "at": [-13.0, 4.0, 6.45], "yaw": 100, "see": [-9.0, 5.1, 4.4]},
+				{"id": "harry", "at": [-14.2, 4.0, 4.75], "yaw": 90, "see": [-9.0, 5.1, 4.4]}
+			],
+			"caption": "24/12, 15:30. Simeon gọi cả nhà lên phòng. Ông để họ nghe mình bàn chuyện đổi di chúc, rồi mắng từng người một. Và ông cười."
+		},
+		{
+			"id": "night", "music": "dead_march", "music_db": -9.0, "seconds": 7.5, "light": 1.05, "saturation": 0.82,
+			"stand": [14.0, -1.0, -33.0],
+			"eye": [[17.0, 1.0, -36.0], [14.5, 1.2, -34.0]], "look": [[1.0, 4.2, -14.0], [1.0, 4.2, -14.0]], "fov": 44,
+			"caption": "Đêm xuống. Trời trở lạnh, sắp có sương giá."
+		},
+		{
+			"id": "dining", "music": "dead_march", "music_db": -4.0, "seconds": 6.0, "light": 0.8, "saturation": 0.88,
+			"stand": [-9.6, 0.0, 5.0],
+			"eye": [[-8.0, 1.5, 6.4], [-8.7, 1.45, 6.1]], "look": [[-13.0, 0.95, 4.6], [-13.0, 0.95, 4.6]], "fov": 48,
+			"caption": "Ăn tối xong, cả nhà tản ra mỗi người một nơi."
+		},
+		{
+			"id": "scream", "music": "dead_march", "music_db": 0.0, "seconds": 12.5, "light": 0.74, "saturation": 0.82,
+			"stand": [-3.0, 0.0, 2.4],
+			"eye": [[-3.6, 1.0, 2.6], [-3.1, 1.05, 2.1]], "look": [[4.0, 3.1, -2.6], [4.4, 3.8, -2.6]], "fov": 58,
+			"people": [{"id": "tressilian", "at": [-0.6, 0.0, -1.0], "yaw": 100, "see": [3.0, 1.4, -1.2]}],
+			"caption": "Có người đang đàn khúc tang lễ, giữa đêm Giáng sinh.",
+			"cues": [
+				{"at": 2.4, "middle": "21:15"},
+				{"at": 4.6, "middle": ""},
+				{"at": 5.6, "cut_music": true, "sound": "murder_night", "shake": 1.0, "dim": 0.55, "caption": "Trên gác, đồ đạc đổ ầm ầm. Rồi một tiếng thét kéo dài, tắt dần như bị bóp nghẹt.", "turn": {"tressilian": [3.4, 4.6, -4.0]}},
+				{"at": 6.4, "dim": 1.0},
+				{"at": 7.0, "dim": 0.7}
+			]
+		},
+		{
+			"id": "corridor", "cut": true, "sound": "running", "seconds": 3.2, "pace": 1.6, "sway": 5.0, "light": 0.8, "saturation": 0.8,
+			"stand": [-10.0, 4.0, -5.4],
+			"eye": [[-7.6, 5.5, -5.6], [-11.2, 5.42, -5.4]], "look": [[-14.0, 5.3, -5.5], [-14.0, 5.2, -4.9]], "fov": [62, 54]
+		},
+		{
+			"id": "door", "cut": true, "cut_out": true, "seconds": 3.95, "light": 0.8, "saturation": 0.8, "sway": 2.0,
+			"stand": [-11.8, 4.0, -1.6],
+			"door": {"like": "study", "at": [-11.152, 4.004, 1.87], "yaw": 180, "scale": [1.125, 0.98, 1.0]},
+			"eye": [[-11.85, 5.3, -1.2], [-11.8, 5.25, -0.9]], "look": [[-11.8, 5.14, 1.9], [-11.8, 5.12, 1.9]], "fov": 44,
+			"caption": "Cửa khoá trái từ bên trong.",
+			"cues": [{"at": 1.4, "sound": "door_ram", "shake": 0.35}, {"at": 2.55, "shake": 0.45}, {"at": 3.7, "shake": 0.8}]
+		},
+		{
+			"id": "mills", "seconds": 5.5,
+			"cues": [{"at": 1.2, "middle": "“Cối xay của Chúa nghiền chậm…”", "under": "Một giọng nói khẽ, ở ngưỡng cửa"}]
+		},
+		{
+			"id": "johnson", "music": "story_theme", "music_db": -4.0, "sound": "telephone", "picture": "johnson", "zoom": 1.1, "seconds": 9.0,
+			"caption": "Cách đó vài dặm, đại tá Johnson đang ngồi bên lò sưởi với một người khách. Điện thoại reo. Người khách ấy là Hercule Poirot."
+		}
+	]
+}

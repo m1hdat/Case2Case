@@ -1,0 +1,159 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://src/ui/manor_theme.tres" id="1_manor_theme"]
+[ext_resource type="Script" path="res://src/ui/notebook_view.gd" id="2_notebook_view"]
+[ext_resource type="Texture2D" path="res://src/ui/art/book.png" id="3_book"]
+[ext_resource type="Texture2D" path="res://src/ui/icons/close.svg" id="4_close"]
+
+
+[node name="NotebookView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+visible = false
+theme = ExtResource("1_manor_theme")
+script = ExtResource("2_notebook_view")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+color = Color(0.022, 0.013, 0.01, 0.78)
+mouse_filter = 2
+
+[node name="Book" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -620.0
+offset_top = -342.0
+offset_right = 620.0
+offset_bottom = 342.0
+texture = ExtResource("3_book")
+mouse_filter = 0
+
+[node name="Tabs" type="HBoxContainer" parent="Book"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 34.0
+offset_top = 24.0
+offset_right = 598.0
+offset_bottom = 76.0
+theme_override_constants/separation = 2
+
+[node name="Evidence" type="Button" parent="Book/Tabs"]
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+theme_type_variation = &"TabButton"
+text = "Manh mối"
+
+[node name="Testimony" type="Button" parent="Book/Tabs"]
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+theme_type_variation = &"TabButton"
+text = "Lời khai"
+
+[node name="People" type="Button" parent="Book/Tabs"]
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+theme_type_variation = &"TabButton"
+text = "Nhân vật"
+
+[node name="Questions" type="Button" parent="Book/Tabs"]
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+theme_type_variation = &"TabButton"
+text = "Suy luận"
+
+[node name="Timeline" type="Button" parent="Book/Tabs"]
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+theme_type_variation = &"TabButton"
+text = "Giờ giấc"
+
+[node name="ListScroll" type="ScrollContainer" parent="Book"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 38.0
+offset_top = 88.0
+offset_right = 594.0
+offset_bottom = 650.0
+horizontal_scroll_mode = 0
+scroll_deadzone = 14
+
+[node name="List" type="VBoxContainer" parent="Book/ListScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="DetailScroll" type="ScrollContainer" parent="Book"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 652.0
+offset_top = 34.0
+offset_right = 1204.0
+offset_bottom = 650.0
+horizontal_scroll_mode = 0
+scroll_deadzone = 14
+
+[node name="Detail" type="VBoxContainer" parent="Book/DetailScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 11
+
+[node name="CloseButton" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_left = -82.0
+offset_top = 12.0
+offset_right = -14.0
+offset_bottom = 80.0
+theme_type_variation = &"IconButton"
+icon = ExtResource("4_close")
+expand_icon = true
+icon_alignment = 1

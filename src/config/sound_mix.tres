@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="SoundMix" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/config/sound_mix.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+levels_db = Dictionary[StringName, float]({
+&"accuse": -3.0,
+&"balloon_scream": -2.0,
+&"book": -9.0,
+&"chapter": -5.0,
+&"clock": -5.0,
+&"crash": -2.0,
+&"creak": -6.0,
+&"dead_march": -8.0,
+&"discover": -6.0,
+&"door_close": -6.0,
+&"door_locked": -6.0,
+&"door_open": -8.0,
+&"door_ram": -3.0,
+&"drip": -2.0,
+&"epilogue_theme": -8.0,
+&"finale_theme": -4.0,
+&"fire": -3.0,
+&"fountain": -4.0,
+&"gust": -6.0,
+&"house_theme": -8.0,
+&"inquiry_theme": -8.0,
+&"murder_night": -1.0,
+&"note": -8.0,
+&"owl": -4.0,
+&"page": -11.0,
+&"paper": -10.0,
+&"pick_up": -9.0,
+&"poirot_scream": -2.0,
+&"pop": -2.0,
+&"put_back": -7.0,
+&"right": -5.0,
+&"running": -4.0,
+&"simmer": -2.0,
+&"solved": -9.0,
+&"stamp": -5.0,
+&"step_carpet": -10.0,
+&"step_grass": -10.0,
+&"step_gravel": -8.0,
+&"step_stone": -8.0,
+&"step_wood": -8.0,
+&"story_theme": -6.0,
+&"tap": -10.0,
+&"telephone": -8.0,
+&"thud": -2.0,
+&"title_theme": -8.0,
+&"trap": -3.0,
+&"wrong": -4.0
+})
+loops = Array[StringName]([&"title_theme", &"story_theme", &"house_theme", &"finale_theme", &"epilogue_theme", &"dead_march", &"wind", &"fire", &"clock", &"fountain", &"inquiry_theme", &"drip", &"simmer"])

@@ -1,0 +1,12 @@
+{
+	"cases": [
+		{
+			"folder": "res://src/data/case_01",
+			"name": "Án mạng đêm Giáng sinh",
+			"place": "Gorston Hall, ngày 22 tới 28 tháng Mười hai",
+			"note": "Vụ thứ nhất"
+		},
+		{"name": "Chưa mở", "note": "Vụ thứ hai"},
+		{"name": "Chưa mở", "note": "Vụ thứ ba"}
+	]
+}

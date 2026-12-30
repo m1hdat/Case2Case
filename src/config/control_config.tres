@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ControlConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/config/control_config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+walk_speed = 2.4
+acceleration = 9.0
+look_degrees_per_pixel = 0.36
+max_pitch_degrees = 75.0
+look_smoothing = 30.0
+head_bob_enabled = true
+head_bob_height = 0.022
+step_length = 0.75
+joystick_area = Vector2(0.42, 0.35)
+joystick_radius = 90.0
+joystick_dead_zone = 0.15
+tap_max_seconds = 0.3
+tap_max_pixels = 16.0
+sight_distance = 6.0
+tap_assist_pixels = 70.0
+glide_seconds = 0.95
+turn_smoothing = 5.0
+inspect_degrees_per_pixel = 0.45
+inspect_friction = 3.5
+inspect_transition_seconds = 0.35

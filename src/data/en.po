@@ -1,0 +1,4421 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: cases.json:cases; case_01/rules.json:title
+msgid "Án mạng đêm Giáng sinh"
+msgstr "Murder on Christmas Eve"
+
+#: cases.json:cases
+msgid "Gorston Hall, ngày 22 tới 28 tháng Mười hai"
+msgstr "Gorston Hall, 22nd to 28th December"
+
+#: cases.json:cases
+msgid "Vụ thứ nhất"
+msgstr "The first case"
+
+#: cases.json:cases
+msgid "Chưa mở"
+msgstr "Not yet open"
+
+#: cases.json:cases
+msgid "Vụ thứ hai"
+msgstr "The second case"
+
+#: cases.json:cases
+msgid "Vụ thứ ba"
+msgstr "The third case"
+
+#: case_01/acts.json:/act_1
+msgid "Nhà họ Lee"
+msgstr "The Lee Family"
+
+#: case_01/acts.json:/act_1
+msgid "22/12"
+msgstr "22nd December"
+
+#: case_01/acts.json:/act_2
+msgid "Căn phòng khoá trái"
+msgstr "The Locked Room"
+
+#: case_01/acts.json:/act_2
+msgid "24/12"
+msgstr "24th December"
+
+#: case_01/acts.json:/act_2
+msgid "Phòng của Pilar Estravados. Đêm nay tôi chưa có lý do gõ cửa."
+msgstr "Pilar Estravados's room. Tonight I have no reason to knock."
+
+#: case_01/acts.json:/act_2
+msgid "Phòng của Alfred và Lydia. Đêm nay hãy để họ yên."
+msgstr "Alfred and Lydia's room. Tonight, let them be."
+
+#: case_01/acts.json:/act_2
+msgid "Phòng của George và Magdalene. Cửa khoá."
+msgstr "George and Magdalene's room. Locked."
+
+#: case_01/acts.json:/act_2
+msgid "Phòng của David và Hilda. Khuya thế này, tôi không nên gõ cửa."
+msgstr "David and Hilda's room. At this hour I should not knock."
+
+#: case_01/acts.json:/act_2
+msgid "Phòng của Harry. Khoá. Việc của tôi đêm nay ở đầu kia nhà."
+msgstr "Harry's room. Locked. My business tonight is at the other end of the house."
+
+#: case_01/acts.json:/act_2
+msgid "Phòng của Stephen Farr, người khách từ Nam Phi. Cửa khoá."
+msgstr "Stephen Farr's room, the guest from South Africa. Locked."
+
+#: case_01/acts.json:/act_2; case_01/acts.json:/act_3
+msgid "Một phòng khách còn để trống. Cửa khoá."
+msgstr "A guest room, still empty. Locked."
+
+#: case_01/acts.json:/act_2
+msgid "Nói chuyện với đại tá Johnson ở sảnh"
+msgstr "Speak to Colonel Johnson in the hall"
+
+#: case_01/acts.json:/act_2
+msgid "Lên phòng Simeon, cuối hành lang bên trái tầng trên"
+msgstr "Go up to Simeon's room, at the end of the left-hand passage upstairs"
+
+#: case_01/acts.json:/act_2
+msgid "Khám căn phòng"
+msgstr "Examine the room"
+
+#: case_01/acts.json:/act_2
+msgid "Hỏi bác sĩ và thanh tra Sugden"
+msgstr "Question the doctor and Superintendent Sugden"
+
+#: case_01/acts.json:/act_2
+msgid "Xuống phòng khách, hỏi Lydia đã ở đâu và thấy những gì"
+msgstr "Go down to the drawing room and ask Lydia where she was and what she saw"
+
+#: case_01/acts.json:/act_2
+msgid "Mở sổ tay, trả lời các câu hỏi"
+msgstr "Open the notebook and answer the questions"
+
+#: case_01/acts.json:/act_2
+msgid "Báo lại với đại tá Johnson"
+msgstr "Report to Colonel Johnson"
+
+#: case_01/acts.json:/act_3
+msgid "Những lời khai"
+msgstr "The Testimony"
+
+#: case_01/acts.json:/act_3; case_01/timeline.json:
+msgid "25/12"
+msgstr "25th December"
+
+#: case_01/acts.json:/act_3
+msgid "Trưa Giáng sinh, trời nắng. Từ sân hiên, tôi thấy Pilar đi dạo bên hồ với một người đàn ông cao lớn. Stephen Farr, tôi nghĩ vậy."
+msgstr "Christmas noon, and sunshine. From the terrace I saw Pilar strolling by the pond with a tall man. Stephen Farr, I supposed."
+
+#: case_01/acts.json:/act_3
+msgid "Rồi người ấy ngửa cổ ra sau mà cười, và quay mặt lại. Đó là Harry. Tôi hiếm khi nhìn nhầm người như thế."
+msgstr "Then he threw back his head to laugh, and turned his face. It was Harry. I seldom take one man for another like that."
+
+#: case_01/acts.json:/act_3
+msgid "Chiều xuống nhanh. Cả nhà ở lại Gorston Hall theo yêu cầu của cảnh sát. Đã đến lúc hỏi từng người."
+msgstr "Dusk came quickly. At the request of the police the family stays on at Gorston Hall. It is time to question them, one by one."
+
+#: case_01/acts.json:/act_3
+msgid "Xem giấy của tổng đài, chỗ đại tá Johnson"
+msgstr "Look at the telephone exchange's note, with Colonel Johnson"
+
+#: case_01/acts.json:/act_3
+msgid "Hỏi người nhà họ Lee: lúc 21:15 đêm ấy họ ở đâu"
+msgstr "Question the Lees: where were they at a quarter past nine that night?"
+
+#: case_01/acts.json:/act_3
+msgid "Hỏi Stephen Farr, bên máy hát trong phòng khiêu vũ"
+msgstr "Question Stephen Farr, by the gramophone in the ballroom"
+
+#: case_01/acts.json:/act_3
+msgid "Hỏi người làm: Tressilian ở buồng quản gia, Horbury ở phòng gia nhân"
+msgstr "Question the staff: Tressilian in his pantry, Horbury in the servants' hall"
+
+#: case_01/acts.json:/act_3
+msgid "Horbury hay nghe lỏm. Hỏi xem anh ta đã nghe được gì"
+msgstr "Horbury has long ears. Ask what he overheard"
+
+#: case_01/acts.json:/act_3
+msgid "Tổng đài chỉ ghi một cuộc gọi. Chất vấn George và Magdalene"
+msgstr "The exchange logged only one call. Challenge George and Magdalene"
+
+#: case_01/acts.json:/act_3
+msgid "Magdalene có vẻ biết thêm gì đó. Hỏi bà ta"
+msgstr "Magdalene seems to know something more. Ask her"
+
+#: case_01/acts.json:/act_3
+msgid "Hỏi Pilar về vật cô nhặt được"
+msgstr "Ask Pilar about the thing she picked up"
+
+#: case_01/acts.json:/act_3
+msgid "Đòi Sugden vật ông ta đã giữ"
+msgstr "Ask Sugden for the thing he kept"
+
+#: case_01/acts.json:/act_3
+msgid "Lên phòng Simeon, tìm xem mẩu cao su hồng từ đâu ra"
+msgstr "Go up to Simeon's room and find where the scrap of pink rubber came from"
+
+#: case_01/acts.json:/act_3
+msgid "Ra sân hiên, xem các tiểu cảnh của Lydia"
+msgstr "Go out to the terrace and look at Lydia's miniature gardens"
+
+#: case_01/acts.json:/act_3
+msgid "Cho đại tá Johnson xem thứ tôi tìm được"
+msgstr "Show Colonel Johnson what I have found"
+
+#: case_01/acts.json:/act_4a; case_01/evidence.json:st_stephen_three/stephen
+msgid "Ba bức tượng"
+msgstr "Three Statues"
+
+#: case_01/acts.json:/act_4a; case_01/timeline.json:
+msgid "26/12"
+msgstr "26th December"
+
+#: case_01/acts.json:/act_4a
+msgid "26/12. Nhiều người trong nhà vẫn giữ lại một điều gì đó. Tôi nhờ đại tá đánh điện sang Nam Phi."
+msgstr "26th December. Several people in this house are still holding something back. I ask the Colonel to cable South Africa."
+
+#: case_01/acts.json:/act_4a
+msgid "Sugden đang ở trong đó, vểnh tai nghe. Tôi phải sang phòng Simeon."
+msgstr "Sugden is in there, listening for all he is worth. I must go to Simeon's room."
+
+#: case_01/acts.json:/act_4a
+msgid "Đọc điện tín từ Nam Phi, chỗ đại tá Johnson"
+msgstr "Read the cable from South Africa, with Colonel Johnson"
+
+#: case_01/acts.json:/act_4a
+msgid "Nhờ đại tá hỏi tổng đài về cuộc gọi lúc 17:10"
+msgstr "Ask the Colonel to have the exchange look up the call at 5.10 p.m."
+
+#: case_01/acts.json:/act_4a
+msgid "Xem các bức chân dung ở hành lang cửa vườn"
+msgstr "Look at the portraits in the garden passage"
+
+#: case_01/acts.json:/act_4a
+msgid "Chất vấn Stephen: anh ta là ai, và đến đây vì sao"
+msgstr "Challenge Stephen: who is he, and why did he come here?"
+
+#: case_01/acts.json:/act_4a
+msgid "Hỏi Stephen đã thấy gì trên hành lang"
+msgstr "Ask Stephen what he saw in the passage"
+
+#: case_01/acts.json:/act_4a
+msgid "Nhờ Sugden thử tiếng thét, ở cửa phòng Pilar"
+msgstr "Ask Sugden to help me test the scream, at Pilar's door"
+
+#: case_01/acts.json:/act_4a
+msgid "Vào phòng Simeon và hét một tiếng"
+msgstr "Go into Simeon's room and give one good scream"
+
+#: case_01/acts.json:/act_4a
+msgid "Chất vấn Pilar: cô ở đâu lúc 21:15?"
+msgstr "Challenge Pilar: where was she at a quarter past nine?"
+
+#: case_01/acts.json:/act_4a
+msgid "Có một người phụ nữ trước cửa phòng Simeon. Chất vấn người ấy"
+msgstr "There was a woman at Simeon's door. Challenge her"
+
+#: case_01/acts.json:/act_4a
+msgid "Nói lại với đại tá Johnson"
+msgstr "Report back to Colonel Johnson"
+
+#: case_01/acts.json:/act_4b
+msgid "Quả bóng bay"
+msgstr "The Balloon"
+
+#: case_01/acts.json:/act_4b; case_01/acts.json:/act_5; case_01/timeline.json:
+msgid "27/12"
+msgstr "27th December"
+
+#: case_01/acts.json:/act_4b
+msgid "27/12. Làng nằm ngay dưới chân dốc, đi bộ năm phút. Tôi xuống đó mua một bộ ria giả. Người bán hàng nhìn bộ ria thật của tôi, rồi không hỏi gì."
+msgstr "27th December. The village lies at the foot of the hill, five minutes on foot. I went down and bought a false moustache. The shopkeeper looked at my real one, and asked nothing."
+
+#: case_01/acts.json:/act_4b [N]
+msgid "Pilar và Stephen còn đuổi theo mấy quả bóng bay thêm gần một giờ nữa. Rồi cô về phòng mình."
+msgstr "Pilar and Stephen chased those balloons for the best part of another hour. Then she went up to her room."
+
+#: case_01/acts.json:/act_4b [N]
+msgid "Tôi ngồi lại bên lò sưởi, với một mẩu cao su trong tay."
+msgstr "I sat on by the fire, with a scrap of rubber in my hand."
+
+#: case_01/acts.json:/act_4b [N]
+msgid "Trên gác, có thứ gì rất nặng vừa rơi xuống."
+msgstr "Upstairs, something very heavy has just fallen."
+
+#: case_01/acts.json:/act_4b
+msgid "Đọc phiếu của tổng đài, chỗ đại tá Johnson"
+msgstr "Read the exchange's slip, with Colonel Johnson"
+
+#: case_01/acts.json:/act_4b
+msgid "Ướm bộ ria giả lên chân dung Simeon ở hành lang cửa vườn"
+msgstr "Hold the false moustache up to Simeon's portrait in the garden passage"
+
+#: case_01/acts.json:/act_4b
+msgid "Vào phòng khách, xem Pilar đang làm gì với đống bóng bay"
+msgstr "Go into the drawing room and see what Pilar is doing with those balloons"
+
+#: case_01/acts.json:/act_4b
+msgid "Có tiếng động lớn trên gác! Lên phòng Pilar, đầu kia của nhà"
+msgstr "A great crash upstairs! Go to Pilar's room, at the far end of the house"
+
+#: case_01/acts.json:/act_4b
+msgid "Hỏi Pilar cô thật sự là ai"
+msgstr "Ask Pilar who she really is"
+
+#: case_01/acts.json:/act_4b
+msgid "Mở sổ tay, trả lời hết các câu hỏi"
+msgstr "Open the notebook and answer every question"
+
+#: case_01/acts.json:/act_4b
+msgid "Nhờ đại tá Johnson mời mọi người vào phòng khách"
+msgstr "Ask Colonel Johnson to bring everyone to the drawing room"
+
+#: case_01/acts.json:/act_5
+msgid "Mọi người có mặt"
+msgstr "Everyone Is Present"
+
+#: case_01/acts.json:/act_5
+msgid "Vạch mặt hung thủ"
+msgstr "Unmask the murderer"
+
+#: case_01/acts.json:/act_6
+msgid "Đoạn kết"
+msgstr "Epilogue"
+
+#: case_01/acts.json:/act_6
+msgid "Mỗi người một ngả"
+msgstr "Their Separate Ways"
+
+#: case_01/acts.json:/act_6
+msgid "28/12"
+msgstr "28th December"
+
+#: case_01/acts.json:/act_6
+msgid "Lydia vẫn gọi cô là Pilar. Conchita sẽ cưới Stephen, và hai người sẽ về Nam Phi. Cô xin được quay lại đây, vào một mùa Giáng sinh tử tế hơn."
+msgstr "Lydia still calls her Pilar. Conchita will marry Stephen, and they will go home to South Africa. She has asked to come back one day, for a kinder Christmas."
+
+#: case_01/acts.json:/act_6
+msgid "Harry đi Hawaii. Trước khi lên đường, anh xin lỗi Alfred, có hơi ngượng. David từ chối mang theo bất cứ thứ gì của ngôi nhà. Anh nói mình thấy nhẹ nhõm."
+msgstr "Harry is off to Hawaii. Before he left he begged Alfred's pardon, rather shyly. David would take nothing from the house. He says he feels lighter."
+
+#: case_01/acts.json:/act_6
+msgid "Còn mười một phút của George? Lydia biết từ đầu: đêm ấy ông lục bàn giấy của Alfred. George vẫn một mực chối."
+msgstr "And George's eleven minutes? Lydia knew all along: that night he was going through Alfred's desk. George still denies it."
+
+#: case_01/acts.json:/act_6
+msgid "Alfred và Lydia sẽ bán Gorston Hall. Bên bồn đá, Lydia bắt đầu một khu vườn mới. Một vườn địa đàng, bà nói, và lần này không có rắn."
+msgstr "Alfred and Lydia will sell Gorston Hall. In a stone trough Lydia has begun a new garden. A garden of Eden, she says, and this time without a serpent."
+
+#: case_01/acts.json:/act_6
+msgid "Người ta vét hồ, và vớt lên một con dao cạo với một cái lọ còn vương máu. Đại tá Johnson nhìn vào lò sưởi rất lâu. Một cảnh sát, ông lẩm bẩm."
+msgstr "They dragged the pond, and brought up a razor and a bottle with traces of blood. Colonel Johnson gazed into the fire a long while. A policeman, he muttered."
+
+#: case_01/acts.json:/act_6
+msgid "Tôi nâng ly với ông. Và thầm nhớ hệ thống sưởi trung tâm ở nhà mình."
+msgstr "I raised my glass to him. And thought, in secret, of the central heating at home."
+
+#: case_01/clues.json:cl_body; case_01/people.json:simeon
+msgid "Simeon Lee"
+msgstr "Simeon Lee"
+
+#: case_01/clues.json:cl_body
+msgid "Simeon Lee nằm dưới tấm khăn trắng. Một ông già nhỏ thó trong áo choàng xanh."
+msgstr "Simeon Lee lies under a white sheet. A small, shrunken old man in a blue dressing-gown."
+
+#: case_01/clues.json:cl_body
+msgid "Triệu bạc trong tay, mà chết trên sàn, trước lò sưởi nhà mình."
+msgstr "All those millions, and he dies on the floor, before his own hearth."
+
+#: case_01/clues.json:cl_furniture; case_01/evidence.json:ev_furniture
+msgid "Đồ đạc đổ"
+msgstr "Overturned furniture"
+
+#: case_01/clues.json:cl_furniture
+msgid "Bàn gỗ dái ngựa. Phải hai người đàn ông khoẻ mới nhấc nổi."
+msgstr "A mahogany table. It would take two strong men to lift it."
+
+#: case_01/clues.json:cl_furniture
+msgid "Vậy mà tất cả đổ dồn thành đống, và đều ngả về phía cửa sổ."
+msgstr "And yet everything has fallen in one heap, and all of it towards the window."
+
+#: case_01/clues.json:cl_blood; case_01/evidence.json:ev_blood
+msgid "Vũng máu"
+msgstr "The pool of blood"
+
+#: case_01/clues.json:cl_blood
+msgid "Lạy Chúa. Nhiều máu quá."
+msgstr "Mon Dieu. So much blood."
+
+#: case_01/clues.json:cl_blood
+msgid "Bắn cả lên bàn ghế. Vẫn ướt, vẫn đỏ tươi."
+msgstr "It has splashed even the furniture. Still wet, still bright red."
+
+#: case_01/clues.json:cl_blood
+msgid "Đã gần một giờ rồi. Máu đáng ra phải đông lại chứ."
+msgstr "It has been almost an hour. The blood ought to have clotted by now."
+
+#: case_01/clues.json:cl_window
+msgid "Cửa sổ"
+msgstr "The window"
+
+#: case_01/clues.json:cl_window
+msgid "Cửa sổ này bị vít cứng, hở chừng năm phân ở dưới. Một con mèo cũng khó chui lọt."
+msgstr "This window is screwed fast, open some two inches at the bottom. Even a cat could hardly squeeze through."
+
+#: case_01/clues.json:cl_window
+msgid "Nhưng trên bậu có hai vết hằn mảnh. Một sợi dây đã chạy qua đây."
+msgstr "But on the sill there are two fine grooves. A cord has run through here."
+
+#: case_01/clues.json:cl_safe; case_01/evidence.json:ev_safe
+msgid "Két sắt"
+msgstr "The safe"
+
+#: case_01/clues.json:cl_safe
+msgid "Két sắt của Simeon. Thanh tra đã mở nó, bằng mã số chép trong quyển sổ tay của ông cụ."
+msgstr "Simeon's safe. The Superintendent opened it with the combination written in the old man's notebook."
+
+#: case_01/clues.json:cl_safe
+msgid "Bên trong chỉ còn một cái túi da rỗng, và một bản di chúc cũ mười lăm năm."
+msgstr "Nothing left inside but an empty leather bag, and a will fifteen years old."
+
+#: case_01/clues.json:cl_safe
+msgid "Không có vết cạy nào. Kẻ lấy kim cương cũng biết mã số. Hoặc chính ông cụ đã mở cho khách xem."
+msgstr "It has not been forced. Whoever took the diamonds also knew the combination. Or the old man himself opened it for a guest."
+
+#: case_01/clues.json:cl_statues
+msgid "Hai bức tượng"
+msgstr "Two statues"
+
+#: case_01/clues.json:cl_statues
+msgid "Hai bức tượng cẩm thạch trắng, trong một hốc tường tối."
+msgstr "Two white marble statues, in a dark alcove."
+
+#: case_01/clues.json:cl_statues
+msgid "Trong ánh nến, trông như hai người đang nín thở đứng đợi."
+msgstr "By candlelight they look like two people holding their breath, waiting."
+
+#: case_01/clues.json:cl_sponge; case_01/evidence.json:ev_sponge
+msgid "Túi đựng bọt biển"
+msgstr "The sponge-bag"
+
+#: case_01/clues.json:cl_sponge
+msgid "Túi đựng bọt biển của Simeon. Cao su màu hồng."
+msgstr "Simeon's sponge-bag. Pink rubber."
+
+#: case_01/clues.json:cl_sponge
+msgid "Một góc bị cắt mất. Vết cắt còn mới tinh."
+msgstr "A corner has been cut away. The cut is quite fresh."
+
+#: case_01/clues.json:cl_pebbles
+msgid "Tiểu cảnh Biển Chết"
+msgstr "The miniature Dead Sea"
+
+#: case_01/clues.json:cl_pebbles
+msgid "Biển Chết của Lydia. Biển bằng gương, bờ bằng sỏi."
+msgstr "Lydia's Dead Sea. A looking-glass for the water, pebbles for the shore."
+
+#: case_01/clues.json:cl_pebbles
+msgid "Tôi cho tay vào đám sỏi. Vài viên lạnh hơn, và trơn như bôi mỡ."
+msgstr "I put my hand among the pebbles. A few are colder, and slippery as if greased."
+
+#: case_01/clues.json:cl_pebbles
+msgid "Không phải sỏi. Kim cương thô. Cả một gia tài nằm trong chậu đá."
+msgstr "Not pebbles. Uncut diamonds. A whole fortune lying in a stone trough."
+
+#: case_01/clues.json:cl_portrait
+msgid "Chân dung Simeon trẻ"
+msgstr "Portrait of the young Simeon"
+
+#: case_01/clues.json:cl_portrait
+msgid "Simeon Lee, hồi còn trẻ. Sống mũi cao, quai hàm dài, đầu hơi ngửa ra sau."
+msgstr "Simeon Lee as a young man. A high-bridged nose, a long jaw, the head a little thrown back."
+
+#: case_01/clues.json:cl_portrait
+msgid "Cứ như Harry mười năm trước."
+msgstr "It might be Harry, ten years ago."
+
+#: case_01/clues.json:cl_moustache
+msgid "Ướm bộ ria lên tranh"
+msgstr "The moustache on the portrait"
+
+#: case_01/clues.json:cl_moustache
+msgid "Tôi giơ bộ ria lên, ngay dưới sống mũi của người trong tranh."
+msgstr "I hold up the moustache, just beneath the nose of the man in the picture."
+
+#: case_01/clues.json:cl_moustache
+msgid "Không còn là Harry nữa. Khuôn mặt này, tôi gặp mỗi ngày trong nhà."
+msgstr "It is Harry no longer. This is a face I meet every day in this house."
+
+#: case_01/clues.json:cl_jennifer; case_01/clues.json:cl_jennifer_again; case_01/evidence.json:ob_jennifer
+msgid "Chân dung Jennifer"
+msgstr "Portrait of Jennifer"
+
+#: case_01/clues.json:cl_jennifer
+msgid "Jennifer Lee, hồi mười chín tuổi. Tóc vàng óng, mắt xanh, đang cười."
+msgstr "Jennifer Lee, at nineteen. Golden hair, blue eyes, laughing."
+
+#: case_01/clues.json:cl_jennifer/pilar
+msgid "Mẹ tôi đấy! Ông xem, tôi có ảnh bà trong mặt dây chuyền này. Còn bên kia là cha tôi."
+msgstr "That's my mother! Look, I have her picture here in my locket. And on the other side, my father."
+
+#: case_01/clues.json:cl_jennifer [P]
+msgid "Một người đẹp trai. Tóc đen, mắt xanh. Người Tây Ban Nha mắt xanh thì tôi ít gặp."
+msgstr "A handsome man. Black hair, blue eyes. I do not often meet a Spaniard with blue eyes."
+
+#: case_01/clues.json:cl_jennifer/pilar
+msgid "Trên miền bắc cũng có. Với lại bà nội tôi là người Ireland."
+msgstr "You find them in the north. Besides, my father's mother was Irish."
+
+#: case_01/clues.json:cl_jennifer
+msgid "Hai đôi mắt xanh, trong cùng một mặt dây chuyền. Tôi nhìn sang mắt Pilar. Màu nâu."
+msgstr "Two pairs of blue eyes, in one locket. I looked across at Pilar's. Brown."
+
+#: case_01/clues.json:cl_jennifer_again
+msgid "Jennifer Lee, mẹ của Pilar. Tóc vàng, mắt xanh."
+msgstr "Jennifer Lee, Pilar's mother. Golden hair, blue eyes."
+
+#: case_01/clues.json:cl_jennifer_again
+msgid "Pilar có cho tôi xem mặt dây chuyền: người cha trong ảnh cũng mắt xanh."
+msgstr "Pilar showed me her locket: the father in the picture had blue eyes too."
+
+#: case_01/clues.json:cl_jennifer_again
+msgid "Vậy mà mắt Pilar màu nâu."
+msgstr "And yet Pilar's eyes are brown."
+
+#: case_01/clues.json:cl_mother
+msgid "Chân dung bà Lee"
+msgstr "Portrait of Mrs Lee"
+
+#: case_01/clues.json:cl_mother
+msgid "Vợ của Simeon. Khuôn mặt dài hiền hậu, mắt xanh dịu dàng."
+msgstr "Simeon's wife. A long, gentle face, with mild blue eyes."
+
+#: case_01/clues.json:cl_mother
+msgid "Alfred và David giống bà. Harry thì không."
+msgstr "Alfred and David take after her. Harry does not."
+
+#: case_01/clues.json:cl_test
+msgid "Hét thử một tiếng"
+msgstr "One trial scream"
+
+#: case_01/clues.json:cl_test
+msgid "Tôi chỉnh lại cà vạt. Hít một hơi thật sâu."
+msgstr "I straighten my tie. I take a deep breath."
+
+#: case_01/clues.json:cl_test
+msgid "Và hét."
+msgstr "And I scream."
+
+#: case_01/clues.json:cl_test
+msgid "Rất lâu sau, thanh tra Sugden từ đầu kia của nhà đi sang."
+msgstr "A good while later, Superintendent Sugden came over from the far end of the house."
+
+#: case_01/clues.json:cl_test/sugden
+msgid "Ông đã hét chưa, thưa ông? Tôi có nghe thấy gì đâu."
+msgstr "Have you done it yet, sir? I didn't hear a thing."
+
+#: case_01/clues.json:cl_test [P]
+msgid "Cảm ơn thanh tra. Ông vừa nói đúng điều tôi muốn nghe."
+msgstr "Thank you, Superintendent. You have just said exactly what I wished to hear."
+
+#: case_01/clues.json:cl_ball; case_01/evidence.json:ev_ball
+msgid "Quả cầu đá"
+msgstr "The stone ball"
+
+#: case_01/clues.json:cl_ball
+msgid "Một trong hai quả cầu đá ở cửa trước. Nặng đủ để vỡ sọ."
+msgstr "One of the pair of stone balls from the front door. Heavy enough to crack a skull."
+
+#: case_01/clues.json:cl_ball
+msgid "Nó được đặt chênh vênh trên cánh cửa, đợi người đẩy cửa bước vào."
+msgstr "It was balanced on top of the door, waiting for someone to push it open."
+
+#: case_01/evidence.json:ev_furniture; case_01/evidence.json:ev_window; case_01/evidence.json:ev_safe
+msgid "Phòng Simeon"
+msgstr "Simeon's room"
+
+#: case_01/evidence.json:ev_furniture
+msgid "Bàn và ghế gỗ dái ngựa rất nặng, đổ chồng lên nhau. Tất cả ngả về cùng một phía: phía cửa sổ hở."
+msgstr "A table and chairs of heavy mahogany, tumbled over one another. All of it leans the same way: towards the window that stands ajar."
+
+#: case_01/evidence.json:ev_blood
+msgid "Phòng Simeon, trước lò sưởi"
+msgstr "Simeon's room, before the hearth"
+
+#: case_01/evidence.json:ev_blood
+msgid "Nhiều đến khó tin, bắn cả lên bàn ghế. Đã gần một giờ mà vẫn ướt và đỏ tươi, không hề đông lại."
+msgstr "An incredible quantity, splashed even over the furniture. After almost an hour it was still wet and bright red, and had not clotted at all."
+
+#: case_01/evidence.json:ev_window
+msgid "Khe cửa sổ"
+msgstr "The gap in the window"
+
+#: case_01/evidence.json:ev_window
+msgid "Một cửa sổ chốt chặt. Cửa kia bị vít cứng, hở khoảng 5 cm ở dưới. Người không chui lọt, nhưng bậu cửa có vết dây hằn. Tường ngoài nhẵn, không trèo được."
+msgstr "One window is bolted. The other is screwed fast, with a gap of about two inches at the bottom. No one could get through, but a cord has scored the sill. The wall outside is sheer."
+
+#: case_01/evidence.json:ev_safe
+msgid "Không có dấu cạy. Thanh tra mở bằng mã số chép trong sổ tay của Simeon: chỉ còn túi da rỗng và bản di chúc cũ. Kẻ lấy kim cương cũng biết mã số, hoặc được mở cho xem."
+msgstr "Not forced. The Superintendent opened it with the combination in Simeon's notebook: only an empty leather bag and an old will. The thief knew the combination too, or was shown inside."
+
+#: case_01/evidence.json:ev_key
+msgid "Chìa khoá phòng Simeon"
+msgstr "The key to Simeon's room"
+
+#: case_01/evidence.json:ev_key
+msgid "Trong ổ khoá, phía trong phòng"
+msgstr "In the lock, on the inside of the door"
+
+#: case_01/evidence.json:ev_key
+msgid "Đầu chìa có những vết xước mờ còn mới."
+msgstr "There are faint, fresh scratches on the end of the key."
+
+#: case_01/evidence.json:st_johnson_door/johnson
+msgid "Cửa khoá từ bên trong"
+msgstr "Locked on the inside"
+
+#: case_01/evidence.json:st_johnson_door/johnson
+msgid "Cửa phòng khoá, chìa nằm phía trong. Harry và Stephen phải dùng ghế dài gỗ sồi để phá."
+msgstr "The door was locked with the key on the inside. Harry and Stephen had to break it down with an oak bench."
+
+#: case_01/evidence.json:st_doctor/doctor
+msgid "Lời bác sĩ"
+msgstr "The doctor's opinion"
+
+#: case_01/evidence.json:st_doctor/doctor
+msgid "Bị cắt cổ, không có hung khí nên không phải tự sát. Vết cắt vào tĩnh mạch: máu chảy ra chứ không phun, và dăm mười phút là đông. Nạn nhân nhỏ và yếu."
+msgstr "Throat cut, no weapon in the room, so not suicide. The cut went into a vein: the blood ran out, it did not spurt, and it should clot within ten minutes. The victim was small and frail."
+
+#: case_01/evidence.json:st_lydia_alibi/lydia
+msgid "Lydia lúc 21:15"
+msgstr "Lydia at 9.15 p.m."
+
+#: case_01/evidence.json:st_lydia_alibi/lydia
+msgid "Ở phòng khách từ sau bữa tối, đứng gần cửa sổ, nghe David chơi đàn ở phòng bên."
+msgstr "In the drawing room ever since dinner, standing near the window, listening to David play next door."
+
+#: case_01/evidence.json:st_lydia_blood/lydia
+msgid "Câu nói của Lydia"
+msgstr "Lydia's words"
+
+#: case_01/evidence.json:st_lydia_blood/lydia
+msgid "Bà kinh ngạc: ai ngờ một ông già khô héo lại có nhiều máu đến thế."
+msgstr "She was amazed: who would have thought a dried-up old man had so much blood in him."
+
+#: case_01/evidence.json:st_sugden_visit/sugden
+msgid "Sugden và cuộc hẹn 21:15"
+msgstr "Sugden and the 9.15 appointment"
+
+#: case_01/evidence.json:st_sugden_visit/sugden
+msgid "Đến gặp Simeon trước 20:00, và được hẹn quay lại lúc 21:15. Vừa định bấm chuông cửa trước thì nghe tiếng thét."
+msgstr "Called on Simeon just before eight, and was asked to come back at a quarter past nine. He was about to ring the front-door bell when he heard the scream."
+
+#: case_01/evidence.json:st_sugden_call/sugden
+msgid "Sugden: ông Lee gọi cho tôi"
+msgstr "Sugden: Mr Lee telephoned me"
+
+#: case_01/evidence.json:st_sugden_call/sugden
+msgid "Khoảng 17:10 ngày 24/12, Simeon Lee gọi điện về đồn cảnh sát, mời thanh tra đến lúc 20:00."
+msgstr "At about 5.10 p.m. on the 24th, Simeon Lee telephoned the police station and asked the Superintendent to call at eight."
+
+#: case_01/evidence.json:st_sugden_diamonds/sugden
+msgid "Sugden và kim cương"
+msgstr "Sugden and the diamonds"
+
+#: case_01/evidence.json:st_sugden_diamonds/sugden
+msgid "Theo Sugden, Simeon báo mất một túi kim cương thô trị giá khoảng mười nghìn bảng, và nghi hai người trong nhà."
+msgstr "According to Sugden, Simeon reported the theft of a bag of uncut diamonds worth some ten thousand pounds, and suspected two people in the house."
+
+#: case_01/evidence.json:ob_statues
+msgid "Hốc tượng"
+msgstr "The alcove"
+
+#: case_01/evidence.json:ob_statues; case_01/rooms.json:landing; case_01/rooms.json:west_a
+msgid "Hành lang tầng trên"
+msgstr "The upstairs passage"
+
+#: case_01/evidence.json:ob_statues
+msgid "Trong hốc tường gần phòng Simeon có đúng hai bức tượng cẩm thạch trắng."
+msgstr "In the alcove near Simeon's room there are exactly two white marble statues."
+
+#: case_01/evidence.json:ob_pond
+msgid "Nhìn nhầm bên hồ"
+msgstr "A mistake by the pond"
+
+#: case_01/evidence.json:ob_pond
+msgid "Trưa 25/12, từ sân hiên tôi thấy Pilar đi với một người đàn ông bên hồ và đinh ninh là Stephen. Hoá ra là Harry."
+msgstr "At noon on the 25th, from the terrace, I saw Pilar with a man by the pond and was certain it was Stephen. It was Harry."
+
+#: case_01/evidence.json:ev_exchange
+msgid "Giấy của tổng đài"
+msgstr "The exchange's note"
+
+#: case_01/evidence.json:ev_exchange; case_01/evidence.json:ev_station_call; case_01/evidence.json:ev_telegram
+msgid "Đại tá Johnson đưa"
+msgstr "Given to me by Colonel Johnson"
+
+#: case_01/evidence.json:ev_exchange
+msgid "Từ sau bữa tối 24/12 cho tới lúc gọi cảnh sát chỉ có một cuộc gọi: đi Westeringham, từ 20:59 đến 21:04."
+msgstr "From after dinner on the 24th until the police were sent for there was only one call: to Westeringham, from 8.59 to 9.04 p.m."
+
+#: case_01/evidence.json:ev_station_call
+msgid "Phiếu cuộc gọi 17:10"
+msgstr "The 5.10 call slip"
+
+#: case_01/evidence.json:ev_station_call
+msgid "Cuộc gọi lúc 17:10 ngày 24/12 đi từ đồn cảnh sát Addlesfield tới Gorston Hall. Chiều ấy Gorston Hall không gọi tới đồn."
+msgstr "The call at 5.10 p.m. on the 24th was made from Addlesfield police station to Gorston Hall. No call went from the Hall to the station that afternoon."
+
+#: case_01/evidence.json:st_alfred_alibi/alfred
+msgid "Alfred lúc 21:15"
+msgstr "Alfred at 9.15 p.m."
+
+#: case_01/evidence.json:st_alfred_alibi/alfred
+msgid "Ở lại phòng ăn với Harry sau bữa tối. Hai anh em đang to tiếng thì trên đầu có tiếng đổ vỡ."
+msgstr "Stayed in the dining room with Harry after dinner. The brothers were quarrelling when there was a crash overhead."
+
+#: case_01/evidence.json:st_alfred_family/alfred
+msgid "Buổi chiều 24/12"
+msgstr "The afternoon of the 24th"
+
+#: case_01/evidence.json:st_alfred_family/alfred
+msgid "Khoảng 15:30 Simeon gọi cả nhà lên, để mọi người nghe ông gọi luật sư bàn đổi di chúc, rồi mắng từng người và xúc phạm người vợ đã mất. Ông khoe mình có những đứa con rơi khá hơn họ, và bảo tối đó không ai phải lên nữa."
+msgstr "About half past three Simeon had the whole family up to hear him telephone his solicitor about a new will, then abused them one by one and insulted his dead wife. He boasted of better sons born on the wrong side of the blanket, and said no one need come up again that night."
+
+#: case_01/evidence.json:st_alfred_scream/alfred
+msgid "Alfred tả tiếng thét"
+msgstr "Alfred on the scream"
+
+#: case_01/evidence.json:st_alfred_scream/alfred
+msgid "Như tiếng một người hấp hối trong đau đớn."
+msgstr "Like a man dying in agony."
+
+#: case_01/evidence.json:st_alfred_diamonds/alfred
+msgid "Alfred về kim cương"
+msgstr "Alfred on the diamonds"
+
+#: case_01/evidence.json:st_alfred_diamonds/alfred
+msgid "Cha hay lấy kim cương ra ngắm. Không hề nghe ông nói bị mất."
+msgstr "Father often took the diamonds out to look at them. He never said a word about losing any."
+
+#: case_01/evidence.json:st_lydia_scream/lydia
+msgid "Lydia tả tiếng thét"
+msgstr "Lydia on the scream"
+
+#: case_01/evidence.json:st_lydia_scream/lydia; case_01/talk_act_3.json:lydia/scream [uneasy]
+msgid "Như một linh hồn dưới địa ngục."
+msgstr "Like a soul in hell."
+
+#: case_01/evidence.json:st_lydia_diamonds/lydia
+msgid "Lydia về kim cương"
+msgstr "Lydia on the diamonds"
+
+#: case_01/evidence.json:st_lydia_diamonds/lydia
+msgid "Nếu mất kim cương thì ông cụ đã làm ầm cả nhà lên. Bà không nghe gì."
+msgstr "If any diamonds had gone, the old man would have had the house about our ears. She heard nothing."
+
+#: case_01/evidence.json:st_george_call/george
+msgid "George: đang gọi điện"
+msgstr "George: on the telephone"
+
+#: case_01/evidence.json:st_george_call/george
+msgid "Nói rằng đang gọi điện đường dài trong phòng làm việc, vừa nói xong thì có tiếng động."
+msgstr "Says he was making a trunk call from the study, and had just finished when the noise began."
+
+#: case_01/evidence.json:st_george_truth/george
+msgid "George: mười một phút bỏ trống"
+msgstr "George: eleven empty minutes"
+
+#: case_01/evidence.json:st_george_truth/george
+msgid "Cuộc gọi dứt lúc 21:04. Ông nói mình ngồi cân nhắc có nên gọi thêm một cuộc nữa không, suốt mười một phút. Nghe không ổn, nhưng ông không chịu nói thêm."
+msgstr "The call ended at 9.04. He says he sat for eleven minutes wondering whether to make another. It does not ring true, but he will say no more."
+
+#: case_01/evidence.json:st_george_diamonds/george
+msgid "George về kim cương"
+msgstr "George on the diamonds"
+
+#: case_01/evidence.json:st_george_diamonds/george
+msgid "Một món lớn như thế mà mất thì ông phải được biết. Không ai nói gì với ông."
+msgstr "If anything so valuable had gone he ought to have been told. No one said a word to him."
+
+#: case_01/evidence.json:st_magdalene_call/magdalene
+msgid "Magdalene: đang gọi điện"
+msgstr "Magdalene: on the telephone"
+
+#: case_01/evidence.json:st_magdalene_call/magdalene
+msgid "Thoạt đầu nói mình ở phòng khách, rồi đổi lời: đang gọi điện về Westeringham, một mình trong phòng làm việc."
+msgstr "First she said she was in the drawing room; then she changed it: she was telephoning to Westeringham, alone in the study."
+
+#: case_01/evidence.json:st_magdalene_truth/magdalene
+msgid "Magdalene dưới gầm cầu thang"
+msgstr "Magdalene under the stairs"
+
+#: case_01/evidence.json:st_magdalene_truth/magdalene
+msgid "Định gọi lén cho một người đàn ông. Máy bận nên bà nấp ở chỗ treo áo dưới cầu thang, canh cửa phòng làm việc: George không hề ra khỏi đó."
+msgstr "She meant to telephone a man in secret. The line was busy, so she hid among the coats under the stairs and watched the study door: George never left it."
+
+#: case_01/evidence.json:st_magdalene_diamonds/magdalene
+msgid "Magdalene về kim cương"
+msgstr "Magdalene on the diamonds"
+
+#: case_01/evidence.json:st_magdalene_diamonds/magdalene
+msgid "Không biết trong nhà có kim cương, nói gì đến chuyện mất. Bố chồng chưa từng hé răng."
+msgstr "She did not know there were diamonds in the house, let alone that any were lost. Her father-in-law never breathed a word."
+
+#: case_01/evidence.json:st_magdalene_pickup/magdalene
+msgid "Pilar nhặt một vật"
+msgstr "Pilar picked something up"
+
+#: case_01/evidence.json:st_magdalene_pickup/magdalene
+msgid "Khi mọi người vừa vào phòng, Pilar cúi xuống chộp một vật rất nhỏ dưới sàn. Sugden bắt cô đưa lại. Đêm ấy chỉ có Pilar mặc váy trắng."
+msgstr "As they all came into the room, Pilar stooped and snatched up something very small from the floor. Sugden made her hand it over. Only Pilar wore white that night."
+
+#: case_01/evidence.json:st_david_piano/david
+msgid "David: chơi đàn, có vợ bên cạnh"
+msgstr "David: playing, with his wife beside him"
+
+#: case_01/evidence.json:st_david_piano/david
+msgid "Chơi khúc nhạc tang lễ trong phòng nhạc. Hilda ngồi cạnh suốt."
+msgstr "He played a funeral march in the music room. Hilda sat with him the whole time."
+
+#: case_01/evidence.json:st_david_scream/david
+msgid "David tả tiếng thét"
+msgstr "David on the scream"
+
+#: case_01/evidence.json:st_david_scream/david; case_01/talk_act_3.json:david/scream [uneasy]
+msgid "Như một linh hồn bị đày dưới địa ngục."
+msgstr "Like a soul damned in hell."
+
+#: case_01/evidence.json:st_hilda_alibi/hilda
+msgid "Hilda: ở cạnh David"
+msgstr "Hilda: beside David"
+
+#: case_01/evidence.json:st_hilda_alibi/hilda
+msgid "Nói rằng ngồi nghe chồng chơi đàn cho tới lúc có tiếng động."
+msgstr "Says she sat listening to her husband play until the noise began."
+
+#: case_01/evidence.json:st_hilda_scream/hilda
+msgid "Hilda tả tiếng thét"
+msgstr "Hilda on the scream"
+
+#: case_01/evidence.json:st_hilda_scream/hilda
+msgid "Như một thứ không có linh hồn. Giống thú vật hơn là người."
+msgstr "Like a thing without a soul. More like a beast than a human being."
+
+#: case_01/evidence.json:st_harry_alibi/harry
+msgid "Harry lúc 21:15"
+msgstr "Harry at 9.15 p.m."
+
+#: case_01/evidence.json:st_harry_alibi/harry
+msgid "Đang cãi nhau với Alfred trong phòng ăn, ngay dưới phòng Simeon."
+msgstr "Quarrelling with Alfred in the dining room, directly below Simeon's room."
+
+#: case_01/evidence.json:st_harry_scream/harry
+msgid "Harry tả tiếng thét"
+msgstr "Harry on the scream"
+
+#: case_01/evidence.json:st_harry_scream/harry
+msgid "Như con lợn bị chọc tiết."
+msgstr "Like a stuck pig."
+
+#: case_01/evidence.json:ob_harry
+msgid "Điệu bộ của Harry"
+msgstr "Harry's ways"
+
+#: case_01/evidence.json:ob_harry
+msgid "Ngửa hẳn cổ ra sau mà cười. Lấy ngón tay quệt dọc quai hàm. Sống mũi cao."
+msgstr "Throws his head right back when he laughs. Draws a finger along his jaw. A high-bridged nose."
+
+#: case_01/evidence.json:st_stephen_alibi/stephen
+msgid "Stephen lúc 21:15"
+msgstr "Stephen at 9.15 p.m."
+
+#: case_01/evidence.json:st_stephen_alibi/stephen
+msgid "Bật máy hát một mình trong phòng khiêu vũ. Gia nhân nghe thấy tiếng nhạc."
+msgstr "Playing the gramophone, alone in the ballroom. The servants heard the music."
+
+#: case_01/evidence.json:st_stephen_name/stephen
+msgid "Stephen: con trai ông Farr"
+msgstr "Stephen: Mr Farr's son"
+
+#: case_01/evidence.json:st_stephen_name/stephen
+msgid "Tự nhận là con trai duy nhất của Ebenezer Farr, bạn làm ăn cũ của Simeon ở Nam Phi."
+msgstr "Says he is the only son of Ebenezer Farr, Simeon's old partner in South Africa."
+
+#: case_01/evidence.json:st_stephen_grant/stephen
+msgid "Stephen Grant: đi theo một cô gái"
+msgstr "Stephen Grant: following a girl"
+
+#: case_01/evidence.json:st_stephen_grant/stephen
+msgid "Tên thật là Stephen Grant. Nói rằng mình phải lòng Pilar trên tàu, nên mượn tên con trai ông Farr để được vào nhà."
+msgstr "His real name is Stephen Grant. He says he lost his heart to Pilar on the train, and borrowed the name of Mr Farr's son to get into the house."
+
+#: case_01/evidence.json:ob_stephen
+msgid "Điệu bộ của Stephen"
+msgstr "Stephen's ways"
+
+#: case_01/evidence.json:ob_stephen
+msgid "Sống mũi cao. Khi nghĩ ngợi thì lấy ngón tay vuốt dọc quai hàm."
+msgstr "A high-bridged nose. When he thinks, he strokes his jaw with one finger."
+
+#: case_01/evidence.json:st_pilar_family/pilar
+msgid "Pilar: cháu ngoại của Simeon"
+msgstr "Pilar: Simeon's granddaughter"
+
+#: case_01/evidence.json:st_pilar_family/pilar
+msgid "Tự giới thiệu là con gái của Jennifer Lee và ông Estravados."
+msgstr "Introduces herself as the daughter of Jennifer Lee and Señor Estravados."
+
+#: case_01/evidence.json:st_pilar_alibi/pilar
+msgid "Pilar: ở trong phòng mình"
+msgstr "Pilar: in her own room"
+
+#: case_01/evidence.json:st_pilar_alibi/pilar
+msgid "Nói rằng ở trong phòng, đầu kia của nhà, và nghe thấy tiếng thét."
+msgstr "Says she was in her room, at the far end of the house, and heard the scream."
+
+#: case_01/evidence.json:st_pilar_handsome/pilar
+msgid "Pilar về ông ngoại"
+msgstr "Pilar on her grandfather"
+
+#: case_01/evidence.json:st_pilar_handsome/pilar
+msgid "Hồi trẻ ông ngoại chắc đẹp trai lắm. Đẹp trai như ông Sugden. Cô nói thẳng với thanh tra như thế, và ông ta đỏ bừng mặt."
+msgstr "Her grandfather must have been very handsome when he was young. As handsome as Mr Sugden. She said so to the Superintendent's face, and he turned scarlet."
+
+#: case_01/evidence.json:st_pilar_pickup/pilar
+msgid "Vật Pilar nhặt được"
+msgstr "What Pilar picked up"
+
+#: case_01/evidence.json:st_pilar_pickup/pilar
+msgid "Một mẩu cao su rất mỏng, nhăn nhúm, và một cái chốt gỗ nhỏ, dưới sàn phòng Simeon. Sugden bắt cô đưa lại ngay."
+msgstr "A scrap of rubber, very thin and all puckered, and a little wooden peg, on the floor of Simeon's room. Sugden made her give them up at once."
+
+#: case_01/evidence.json:st_horbury_cinema/horbury
+msgid "Horbury ở rạp phim"
+msgstr "Horbury at the pictures"
+
+#: case_01/evidence.json:st_horbury_cinema/horbury
+msgid "Rời nhà ngay trước 20:00, đi xem phim với bạn gái ở rạp ngay dưới dốc, đi bộ năm phút. Cô ấy và người bán vé đều xác nhận."
+msgstr "Left just before eight to go to the pictures with a lady friend, at the cinema just down the hill, five minutes on foot. She and the ticket-seller both bear him out."
+
+#: case_01/evidence.json:st_horbury_call/horbury
+msgid "Cuộc điện thoại 17:10"
+msgstr "The 5.10 telephone call"
+
+#: case_01/evidence.json:st_horbury_call/horbury
+msgid "Nghe lỏm Simeon nói chuyện điện thoại: trộm cắp, kim cương, không biết phải nghi ai, rồi hẹn 20:00. Không biết là ai gọi cho ai."
+msgstr "Overheard Simeon on the telephone: robbery, diamonds, not knowing whom to suspect, then an appointment for eight. He does not know who had rung up whom."
+
+#: case_01/evidence.json:st_tressilian_visit/tressilian
+msgid "Tressilian: người khách trước bữa tối"
+msgstr "Tressilian: the caller before dinner"
+
+#: case_01/evidence.json:st_tressilian_visit/tressilian
+msgid "Sugden đến ngay trước 20:00. Tressilian đưa ông ta lên phòng Simeon. Sau đó không ai trong nhà gặp ông chủ nữa."
+msgstr "Sugden arrived just before eight. Tressilian took him up to Simeon's room. After that no one in the house saw the master again."
+
+#: case_01/evidence.json:st_tressilian_doors/tressilian
+msgid "Tressilian: cửa nẻo"
+msgstr "Tressilian: the doors"
+
+#: case_01/evidence.json:st_tressilian_doors/tressilian
+msgid "Lúc 21:15 mọi cửa ra ngoài đều đã khoá và cài then từ bên trong. Cửa sau thì nhà bếp luôn có người."
+msgstr "At 9.15 every outside door was already locked and bolted on the inside. As for the back door, there is always someone in the kitchen."
+
+#: case_01/evidence.json:st_tressilian_lydia/tressilian
+msgid "Tressilian: bà Lydia bên cửa sổ"
+msgstr "Tressilian: Mrs Lydia at the window"
+
+#: case_01/evidence.json:st_tressilian_lydia/tressilian
+msgid "Một hai phút trước tiếng động, thấy Lydia đứng ở cửa sổ phòng khách nhìn ra ngoài. Nhưng mắt ông kém, ông nhận ra bà nhờ cái váy."
+msgstr "A minute or two before the noise he saw Lydia at the drawing-room window, looking out. But his sight is poor; he knew her by her dress."
+
+#: case_01/evidence.json:st_tressilian_same/tressilian
+msgid "Tressilian: vẫn người ấy"
+msgstr "Tressilian: the same man again"
+
+#: case_01/evidence.json:st_tressilian_same/tressilian
+msgid "Mở cửa cho Harry rồi cho Stephen, ông cứ ngỡ chuyện này đã xảy ra rồi, như thể vẫn là người ấy đứng ở bậc cửa."
+msgstr "When he opened the door to Harry, and then to Stephen, he felt it had all happened before, as if it were the same man standing on the step."
+
+#: case_01/evidence.json:st_sugden_county/sugden
+msgid "Sugden kể chuyện cũ"
+msgstr "Sugden tells an old story"
+
+#: case_01/evidence.json:st_sugden_county/sugden
+msgid "Là người hạt bên cạnh. Nghe kể rằng Simeon từng trả tiền cho các cô gái rồi gả họ đi cho xong chuyện."
+msgstr "He comes from the next county. He has heard that Simeon used to pay his girls off and marry them to somebody, to be done with it."
+
+#: case_01/evidence.json:ob_sugden
+msgid "Điệu bộ của Sugden"
+msgstr "Sugden's ways"
+
+#: case_01/evidence.json:ob_sugden
+msgid "Cao lớn, sống mũi cao. Vừa nghĩ vừa lấy ngón tay vuốt quai hàm."
+msgstr "A tall man with a high-bridged nose. When he thinks, he strokes his jaw with one finger."
+
+#: case_01/evidence.json:ob_sugden_laugh
+msgid "Tiếng cười của Sugden"
+msgstr "Sugden's laugh"
+
+#: case_01/evidence.json:ob_sugden_laugh
+msgid "Ngửa hẳn cổ ra sau mà cười. Tôi đã thấy đúng cái cười ấy một lần rồi, bên hồ."
+msgstr "He throws his head right back when he laughs. I have seen that very laugh before, by the pond."
+
+#: case_01/evidence.json:ev_fake
+msgid "Mẩu cao su và chốt gỗ"
+msgstr "A bit of rubber and a peg"
+
+#: case_01/evidence.json:ev_fake
+msgid "Sugden đưa"
+msgstr "Handed over by Sugden"
+
+#: case_01/evidence.json:ev_fake
+msgid "Một miếng cao su hồng hình tam giác, dày và phẳng, mép cắt thẳng, cùng một cái chốt gỗ thô. Sugden nói đó là thứ Pilar nhặt được."
+msgstr "A triangle of pink rubber, thick and flat, with straight-cut edges, and a rough wooden peg. Sugden says this is what Pilar picked up."
+
+#: case_01/evidence.json:ev_sponge
+msgid "Phòng Simeon, trên tủ rửa mặt"
+msgstr "Simeon's room, on the washstand"
+
+#: case_01/evidence.json:ev_sponge
+msgid "Túi cao su hồng của Simeon. Một góc bị cắt, vết cắt còn mới."
+msgstr "Simeon's pink rubber sponge-bag. A corner has been cut away, quite recently."
+
+#: case_01/evidence.json:ev_pebbles
+msgid "Sỏi lạ ở Biển Chết"
+msgstr "Strange pebbles in the Dead Sea"
+
+#: case_01/evidence.json:ev_pebbles
+msgid "Bồn đá ngoài sân hiên"
+msgstr "The stone trough on the terrace"
+
+#: case_01/evidence.json:ev_pebbles
+msgid "Lẫn trong sỏi của Lydia là những viên kim cương thô. Kẻ lấy chúng không cần tiền."
+msgstr "Among Lydia's pebbles are uncut diamonds. Whoever took them was not after money."
+
+#: case_01/evidence.json:ev_portrait
+msgid "Chân dung Simeon thời trẻ"
+msgstr "Portrait of Simeon as a young man"
+
+#: case_01/evidence.json:ev_portrait; case_01/evidence.json:ob_jennifer; case_01/rooms.json:passage
+msgid "Hành lang cửa vườn"
+msgstr "The garden passage"
+
+#: case_01/evidence.json:ev_portrait
+msgid "Sống mũi cao, quai hàm dài, đầu hơi ngửa ra sau. Nhìn cứ như Harry mười năm trước."
+msgstr "A high-bridged nose, a long jaw, the head a little thrown back. It might be Harry, ten years ago."
+
+#: case_01/evidence.json:ob_jennifer
+msgid "Con gái Simeon, mẹ của Pilar. Tóc vàng, mắt xanh. Người cha trong mặt dây chuyền của Pilar cũng mắt xanh. Còn mắt Pilar thì màu nâu."
+msgstr "Simeon's daughter, Pilar's mother. Golden hair, blue eyes. The father in Pilar's locket has blue eyes too. But Pilar's eyes are brown."
+
+#: case_01/evidence.json:ev_moustache
+msgid "Bộ ria giả"
+msgstr "The false moustache"
+
+#: case_01/evidence.json:ev_moustache
+msgid "Mua ở làng"
+msgstr "Bought in the village"
+
+#: case_01/evidence.json:ev_moustache
+msgid "Ướm lên bức chân dung thì người trong tranh không còn giống Harry nữa. Tôi nhận ra ngay khuôn mặt ấy."
+msgstr "Held up to the portrait, it makes the man in the picture look like Harry no longer. I knew that face at once."
+
+#: case_01/evidence.json:ev_telegram
+msgid "Điện tín từ Nam Phi"
+msgstr "The cable from South Africa"
+
+#: case_01/evidence.json:ev_telegram
+msgid "Con trai duy nhất của Ebenezer Farr đã chết hai năm trước."
+msgstr "Ebenezer Farr's only son died two years ago."
+
+#: case_01/evidence.json:st_stephen_truth/stephen
+msgid "Stephen: con trai của Simeon"
+msgstr "Stephen: Simeon's son"
+
+#: case_01/evidence.json:st_stephen_truth/stephen
+msgid "Con ngoài giá thú của Simeon ở Nam Phi. Đến Gorston Hall chỉ để nhìn mặt cha mình, từ trước cả khi gặp Pilar trên tàu."
+msgstr "Simeon's natural son, from South Africa. He came to Gorston Hall only to see what his father was like, and had meant to before he ever met Pilar on the train."
+
+#: case_01/evidence.json:st_stephen_three/stephen
+msgid "Đêm án mạng, chạy qua hốc tường trên hành lang, anh nhớ là thấy ba bóng trắng. Hốc ấy chỉ có hai bức tượng."
+msgstr "On the night of the murder, running past the alcove, he remembers three white figures. The alcove holds only two statues."
+
+#: case_01/evidence.json:ev_scream_test
+msgid "Thử tiếng thét"
+msgstr "Testing the scream"
+
+#: case_01/evidence.json:ev_scream_test
+msgid "Tôi hét thật to trong phòng Simeon. Đứng trong phòng Pilar thì không nghe thấy gì."
+msgstr "I screamed at the top of my voice in Simeon's room. In Pilar's room, nothing could be heard."
+
+#: case_01/evidence.json:ev_passport
+msgid "Hộ chiếu của Pilar"
+msgstr "Pilar's passport"
+
+#: case_01/evidence.json:ev_passport
+msgid "Pilar đưa"
+msgstr "Shown to me by Pilar"
+
+#: case_01/evidence.json:ev_passport
+msgid "Lấm bùn. Cô nói lỡ tay làm văng qua cửa sổ, giữa ngày đông giá rét mà cửa sổ lại mở."
+msgstr "Muddy. She says she knocked it out of the window by accident: an open window, in the depths of winter."
+
+#: case_01/evidence.json:st_pilar_corridor/pilar
+msgid "Pilar: đi ngang hành lang"
+msgstr "Pilar: passing along the passage"
+
+#: case_01/evidence.json:st_pilar_corridor/pilar
+msgid "Đổi lời: lúc có tiếng thét, cô chỉ tình cờ đi ngang hành lang."
+msgstr "She changes her story: when the scream came, she just happened to be in the passage."
+
+#: case_01/evidence.json:st_pilar_truth/pilar
+msgid "Pilar trong hốc tượng"
+msgstr "Pilar in the alcove"
+
+#: case_01/evidence.json:st_pilar_truth/pilar
+msgid "Định lên gặp ông ngoại, thấy một người phụ nữ đứng trước cửa phòng thì nấp vào hốc tượng. Rồi có tiếng đổ vỡ, rồi tiếng thét."
+msgstr "She was going up to see her grandfather, saw a woman at his door, and hid among the statues. Then came the crash, and then the scream."
+
+#: case_01/evidence.json:st_hilda_truth/hilda
+msgid "Hilda trước cửa phòng Simeon"
+msgstr "Hilda outside Simeon's door"
+
+#: case_01/evidence.json:st_hilda_truth/hilda
+msgid "Lên báo là vợ chồng bà đi ngay trong đêm. Gõ cửa, không ai đáp. Cửa khoá. Rồi mọi thứ trong phòng sập xuống cùng một lúc, rồi mới có tiếng thét. Không ai đi ra khỏi phòng."
+msgstr "She went up to say that she and David were leaving that night. She knocked; no answer. The door was locked. Then everything in the room came down at once, and only then the scream. No one came out."
+
+#: case_01/evidence.json:st_pilar_balloon/pilar
+msgid "Pilar và quả bóng bay"
+msgstr "Pilar and the balloon"
+
+#: case_01/evidence.json:st_pilar_balloon/pilar
+msgid "Quả bóng nổ. Cô nhìn mẩu cao su trong tay rồi buột miệng: thứ cô nhặt trong phòng ông ngoại cũng là như vậy, chỉ khác màu hồng sẫm."
+msgstr "The balloon burst. She looked at the scrap in her hand and said, before she could stop herself: the thing she picked up in her grandfather's room was just the same, only a deeper pink."
+
+#: case_01/evidence.json:ev_ball; case_01/rooms.json:pilar
+msgid "Phòng Pilar"
+msgstr "Pilar's room"
+
+#: case_01/evidence.json:ev_ball
+msgid "Lấy từ cửa trước, đặt chênh vênh trên cánh cửa phòng Pilar. Ai đó muốn cô im lặng mãi mãi."
+msgstr "Taken from the front door and balanced on top of Pilar's. Someone wanted her silent for good."
+
+#: case_01/evidence.json:st_pilar_name/pilar
+msgid "Conchita Lopez"
+msgstr "Conchita Lopez"
+
+#: case_01/evidence.json:st_pilar_name/pilar
+msgid "Pilar thật đã chết ở Tây Ban Nha khi xe trúng bom. Cô là bạn đồng hành, cầm hộ chiếu của bạn rồi đến Anh."
+msgstr "The real Pilar died in Spain, when a bomb hit their car. This girl was her companion. She took her friend's passport and came to England."
+
+#: case_01/evidence.json:st_family_diamonds
+msgid "Cả nhà không ai nghe chuyện mất trộm"
+msgstr "No one in the house heard of a theft"
+
+#: case_01/evidence.json:st_family_diamonds
+msgid "Alfred, Lydia, George và Magdalene đều nói như nhau: Simeon chưa từng nhắc chuyện kim cương bị mất."
+msgstr "Alfred, Lydia, George and Magdalene all say the same: Simeon never spoke of losing any diamonds."
+
+#: case_01/evidence.json:ev_screams
+msgid "Năm cách tả một tiếng thét"
+msgstr "Five ways to describe a scream"
+
+#: case_01/evidence.json:ev_screams
+msgid "Alfred: người hấp hối. Lydia và David: linh hồn dưới địa ngục. Hilda: thứ không có linh hồn. Harry: con lợn bị chọc tiết. Không ai nghe ra giọng của Simeon."
+msgstr "Alfred: a man dying. Lydia and David: a soul in hell. Hilda: a thing without a soul. Harry: a stuck pig. Not one of them recognised Simeon's voice."
+
+#: case_01/evidence.json:ev_gestures
+msgid "Cử chỉ giống nhau"
+msgstr "The same gestures"
+
+#: case_01/evidence.json:ev_gestures
+msgid "Harry, Stephen và Sugden: cùng sống mũi cao, cùng thói quen lấy ngón tay vuốt quai hàm. Harry và Sugden còn ngửa cổ cười y như nhau. Từ xa, tôi đã nhầm người nọ với người kia."
+msgstr "Harry, Stephen and Sugden: the same high-bridged nose, the same finger stroking the jaw. Harry and Sugden even laugh alike, head thrown back. From a distance I took one man for another."
+
+#: case_01/evidence.json:st_david_truth/david
+msgid "David nói thật"
+msgstr "David tells the truth"
+
+#: case_01/evidence.json:st_david_truth/david
+msgid "Biết Hilda đã rời phòng nhưng im lặng, vì sợ cho vợ."
+msgstr "He knew Hilda had left the room, and kept silent because he was afraid for her."
+
+#: case_01/films.json:intro/mountain
+msgid "Tháng Mười Hai, nước Anh. Trên sườn núi, giữa rừng, Gorston Hall đợi khách về ăn Giáng sinh."
+msgstr "December, in England. On a mountainside, deep in the forest, Gorston Hall awaits its guests for Christmas."
+
+#: case_01/films.json:intro/tressilian; case_01/people.json:tressilian
+msgid "Tressilian"
+msgstr "Tressilian"
+
+#: case_01/films.json:intro/tressilian
+msgid "Quản gia. Gần bốn mươi năm trong nhà này."
+msgstr "The butler. Nearly forty years in this house."
+
+#: case_01/films.json:intro/simeon
+msgid "Chủ nhà là Simeon Lee, triệu phú kim cương, già yếu và gần như không rời khỏi phòng. Năm nay ông gọi tất cả các con về."
+msgstr "The master is Simeon Lee, who made his millions in diamonds. Old, frail, he hardly leaves his room. This year he has sent for all his children."
+
+#: case_01/films.json:intro/alfred; bảng tên trên cửa
+msgid "Alfred và Lydia"
+msgstr "Alfred and Lydia"
+
+#: case_01/films.json:intro/alfred
+msgid "Con trai cả và vợ. Sống ở đây từ trước."
+msgstr "The eldest son and his wife. They have always lived here."
+
+#: case_01/films.json:intro/george; bảng tên trên cửa
+msgid "George và Magdalene"
+msgstr "George and Magdalene"
+
+#: case_01/films.json:intro/george
+msgid "Con trai thứ, nghị sĩ hạt Westeringham, và người vợ trẻ."
+msgstr "The second son, Member of Parliament for Westeringham, and his young wife."
+
+#: case_01/films.json:intro/david; bảng tên trên cửa
+msgid "David và Hilda"
+msgstr "David and Hilda"
+
+#: case_01/films.json:intro/david
+msgid "Anh xa nhà từ khi mẹ mất. Lần này anh về, vì vợ khuyên."
+msgstr "He has kept away since his mother died. He comes now because his wife thinks he should."
+
+#: case_01/films.json:intro/harry; bảng tên trên cửa
+msgid "Harry"
+msgstr "Harry"
+
+#: case_01/films.json:intro/harry
+msgid "Đứa con phóng đãng. Trở lại mà không ai được báo trước."
+msgstr "The black sheep. Home again, and nobody was warned."
+
+#: case_01/films.json:intro/pilar
+msgid "Pilar"
+msgstr "Pilar"
+
+#: case_01/films.json:intro/pilar
+msgid "Cháu ngoại, từ Tây Ban Nha. Chưa ai trong nhà từng gặp."
+msgstr "The granddaughter, from Spain. No one in the house has ever met her."
+
+#: case_01/films.json:intro/stephen; case_01/people.json:stephen; bảng tên trên cửa
+msgid "Stephen Farr"
+msgstr "Stephen Farr"
+
+#: case_01/films.json:intro/stephen
+msgid "Khách từ Nam Phi. Nói mình là con một người bạn cũ của Simeon."
+msgstr "A visitor from South Africa. He says he is the son of an old friend of Simeon's."
+
+#: case_01/films.json:intro/horbury; case_01/people.json:horbury
+msgid "Horbury"
+msgstr "Horbury"
+
+#: case_01/films.json:intro/horbury
+msgid "Người hầu riêng của Simeon. Đi lại êm như mèo."
+msgstr "Simeon's manservant. He moves about as softly as a cat."
+
+#: case_01/films.json:intro/quarrel
+msgid "24/12, 15:30. Simeon gọi cả nhà lên phòng. Ông để họ nghe mình bàn chuyện đổi di chúc, rồi mắng từng người một. Và ông cười."
+msgstr "24th December, half past three. Simeon lets the family hear him talk of a new will, then abuses them one by one. And he laughs."
+
+#: case_01/films.json:intro/night
+msgid "Đêm xuống. Trời trở lạnh, sắp có sương giá."
+msgstr "Night falls. It is turning cold. There will be frost."
+
+#: case_01/films.json:intro/dining
+msgid "Ăn tối xong, cả nhà tản ra mỗi người một nơi."
+msgstr "Dinner is over. The family scatters through the house."
+
+#: case_01/films.json:intro/scream
+msgid "Có người đang đàn khúc tang lễ, giữa đêm Giáng sinh."
+msgstr "Someone is playing a funeral march, on Christmas Eve."
+
+#: case_01/films.json:intro/scream; case_01/timeline.json:
+msgid "21:15"
+msgstr "9.15 p.m."
+
+#: case_01/films.json:intro/scream
+msgid ""
+msgstr "Language: en\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+
+#: case_01/films.json:intro/scream
+msgid "Trên gác, đồ đạc đổ ầm ầm. Rồi một tiếng thét kéo dài, tắt dần như bị bóp nghẹt."
+msgstr "Upstairs, a crash of furniture. Then one long scream, dying away as if it were choked."
+
+#: case_01/films.json:intro/door
+msgid "Cửa khoá trái từ bên trong."
+msgstr "Locked, on the inside."
+
+#: case_01/films.json:intro/mills
+msgid "“Cối xay của Chúa nghiền chậm…”"
+msgstr "“The mills of God grind slowly…”"
+
+#: case_01/films.json:intro/mills
+msgid "Một giọng nói khẽ, ở ngưỡng cửa"
+msgstr "A low voice, in the doorway"
+
+#: case_01/films.json:intro/johnson
+msgid "Cách đó vài dặm, đại tá Johnson đang ngồi bên lò sưởi với một người khách. Điện thoại reo. Người khách ấy là Hercule Poirot."
+msgstr "A few miles away, Colonel Johnson sits by the fire with a guest. The telephone rings. The guest is Hercule Poirot."
+
+#: case_01/finale.json:opening [johnson:calm]
+msgid "Mọi người đã đủ mặt, ông Poirot."
+msgstr "Everyone is here, Poirot."
+
+#: case_01/finale.json:opening [P]
+msgid "Thưa quý vị. Kẻ giết Simeon Lee đang ở trong phòng này."
+msgstr "Ladies and gentlemen. The murderer of Simeon Lee is in this room."
+
+#: case_01/finale.json:opening [george:angry]
+msgid "Vô lý! Tôi phản đối!"
+msgstr "Preposterous! I protest!"
+
+#: case_01/finale.json:opening [P]
+msgid "Ngài cứ phản đối, thưa ngài. Còn tôi thì chứng minh."
+msgstr "Protest, monsieur, by all means. And I, I shall prove it."
+
+#: case_01/finale.json:opening [P]
+msgid "Ai ở đây cũng có lý do. Vì tiền, vì nợ, vì một người mẹ. Tôi không hỏi ai muốn giết ông ấy. Tôi hỏi ai đã giết."
+msgstr "Everyone here had a reason. For money, for a debt, for a mother. I do not ask who wished to kill him. I ask who did."
+
+#: case_01/finale.json:opening [harry:smile]
+msgid "Vậy thì mời ông. Tôi cũng đang muốn biết mình có giết cha không đây."
+msgstr "By all means, then. I'd rather like to know myself whether I killed the old man."
+
+#: case_01/finale.json:again [johnson:calm]
+msgid "Mọi người vẫn ngồi đây cả, ông Poirot. Ta nói tiếp từ chỗ lúc nãy."
+msgstr "We're all still here, Poirot. Let's take it up where you left off."
+
+#: case_01/finale.json:steps/time
+msgid "Simeon Lee chết lúc nào?"
+msgstr "When did Simeon Lee die?"
+
+#: case_01/finale.json:steps/time
+msgid "Tôi cần kết luận về giờ chết."
+msgstr "I need my conclusion about the time of death."
+
+#: case_01/finale.json:steps/time [P]
+msgid "Không phải 21:15. Lúc ấy ông đã chết hơn một giờ rồi."
+msgstr "Not at a quarter past nine. By then he had been dead for more than an hour."
+
+#: case_01/finale.json:steps/time [harry:angry]
+msgid "Nhưng cả nhà đều nghe thấy ông thét!"
+msgstr "But the whole house heard him scream!"
+
+#: case_01/finale.json:steps/time [johnson:uneasy]
+msgid "Ông Poirot, cái đó đâu có cho biết ông ấy chết lúc nào?"
+msgstr "But Poirot, surely that doesn't tell us when he died?"
+
+#: case_01/finale.json:steps/scream
+msgid "Vậy tiếng thét lúc 21:15 là gì?"
+msgstr "Then what was the scream at a quarter past nine?"
+
+#: case_01/finale.json:steps/scream
+msgid "Tôi cần kết luận về tiếng thét."
+msgstr "I need my conclusion about the scream."
+
+#: case_01/finale.json:steps/scream [P]
+msgid "Quý vị nghe thấy một quả bóng. Loại bán ở hội chợ, khi xì hơi thì rú lên như lợn bị chọc tiết."
+msgstr "What you heard was a balloon. The kind they sell at fairs: when the air runs out, it squeals like a stuck pig."
+
+#: case_01/finale.json:steps/scream/poirot
+msgid "Kẻ ấy đứng dưới cửa sổ, kéo một sợi dây. Bàn ghế đổ, chốt bật ra, quả bóng thét."
+msgstr "He stood beneath the window and pulled a cord. The furniture came down, the peg flew out, and the balloon screamed."
+
+#: case_01/finale.json:steps/scream [pilar:shock]
+msgid "Cái mẩu cao su! Là cái tôi đã nhặt!"
+msgstr "The bit of rubber! It's what I picked up!"
+
+#: case_01/finale.json:steps/scream [lydia:uneasy]
+msgid "Tôi không hiểu. Cái đó đâu có thét được, thưa ông?"
+msgstr "I don't understand. Surely a thing like that can't scream?"
+
+#: case_01/finale.json:steps/door
+msgid "Cửa khoá trái từ bên trong. Hắn ra bằng cách nào?"
+msgstr "The door was locked on the inside. How did he get out?"
+
+#: case_01/finale.json:steps/door
+msgid "Tôi cần kết luận về ổ khoá."
+msgstr "I need my conclusion about the lock."
+
+#: case_01/finale.json:steps/door [P]
+msgid "Hắn đi ra bằng cửa, như mọi người. Rồi kẹp đầu chìa bằng một cái kìm, và xoay từ bên ngoài."
+msgstr "He walked out by the door, like anyone else. Then he gripped the end of the key with a pair of pliers, and turned it from outside."
+
+#: case_01/finale.json:steps/door [stephen:uneasy]
+msgid "Còn chúng tôi thì hì hục phá cái cửa ấy."
+msgstr "And there we were, breaking our backs to smash that door down."
+
+#: case_01/finale.json:steps/door [alfred:sad]
+msgid "Nhưng còn cánh cửa, ông Poirot? Cánh cửa khoá trái kia mà."
+msgstr "But the door, Mr Poirot? The door was locked on the inside."
+
+#: case_01/finale.json:steps/diamonds
+msgid "Còn những viên kim cương bị mất trộm?"
+msgstr "And the stolen diamonds?"
+
+#: case_01/finale.json:steps/diamonds
+msgid "Tôi cần kết luận về vụ trộm."
+msgstr "I need my conclusion about the theft."
+
+#: case_01/finale.json:steps/diamonds [P]
+msgid "Chẳng có vụ trộm nào. Kim cương vẫn nằm ngoài hiên, giữa đám sỏi của bà Lydia."
+msgstr "There was no theft. The diamonds are still out on the terrace, among Madame Lydia's pebbles."
+
+#: case_01/finale.json:steps/diamonds [P]
+msgid "Cả nhà không ai nghe Simeon nói mất gì. Chỉ có một người kể với tôi chuyện ấy. Một người thôi."
+msgstr "No one in this house heard Simeon speak of any loss. Only one person told me that story. One, and no more."
+
+#: case_01/finale.json:steps/diamonds [magdalene:uneasy]
+msgid "Thế còn kim cương thì sao? Ai lấy chúng?"
+msgstr "But then the diamonds? Who took them?"
+
+#: case_01/finale.json:steps/culprit
+msgid "Vậy thì ai đã giết Simeon Lee?"
+msgstr "Then who killed Simeon Lee?"
+
+#: case_01/finale.json:steps/culprit [P]
+msgid "Kẻ giết Simeon Lee là {name}."
+msgstr "The murderer of Simeon Lee is {name}."
+
+#: case_01/finale.json:steps/culprit [P]
+msgid "Đêm đầu tiên tới đây, tôi đã gặp một hồn ma: khuôn mặt Simeon Lee, trên một người đang sống."
+msgstr "On my first night here I met a ghost: the face of Simeon Lee, on a living man."
+
+#: case_01/finale.json:steps/culprit [N]
+msgid "Không ai nhúc nhích. Than trong lò đổ xuống một tiếng rất khẽ."
+msgstr "No one stirs. The coals in the grate settle with a small, soft sound."
+
+#: case_01/finale.json:steps/motive
+msgid "Vì sao Sugden giết Simeon Lee?"
+msgstr "Why did Sugden kill Simeon Lee?"
+
+#: case_01/finale.json:steps/motive
+msgid "Tôi cần kết luận về khuôn mặt của Simeon."
+msgstr "I need my conclusion about Simeon's face."
+
+#: case_01/finale.json:steps/motive [P]
+msgid "Hãy nhìn bức chân dung ngoài hành lang, rồi nhìn ông ấy. Cái mũi. Quai hàm. Cách ông ấy lấy tay vuốt cằm."
+msgstr "Look at the portrait in the passage, and then look at him. The nose. The jaw. The way he strokes his chin."
+
+#: case_01/finale.json:steps/motive [P]
+msgid "Simeon từng đưa tiền cho một cô gái rồi gả cô đi cho xong chuyện. Bà ấy có một người con trai."
+msgstr "Simeon once gave a girl some money and married her off, to be rid of her. She had a son."
+
+#: case_01/finale.json:steps/motive [sugden:angry]
+msgid "Mẹ tôi! Ông ta quẳng cho mẹ tôi một nắm tiền, rồi quên là có tôi trên đời!"
+msgstr "My mother! He tossed her a handful of money and forgot I'd ever been born!"
+
+#: case_01/finale.json:steps/motive [sugden:angry]
+msgid "Tôi đợi nửa đời người. Quỷ tha ma bắt ông ta đi! Tôi làm đấy, và tôi mừng là mình đã làm!"
+msgstr "Half my life I've waited. Damn his soul! Yes, I did it, and I'm glad I did it!"
+
+#: case_01/finale.json:steps/motive [alfred:shock]
+msgid "Một người em... Lạy Chúa tôi."
+msgstr "A brother... Good God."
+
+#: case_01/finale.json:steps/motive [harry:calm]
+msgid "Vậy ra cha còn một đứa con nữa. Nó ngồi với chúng ta suốt mấy hôm nay."
+msgstr "So the old man had one more son. And he's been sitting among us all this time."
+
+#: case_01/finale.json:steps/motive [N]
+msgid "Không ai nói gì. Ngoài hiên, gió thổi qua rặng thuỷ tùng."
+msgstr "No one speaks. Out on the terrace the wind moves through the yews."
+
+#: case_01/finale.json:steps/motive [sugden:smile]
+msgid "Thấy chưa, thưa đại tá. Ông ấy làm gì có lý do nào."
+msgstr "You see, sir? He can't find a shred of a reason."
+
+#: case_01/finale.json:steps/motive [johnson:uneasy]
+msgid "Nhưng vì cớ gì chứ? Cậu ấy còn chẳng quen ông cụ!"
+msgstr "But why, man? The fellow didn't even know him!"
+
+#: case_01/finale.json:trials [alfred:shock]
+msgid "Tôi ư? Cả đời tôi ở bên cha tôi. Ông... ông không thể nghĩ thế được."
+msgstr "I? I've spent my whole life at my father's side. You... you can't believe that."
+
+#: case_01/finale.json:trials [harry:angry]
+msgid "Nghe này. Tôi với Alfred chẳng ưa gì nhau, ai cũng biết. Nhưng lúc trên gác đổ ầm, anh ấy đang quát vào mặt tôi."
+msgstr "Look here. There's no love lost between Alfred and me, everyone knows it. But when the crash came he was bellowing in my face."
+
+#: case_01/finale.json:trials [harry:smile]
+msgid "Di chúc à? Alfred mà ham tiền thì đã bỏ cái nhà này đi từ hai mươi năm trước rồi."
+msgstr "The will? If Alfred cared about money he'd have cleared out of this house twenty years ago."
+
+#: case_01/finale.json:trials [harry:calm]
+msgid "Đấy, chính ông ghi lời chúng tôi còn gì. Cả nhà nghe thấy chúng tôi cãi nhau."
+msgstr "There you are. You took it down yourself. The whole house heard us going at it."
+
+#: case_01/finale.json:trials [harry:calm]
+msgid "Cái đó thì dính gì tới Alfred? Anh ấy ngồi ngay trước mặt tôi."
+msgstr "What's that to do with Alfred? He was sitting right in front of me."
+
+#: case_01/finale.json:trials [lydia:uneasy]
+msgid "Ông vừa nói kẻ ấy kéo dây từ dưới vườn. Còn tôi thì chạy lên cầu thang ngay sau lưng chồng tôi."
+msgstr "You have just told us the man pulled a cord from the garden. I ran up those stairs directly behind my husband."
+
+#: case_01/finale.json:trials [lydia:calm]
+msgid "Ai trong nhà cũng biết mấy khu vườn của tôi, thưa ông. Cả khách nữa."
+msgstr "Everyone in the house knows my gardens, Mr Poirot. The guests, too."
+
+#: case_01/finale.json:trials [lydia:uneasy]
+msgid "Chính ông vừa chứng minh là hắn đứng ngoài nhà. Sao giờ ông lại chỉ vào chồng tôi?"
+msgstr "You have just proved that he was outside the house. Then why do you point at my husband?"
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Cửa nẻo cài then từ bên trong cả, ông bạn ạ. Alfred ra vườn bằng lối nào?"
+msgstr "Every door was bolted on the inside, my dear fellow. How did Alfred get into the garden?"
+
+#: case_01/finale.json:trials [lydia:smile]
+msgid "Động cơ thì tôi có thừa, tôi xin nhận. Còn gì nữa nào, thưa ông?"
+msgstr "I had plenty of motive, I admit it freely. And what else have you, Mr Poirot?"
+
+#: case_01/finale.json:trials [tressilian:uneasy]
+msgid "Thưa ông, lúc ấy tôi vào lấy khay cà phê. Bà chủ đang đứng bên cửa sổ phòng khách."
+msgstr "I had gone in for the coffee tray, sir. Madam was standing by the drawing-room window."
+
+#: case_01/finale.json:trials [P]
+msgid "Mắt ông kém. Ông chỉ thấy một cái váy, bên tấm màn."
+msgstr "Your sight is poor. You saw a dress, beside a curtain."
+
+#: case_01/finale.json:trials [lydia:smile]
+msgid "Thì tôi đang mặc nó mà, thưa ông."
+msgstr "But I was inside it, Mr Poirot."
+
+#: case_01/finale.json:trials [tressilian:calm]
+msgid "Tôi già rồi, nhưng bà chủ thì tôi không nhầm được, thưa ông."
+msgstr "I am an old man, sir, but I could not mistake my mistress."
+
+#: case_01/finale.json:trials [alfred:angry]
+msgid "Sao ông dám! Vợ tôi chịu đựng cha tôi bao nhiêu năm, chỉ vì tôi!"
+msgstr "How dare you! My wife put up with my father all those years, and only for my sake!"
+
+#: case_01/finale.json:trials [lydia:calm]
+msgid "Nếu là tôi, tôi có đem giấu kim cương vào ngay khu vườn của mình không, thưa ông?"
+msgstr "If it had been I, should I have hidden the diamonds in my own garden, Mr Poirot?"
+
+#: case_01/finale.json:trials [alfred:angry]
+msgid "Thế mà ông gọi là bằng chứng ư?"
+msgstr "And you call that proof?"
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Bà ấy ở trong phòng khách. Còn sợi dây thì phải kéo từ dưới vườn. Chính ông nói thế, ông bạn."
+msgstr "She was in the drawing room. The cord had to be pulled from the garden. You said so yourself, my dear fellow."
+
+#: case_01/finale.json:trials [george:angry]
+msgid "Cái gì? Tôi là nghị sĩ Quốc hội! Tôi sẽ đưa chuyện này ra Bộ Nội vụ!"
+msgstr "What? I am a Member of Parliament! I shall take this to the Home Office!"
+
+#: case_01/finale.json:trials [magdalene:angry]
+msgid "George ở trong phòng làm việc! Tôi canh cửa suốt, anh ấy có ra đâu!"
+msgstr "George was in the study! I watched that door the whole time, and he never came out!"
+
+#: case_01/finale.json:trials [george:uneasy]
+msgid "Tôi ngồi cân nhắc! Cân nhắc thì phạm tội gì?"
+msgstr "I was considering! Since when is it a crime to consider?"
+
+#: case_01/finale.json:trials [magdalene:uneasy]
+msgid "Điện thoại dứt lúc 21:04, phải. Rồi anh ấy ngồi lì trong đó. Tôi đứng mỏi cả chân!"
+msgstr "The telephone stopped at four minutes past nine, yes. Then he just sat there. My feet were killing me!"
+
+#: case_01/finale.json:trials [magdalene:angry]
+msgid "Thế thì sao? Anh ấy vẫn không hề ra khỏi phòng."
+msgstr "Well, what of it? He still never left the room."
+
+#: case_01/finale.json:trials [harry:smile]
+msgid "George mà ra vườn giữa đêm đông ấy à? Anh ấy còn chẳng dám cãi cha một câu."
+msgstr "George, out in the garden on a winter's night? He never even dared answer Father back."
+
+#: case_01/finale.json:trials [george:uneasy]
+msgid "Cha có doạ bớt tiền của tôi, nhưng... nhưng đó là chuyện trong nhà!"
+msgstr "Father did threaten to cut my allowance, but... but that's a family matter!"
+
+#: case_01/finale.json:trials [harry:smile]
+msgid "Thôi nào, ông Poirot. Ông nhìn anh ấy đi."
+msgstr "Oh, come, Poirot. Just look at him."
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Vợ ông ấy canh cửa phòng. Cửa ra vườn thì cài then. Không ổn rồi, ông bạn ạ."
+msgstr "His own wife was watching the study door, and the garden door was bolted. It won't do, my dear fellow."
+
+#: case_01/finale.json:trials [magdalene:shock]
+msgid "Tôi? Không! George, anh nói gì đi chứ! Họ vu cho em kìa!"
+msgstr "Me? No! George, say something! They're putting it on me!"
+
+#: case_01/finale.json:trials [george:angry]
+msgid "Vợ tôi rất nhạy cảm, thưa ông! Cô ấy còn không dám nhìn vào căn phòng đó!"
+msgstr "My wife is a very sensitive woman, sir! She couldn't even look into that room!"
+
+#: case_01/finale.json:trials [magdalene:uneasy]
+msgid "Tôi nấp ở chỗ treo áo vì chuyện riêng! Chuyện riêng thôi!"
+msgstr "I was hiding in the coats about something private! Private, that's all!"
+
+#: case_01/finale.json:trials [magdalene:angry]
+msgid "Phải, tôi có nói dối! Nói dối chuyện điện thoại đâu phải là giết người!"
+msgstr "All right, I told a lie! Fibbing about a telephone isn't murder!"
+
+#: case_01/finale.json:trials [magdalene:angry]
+msgid "Tôi mà có chỗ kim cương ấy thì ông nghĩ tôi đem rải ra ngoài hiên à?"
+msgstr "If I'd had those diamonds, do you suppose I'd have scattered them about the terrace?"
+
+#: case_01/finale.json:trials [george:angry]
+msgid "Cái đó chẳng chứng minh được gì hết!"
+msgstr "That proves nothing whatever!"
+
+#: case_01/finale.json:trials [hilda:calm]
+msgid "Tôi đứng trước cửa phòng ông cụ khi tiếng thét tắt. Magdalene chạy lên gần như ngay sau đó."
+msgstr "I was outside the old man's door when the scream died away. Magdalene came running up almost at once."
+
+#: case_01/finale.json:trials [hilda:calm]
+msgid "Kéo dây dưới vườn, rồi vòng vào nhà, rồi chạy lên gác? Không kịp đâu, ông Poirot."
+msgstr "Pull a cord in the garden, come round into the house and run upstairs? There was no time for it, Mr Poirot."
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Mà vào nhà bằng lối nào? Cửa nẻo đã cài then từ bên trong cả rồi."
+msgstr "And how did she get back in? Every door was bolted on the inside."
+
+#: case_01/finale.json:trials [david:sad]
+msgid "Tôi đã từng muốn thế. Nhiều năm trời. Nhưng đêm ấy tôi chỉ chơi đàn thôi, thưa ông."
+msgstr "I used to wish it. For years. But that night all I did was play the piano."
+
+#: case_01/finale.json:trials [lydia:calm]
+msgid "Tôi ở phòng bên. Tiếng đàn của David không hề ngừng, cho tới khi trên gác đổ ầm xuống."
+msgstr "I was in the next room. David never stopped playing, not until everything came crashing down upstairs."
+
+#: case_01/finale.json:trials [P]
+msgid "Nghe tiếng đàn, thưa bà. Còn người chơi?"
+msgstr "You heard the piano, madame. And the player?"
+
+#: case_01/finale.json:trials [lydia:calm]
+msgid "Hilda thì ở trên gác, cô Pilar đã thấy. Vậy ai chơi đàn, nếu không phải David?"
+msgstr "Hilda was upstairs; Pilar saw her. So who was playing, if it wasn't David?"
+
+#: case_01/finale.json:trials [lydia:calm]
+msgid "Nhưng không ai vừa chơi đàn vừa đứng dưới vườn được, ông Poirot."
+msgstr "But no one can play the piano and stand in the garden at once, Mr Poirot."
+
+#: case_01/finale.json:trials [hilda:calm]
+msgid "Đêm qua anh ấy ngủ được, lần đầu tiên sau nhiều năm. Kẻ giết cha mình không ngủ như thế."
+msgstr "Last night he slept, for the first time in years. A man who has killed his father does not sleep like that."
+
+#: case_01/finale.json:trials [david:sad]
+msgid "Phải, ông ấy xúc phạm mẹ tôi. Tôi bỏ đi đánh đàn. Tôi chỉ biết làm có thế."
+msgstr "Yes, he insulted my mother. I went away and played. It's all I know how to do."
+
+#: case_01/finale.json:trials [david:uneasy]
+msgid "Tôi giấu chuyện Hilda rời phòng. Tôi sợ cho cô ấy, không phải cho tôi."
+msgstr "I hid the fact that Hilda had left the room. I was afraid for her, not for myself."
+
+#: case_01/finale.json:trials [hilda:calm]
+msgid "Không, ông Poirot. Không phải David."
+msgstr "No, Mr Poirot. Not David."
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Một người đang ngồi bên đàn thì không kéo được sợi dây dưới vườn, ông bạn ạ."
+msgstr "A man at a piano can't pull a cord down in the garden, my dear fellow."
+
+#: case_01/finale.json:trials [hilda:calm]
+msgid "Không, ông Poirot. Tôi không giết ông ấy."
+msgstr "No, Mr Poirot. I did not kill him."
+
+#: case_01/finale.json:trials [david:uneasy]
+msgid "Không phải cô ấy! Hilda lên đó chỉ để nói là chúng tôi sẽ đi!"
+msgstr "It wasn't her! Hilda only went up to say that we were leaving!"
+
+#: case_01/finale.json:trials [hilda:sad]
+msgid "Tôi đã nói dối ông, vì tôi sợ. Tôi xấu hổ về chuyện đó hơn ông tưởng."
+msgstr "I lied to you, because I was frightened. I am more ashamed of it than you suppose."
+
+#: case_01/finale.json:trials [hilda:calm]
+msgid "Phải, tôi đứng trước cửa. Cửa khoá, còn đồ đạc thì đổ ở bên trong."
+msgstr "Yes, I was outside the door. The door was locked, and the furniture was falling inside."
+
+#: case_01/finale.json:trials [david:sad]
+msgid "Tôi biết cô ấy. Cô ấy không làm chuyện đó."
+msgstr "I know her. She didn't do it."
+
+#: case_01/finale.json:trials [pilar:uneasy]
+msgid "Tôi thấy bà ấy mà! Bà ấy chỉ đứng gõ cửa. Rồi trong phòng đổ ầm ầm!"
+msgstr "But I saw her! She only stood there and knocked. Then inside there was that great crash!"
+
+#: case_01/finale.json:trials [pilar:uneasy]
+msgid "Thì tôi nói thật với ông rồi đấy! Bà ấy đứng ngoài, cửa thì đóng!"
+msgstr "I have told you the truth! She was outside, and the door was shut!"
+
+#: case_01/finale.json:trials [pilar:uneasy]
+msgid "Bà ấy có chạm vào cái gì đâu! Tôi nấp ngay đó, tôi thấy hết!"
+msgstr "She did not touch anything! I was hiding just there, I saw it all!"
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Bà ấy đứng trên gác, còn sợi dây thì kéo từ dưới vườn. Hai chuyện ấy không đi với nhau được."
+msgstr "She was upstairs, and the cord was pulled from the garden. The two don't go together."
+
+#: case_01/finale.json:trials [harry:smile]
+msgid "Đứa con phá gia! Dĩ nhiên rồi. Tôi cứ thắc mắc mãi sao ông chưa gọi tên tôi."
+msgstr "The prodigal son! But of course. I'd been wondering when you'd get round to me."
+
+#: case_01/finale.json:trials [alfred:sad]
+msgid "Tôi chẳng có lý do gì để bênh nó. Nhưng nó ở trong phòng ăn với tôi, thưa ông. Chúng tôi đang cãi nhau."
+msgstr "I've no reason to defend him. But he was in the dining room with me, Mr Poirot. We were quarrelling."
+
+#: case_01/finale.json:trials [alfred:calm]
+msgid "Hai lời khai khớp nhau, vì cả hai đều là thật."
+msgstr "The two accounts agree because they are both true."
+
+#: case_01/finale.json:trials [harry:smile]
+msgid "Tôi giống cha tôi, thì đã sao? Con thì phải giống cha chứ."
+msgstr "So I look like my father. What of it? Sons do."
+
+#: case_01/finale.json:trials [alfred:sad]
+msgid "Tôi không ưa nó, thưa ông. Nhưng nó ngồi ngay trước mặt tôi."
+msgstr "I don't care for him, Mr Poirot. But he was sitting right in front of me."
+
+#: case_01/finale.json:trials [tressilian:calm]
+msgid "Cậu Harry ăn nói bừa bãi, nhưng cậu ấy không ác, thưa ông. Tôi trông cậu ấy từ lúc còn bé xíu."
+msgstr "Mr Harry has a wild tongue, sir, but there's no wickedness in him. I've known him since he was so high."
+
+#: case_01/finale.json:trials [tressilian:uneasy]
+msgid "Tôi thấy hai cậu chạy từ phòng ăn ra, thưa ông. Cả hai."
+msgstr "I saw the two of them run out of the dining room, sir. Both of them."
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Hai người chạy từ phòng ăn ra, quản gia trông thấy. Không ai trong họ ở dưới vườn cả, ông bạn ạ."
+msgstr "They both ran out of the dining room, and the butler saw them. Neither of them was in the garden, my dear fellow."
+
+#: case_01/finale.json:trials [stephen:uneasy]
+msgid "Tôi ư? Lúc ấy tôi ở trong phòng khiêu vũ. Tôi có giết ai đâu!"
+msgstr "Me? I was in the ballroom. I never killed anybody!"
+
+#: case_01/finale.json:trials [sugden:calm]
+msgid "Để tôi còng tay luôn nhé, thưa đại tá."
+msgstr "Shall I put the handcuffs on him now, sir?"
+
+#: case_01/finale.json:trials [tressilian:uneasy]
+msgid "Cả phòng gia nhân nghe máy hát của ông Farr, thưa ông. Còn cửa nẻo thì tôi đã cài then hết."
+msgstr "The whole servants' hall heard Mr Farr's gramophone, sir. And I had bolted every door."
+
+#: case_01/finale.json:trials [sugden:calm]
+msgid "Máy hát thì nó tự chạy được, thưa đại tá."
+msgstr "A gramophone will run by itself, sir."
+
+#: case_01/finale.json:trials [tressilian:calm]
+msgid "Nhưng cửa thì không tự cài then được, thưa ông."
+msgstr "But a door will not bolt itself, sir."
+
+#: case_01/finale.json:trials [tressilian:uneasy]
+msgid "Nhưng cửa nẻo cài từ bên trong cả, thưa ông. Ông Farr ra vườn bằng lối nào?"
+msgstr "But the doors were all bolted on the inside, sir. How did Mr Farr get into the garden?"
+
+#: case_01/finale.json:trials [pilar:uneasy]
+msgid "Anh ấy chạy lên gần như trước mọi người! Anh ấy còn phá cửa nữa!"
+msgstr "He came running up almost before anybody! He even broke down the door!"
+
+#: case_01/finale.json:trials [stephen:calm]
+msgid "Tôi mượn tên người khác, phải. Tôi tới để nhìn mặt cha tôi. Chỉ nhìn thôi."
+msgstr "I took another man's name, yes. I came to have a look at my father. Only to look."
+
+#: case_01/finale.json:trials [stephen:calm]
+msgid "Tôi là con ông ấy, ông biết rồi. Nhưng đâu phải chỉ có mình tôi giống ông ấy."
+msgstr "I'm his son, you know that already. But I'm not the only one here who takes after him."
+
+#: case_01/finale.json:trials [pilar:shock]
+msgid "Thế thì ai kéo dây dưới vườn? Anh ấy đâu có mọc cánh!"
+msgstr "Then who pulled the cord in the garden? He has not got wings!"
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Gia nhân nghe máy hát, cửa thì cài then. Ông bạn ạ, lúc 21:15 cậu Farr ở trong nhà."
+msgstr "The servants heard the gramophone and the doors were bolted. At a quarter past nine young Farr was in the house, my dear fellow."
+
+#: case_01/finale.json:trials [pilar:shock]
+msgid "Không! Tôi không giết ông ấy! Tôi xin thề trước Đức Mẹ!"
+msgstr "No! I did not kill him! I swear it before the Holy Virgin!"
+
+#: case_01/finale.json:trials [sugden:calm]
+msgid "Tôi vẫn ngờ cô ta từ đầu, thưa đại tá."
+msgstr "I've had my eye on her from the start, sir."
+
+#: case_01/finale.json:trials [stephen:uneasy]
+msgid "Để cho cô ấy yên! Cô ấy nấp trong hốc tượng. Tôi chạy qua, thấy ba bóng trắng kia mà."
+msgstr "Leave her alone! She was hiding in the alcove. I ran past, I saw three white figures, I tell you."
+
+#: case_01/finale.json:trials [pilar:uneasy]
+msgid "Tôi nói dối về cái tên. Nhưng ông cụ tốt với tôi! Tôi thích ông cụ!"
+msgstr "I lied about the name. But the old man was good to me! I liked him!"
+
+#: case_01/finale.json:trials [pilar:uneasy]
+msgid "Tôi nói dối vì tôi sợ! Người nước ngoài thì ai mà tin!"
+msgstr "I lied because I was afraid! Who believes a foreigner?"
+
+#: case_01/finale.json:trials [stephen:uneasy]
+msgid "Nấp trên gác thì kéo dây dưới vườn bằng cách nào, hả ông?"
+msgstr "And how does she pull a cord in the garden, if she's hiding upstairs?"
+
+#: case_01/finale.json:trials [harry:angry]
+msgid "Tôi về phe cô bé. Cháu tôi hay không cũng thế. Con bé không cắt cổ một ông già đâu."
+msgstr "I'm on the girl's side, niece or no niece. She never cut an old man's throat."
+
+#: case_01/finale.json:trials [pilar:uneasy]
+msgid "Tôi nhặt cái mẩu ấy lên, chứ có vứt nó xuống đâu!"
+msgstr "I picked that bit up! It was not I who dropped it!"
+
+#: case_01/finale.json:trials [harry:angry]
+msgid "Quả cầu đá ấy suýt rơi trúng đầu con bé! Nó tự gài bẫy mình chắc?"
+msgstr "That stone ball nearly brained the girl! Set the trap for herself, did she?"
+
+#: case_01/finale.json:trials [lydia:calm]
+msgid "Ông cụ chết trước khi sửa di chúc, cô ấy mất hết. Giết ông cụ thì được gì, thưa ông?"
+msgstr "He died before he could change his will, and she lost everything. What would she gain by killing him, Mr Poirot?"
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Cô ấy ở trên gác, và chẳng được lợi gì. Ta không bắt một cô gái chỉ vì cái tên giả được, ông bạn ạ."
+msgstr "She was upstairs, and she had nothing to gain. We can't arrest a girl for a false name, my dear fellow."
+
+#: case_01/finale.json:trials [tressilian:shock]
+msgid "Tôi... thưa ông? Tôi hầu ông chủ gần bốn mươi năm rồi."
+msgstr "I... sir? I have served the master nearly forty years."
+
+#: case_01/finale.json:trials [lydia:uneasy]
+msgid "Ông Poirot, xin ông. Tressilian bưng cái khay còn run tay."
+msgstr "Mr Poirot, please. Tressilian's hands shake even when he carries a tray."
+
+#: case_01/finale.json:trials [tressilian:calm]
+msgid "Chính tay tôi cài then các cửa. Cài từ bên trong, thưa ông."
+msgstr "I bolted the doors with my own hands. On the inside, sir."
+
+#: case_01/finale.json:trials [tressilian:calm]
+msgid "Tôi chỉ đưa khách lên, thưa ông. Lúc tôi quay xuống, ông chủ vẫn còn đang tiếp khách."
+msgstr "I only showed the visitor up, sir. When I came down again the master was still engaged with him."
+
+#: case_01/finale.json:trials [lydia:calm]
+msgid "Không ai trong phòng này tin chuyện đó đâu, thưa ông."
+msgstr "No one in this room believes it, Mr Poirot."
+
+#: case_01/finale.json:trials [alfred:angry]
+msgid "Lúc trên gác đổ ầm, ông ấy đang bưng khay cà phê. Cả nhà trông thấy ông ấy trong sảnh."
+msgstr "When the crash came he was carrying the coffee tray. We all saw him in the hall."
+
+#: case_01/finale.json:trials [alfred:angry]
+msgid "Ông ấy như người trong nhà! Ông tìm người khác đi!"
+msgstr "He is one of the family! Look for someone else!"
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Một ông già run tay mà kéo đổ cả cái bàn gỗ dái ngựa? Thôi, ông bạn ạ."
+msgstr "An old man with shaky hands, bringing down that great mahogany table? Come now, my dear fellow."
+
+#: case_01/finale.json:trials [horbury:shock]
+msgid "Tôi ở trong rạp chiếu bóng, thưa ông. Tôi đã trình bày rồi."
+msgstr "I was at the cinema, sir. I have already explained that."
+
+#: case_01/finale.json:trials [N]
+msgid "Không ai lên tiếng bênh anh ta. Nhưng cũng không ai gật đầu."
+msgstr "No one speaks up for him. But no one nods, either."
+
+#: case_01/finale.json:trials [johnson:calm]
+msgid "Cô bạn gái và người bán vé đều nhớ mặt anh ta, ông bạn ạ. Chúng tôi đã hỏi rồi."
+msgstr "The young woman and the ticket-seller both remember him, my dear fellow. We asked them."
+
+#: case_01/finale.json:trials [horbury:uneasy]
+msgid "Tôi có nghe lỏm, vâng. Nghe lỏm thì chưa ai bị treo cổ cả, thưa ông."
+msgstr "I did overhear it, yes. No one was ever hanged for overhearing, sir."
+
+#: case_01/finale.json:trials [horbury:uneasy]
+msgid "Tôi không biết mã số két, thưa ông. Ông chủ không tin tôi đến thế đâu."
+msgstr "I didn't know the combination, sir. The master never trusted me so far as that."
+
+#: case_01/finale.json:trials [johnson:calm]
+msgid "Thì đấy. Lời anh ta đã được xác nhận."
+msgstr "There you are. His story has been confirmed."
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Cái đó đâu có đưa anh ta ra khỏi rạp được."
+msgstr "That hardly gets him out of the cinema."
+
+#: case_01/finale.json:trials [tressilian:calm]
+msgid "Tôi không ưa anh ta, thưa ông. Nhưng lúc anh ta ra khỏi nhà, trên gác ông chủ vẫn đang tiếp khách."
+msgstr "I do not care for the man, sir. But when he left the house the master was still upstairs with his visitor."
+
+#: case_01/finale.json:trials [tressilian:calm]
+msgid "Anh ta đi trước 20:00, thưa ông. Cả phòng gia nhân đều biết."
+msgstr "He went before eight, sir. The whole servants' hall can tell you."
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Không có anh ta thì vẫn còn kẻ kéo sợi dây, ông bạn ạ. Mà kẻ ấy thì không ở trong rạp."
+msgstr "Leave him out and someone still pulled that cord, my dear fellow. And that someone was not at the cinema."
+
+#: case_01/finale.json:trials [N]
+msgid "Cả phòng quay lại. Mặt Sugden trắng bệch."
+msgstr "The whole room turns. Sugden has gone white."
+
+#: case_01/finale.json:trials [sugden:shock]
+msgid "Ông mất trí rồi, thưa ông! Tôi ở ngoài nhà khi ông cụ bị giết kia mà!"
+msgstr "You're out of your mind, sir! I was outside the house when the old man was killed!"
+
+#: case_01/finale.json:trials
+msgid "Sugden đứng ngoài bậc cửa lúc có tiếng thét. Vậy ông ta giết Simeon khi nào?"
+msgstr "Sugden was on the doorstep when the scream came. Then when did he kill Simeon?"
+
+#: case_01/finale.json:trials
+msgid "Tôi cần biết ai là người khách cuối cùng."
+msgstr "I need to know who the last visitor was."
+
+#: case_01/finale.json:trials [P]
+msgid "Ông đứng ngoài nhà, đúng. Ngay dưới cửa sổ, sợi dây trong tay."
+msgstr "You were outside the house, yes. Just under the window, with the cord in your hand."
+
+#: case_01/finale.json:trials [P]
+msgid "Còn Simeon thì đã chết từ trước 20:00. Sau khi ông xuống cầu thang, không ai thấy ông ấy còn sống nữa."
+msgstr "And Simeon had been dead since before eight. After you came down those stairs, no one saw him alive again."
+
+#: case_01/finale.json:trials [tressilian:sad]
+msgid "Chính tôi đưa ông ta lên... Chính tôi mở cửa cho ông ta, thưa ông."
+msgstr "I took him up myself... I opened the door to him myself, sir."
+
+#: case_01/finale.json:trials [sugden:smile]
+msgid "Cái đó thì liên quan gì tới tôi, thưa ông?"
+msgstr "And what has that to do with me, sir?"
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Khoan đã, ông Poirot! Cậu ấy nộp đủ vật chứng cho ta. Kẻ giết người nào lại làm thế?"
+msgstr "Steady on, Poirot! The man handed us all the evidence himself. What murderer does that?"
+
+#: case_01/finale.json:trials
+msgid "Johnson tin Sugden. Vật chứng nào đã bị tráo?"
+msgstr "Johnson trusts Sugden. Which piece of evidence was changed for another?"
+
+#: case_01/finale.json:trials
+msgid "Tôi cần thứ Sugden đưa ra không khớp với lời kể của người khác."
+msgstr "I need the thing from Sugden that does not fit what someone else described."
+
+#: case_01/finale.json:trials [P]
+msgid "Cô Pilar nhặt được một mẩu cao su mỏng và nhăn. Ông ta lại đưa tôi một miếng dày, cắt từ túi bọt biển."
+msgstr "Mademoiselle Pilar picked up a scrap of rubber, thin and puckered. He gave me a thick piece, cut from the sponge-bag."
+
+#: case_01/finale.json:trials [pilar:shock]
+msgid "Đúng rồi! Cái ấy đâu phải của tôi! Cái của tôi mỏng dính!"
+msgstr "Yes! That was never mine! Mine was thin, so thin!"
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Sugden... cậu nói gì đi chứ."
+msgstr "Sugden... say something, man."
+
+#: case_01/finale.json:trials [johnson:uneasy]
+msgid "Tôi không thấy cái đó nói gì về Sugden cả, ông bạn ạ."
+msgstr "I don't see that it tells us anything about Sugden, my dear fellow."
+
+#: case_01/finale.json:answer
+msgid "Đáp lại {name} thế nào?"
+msgstr "How shall I answer {name}?"
+
+#: case_01/finale.json:answer
+msgid "Chọn một mảnh trong sổ tay để đáp lời. Bấm Thôi nếu không có gì để đáp."
+msgstr "Choose one piece from the notebook to answer with. Tap Back if there is nothing to say."
+
+#: case_01/finale.json:answer [P]
+msgid "Tôi lật sổ tay. Không trang nào đáp được câu ấy."
+msgstr "I turn the pages of my notebook. Not one of them answers that."
+
+#: case_01/finale.json:wrong_end [N]
+msgid "Người này rồi người khác đứng dậy. Không ai nhìn tôi."
+msgstr "One after another they get up to go. No one looks at me."
+
+#: case_01/finale.json:wrong_end [P]
+msgid "Tôi nhìn thanh tra gập sổ lại, ngón tay vuốt dọc quai hàm. Và tôi hiểu mình đã sai."
+msgstr "I watch the Superintendent close his notebook, one finger stroking his jaw. And I understand that I was wrong."
+
+#: case_01/finale.json:lost_title
+msgid "Buộc tội sai"
+msgstr "The Wrong Verdict"
+
+#: case_01/finale.json:lost_text
+msgid "Không ai bị bắt đêm ấy. Sáng hôm sau mọi người thu xếp hành lý, và kẻ giết Simeon Lee bước ra khỏi Gorston Hall cùng với họ."
+msgstr "No one was arrested that night. In the morning they all packed their bags, and the murderer of Simeon Lee walked out of Gorston Hall along with them."
+
+#: case_01/finale.json:broken [johnson:uneasy]
+msgid "Ông bạn, mọi người bắt đầu xì xào rồi. Ta ra ngoài một lát, rồi ông nói lại từ đầu nhé."
+msgstr "My dear fellow, they're beginning to murmur. Let's step outside a moment, and then you can put it to them again."
+
+#: case_01/items.json:ev_key
+msgid "Vuốt để xoay. Xem kỹ cả hai đầu chìa."
+msgstr "Swipe to turn it. Look closely at both ends of the key."
+
+#: case_01/items.json:ev_key
+msgid "Ở đầu chìa có những vết xước mờ, còn mới. Có thứ gì cứng đã kẹp chặt lấy nó."
+msgstr "There are faint, fresh scratches on the end of the key. Something hard has gripped it tightly."
+
+#: case_01/items.json:ev_fake; case_01/items.json:ev_sponge; case_01/items.json:ev_pebbles
+msgid "Vuốt để xoay"
+msgstr "Swipe to turn"
+
+#: case_01/items.json:ev_sponge
+msgid "Góc này bị cắt mất, một nhát thẳng. Vết cắt còn mới tinh."
+msgstr "This corner has been cut off, in one straight snip. The cut is quite fresh."
+
+#: case_01/people.json:poirot; bảng tên trên cửa
+msgid "Hercule Poirot"
+msgstr "Hercule Poirot"
+
+#: case_01/people.json:poirot
+msgid "Thám tử"
+msgstr "Detective"
+
+#: case_01/people.json:simeon
+msgid "Chủ Gorston Hall. Nạn nhân"
+msgstr "Master of Gorston Hall. The victim"
+
+#: case_01/people.json:simeon
+msgid "Triệu phú, làm giàu nhờ kim cương ở Nam Phi. Già yếu, gần như không rời phòng."
+msgstr "A millionaire who made his fortune in South African diamonds. Old and frail, he hardly left his room."
+
+#: case_01/people.json:simeon
+msgid "Chiều 24/12 gọi cả nhà lên nghe mình bàn đổi di chúc, rồi mắng từng người."
+msgstr "On the afternoon of the 24th he had the family up to hear him talk of a new will, then abused them one by one."
+
+#: case_01/people.json:simeon
+msgid "Hồi trẻ đa tình. Trả tiền cho các cô gái rồi gả họ đi. Thù ai thì chờ nhiều năm để trả."
+msgstr "A great one for women when he was young. He paid the girls off and had them married. If he had a grudge, he would wait years to settle it."
+
+#: case_01/people.json:johnson
+msgid "Đại tá Johnson"
+msgstr "Colonel Johnson"
+
+#: case_01/people.json:johnson
+msgid "Cảnh sát trưởng hạt"
+msgstr "The Chief Constable"
+
+#: case_01/people.json:johnson
+msgid "Bạn cũ của tôi. Tôi đang nghỉ lễ ở nhà ông thì có án mạng."
+msgstr "An old friend of mine. I was his guest for the holiday when the murder was reported."
+
+#: case_01/people.json:sugden
+msgid "Thanh tra Sugden"
+msgstr "Superintendent Sugden"
+
+#: case_01/people.json:sugden
+msgid "Cảnh sát Addlesfield"
+msgstr "Addlesfield police"
+
+#: case_01/people.json:sugden
+msgid "Cao lớn, ria đẹp, đứng thẳng như lính. Có mặt ngoài cửa trước đúng lúc tiếng thét vang lên."
+msgstr "Tall, with a fine moustache, upright as a guardsman. He was at the front door at the very moment of the scream."
+
+#: case_01/people.json:sugden
+msgid "Người hạt bên cạnh. Biết khá nhiều chuyện cũ của Simeon."
+msgstr "A man from the next county. He knows a good many old stories about Simeon."
+
+#: case_01/people.json:sugden
+msgid "Nói Simeon gọi cho mình lúc 17:10. Tổng đài thì ghi cuộc ấy đi từ đồn cảnh sát."
+msgstr "Says Simeon telephoned him at 5.10. The exchange has the call coming from the police station."
+
+#: case_01/people.json:sugden
+msgid "Đã tráo mẩu cao su và chốt gỗ Pilar nhặt được."
+msgstr "He changed the rubber and the peg that Pilar had picked up."
+
+#: case_01/people.json:sugden
+msgid "Con trai không được thừa nhận của Simeon Lee."
+msgstr "The son Simeon Lee never acknowledged."
+
+#: case_01/people.json:doctor
+msgid "Bác sĩ pháp y"
+msgstr "The police surgeon"
+
+#: case_01/people.json:doctor
+msgid "Khám nghiệm cho cảnh sát"
+msgstr "Examines the dead for the police"
+
+#: case_01/people.json:doctor
+msgid "Già, gầy, nói về cái chết như nói về thời tiết."
+msgstr "Old and thin. He talks of death as other people talk of the weather."
+
+#: case_01/people.json:alfred
+msgid "Alfred Lee"
+msgstr "Alfred Lee"
+
+#: case_01/people.json:alfred
+msgid "Con trai cả"
+msgstr "The eldest son"
+
+#: case_01/people.json:alfred
+msgid "Sống cùng cha, trông coi việc nhà. Tận tuỵ và rất đau buồn."
+msgstr "Lives with his father and runs the house. Devoted, and deeply grieved."
+
+#: case_01/people.json:alfred
+msgid "21:15 đang cãi nhau với Harry trong phòng ăn."
+msgstr "At 9.15 he was quarrelling with Harry in the dining room."
+
+#: case_01/people.json:lydia
+msgid "Lydia Lee"
+msgstr "Lydia Lee"
+
+#: case_01/people.json:lydia
+msgid "Vợ Alfred"
+msgstr "Alfred's wife"
+
+#: case_01/people.json:lydia
+msgid "Nhanh trí, duyên dáng. Làm các tiểu cảnh trong bồn đá ngoài sân hiên."
+msgstr "Quick-witted and charming. She makes miniature gardens in the stone troughs on the terrace."
+
+#: case_01/people.json:lydia
+msgid "Ngay trước 21:15, Tressilian thấy một người mặc váy của bà bên cửa sổ phòng khách."
+msgstr "Just before 9.15, Tressilian saw someone in her dress by the drawing-room window."
+
+#: case_01/people.json:george
+msgid "George Lee"
+msgstr "George Lee"
+
+#: case_01/people.json:george
+msgid "Con trai thứ, nghị sĩ"
+msgstr "The second son, a Member of Parliament"
+
+#: case_01/people.json:george
+msgid "Bệ vệ, thích diễn văn, tiếc tiền."
+msgstr "Pompous, fond of speeches, careful with money."
+
+#: case_01/people.json:george
+msgid "Gọi điện xong lúc 21:04. Mười một phút sau đó thì không chịu giải thích."
+msgstr "His call ended at 9.04. He will not account for the eleven minutes after it."
+
+#: case_01/people.json:magdalene
+msgid "Magdalene Lee"
+msgstr "Magdalene Lee"
+
+#: case_01/people.json:magdalene
+msgid "Vợ George"
+msgstr "George's wife"
+
+#: case_01/people.json:magdalene
+msgid "Trẻ, đẹp, lúc nào cũng như đang đứng trước ống kính."
+msgstr "Young, pretty, and always as though the camera were on her."
+
+#: case_01/people.json:magdalene
+msgid "Nấp ở chỗ treo áo dưới cầu thang, chờ gọi lén cho một người đàn ông. Đang mắc nợ."
+msgstr "Hid among the coats under the stairs, waiting to telephone a man in secret. She is in debt."
+
+#: case_01/people.json:david
+msgid "David Lee"
+msgstr "David Lee"
+
+#: case_01/people.json:david
+msgid "Con trai, hoạ sĩ"
+msgstr "A son, a painter"
+
+#: case_01/people.json:david
+msgid "Bỏ nhà đi từ khi mẹ mất. Chưa bao giờ tha thứ cho cha."
+msgstr "Left home when his mother died. He has never forgiven his father."
+
+#: case_01/people.json:david
+msgid "Chơi đàn một mình. Đã nói đỡ cho vợ."
+msgstr "He was playing alone. He covered up for his wife."
+
+#: case_01/people.json:hilda
+msgid "Hilda Lee"
+msgstr "Hilda Lee"
+
+#: case_01/people.json:hilda
+msgid "Vợ David"
+msgstr "David's wife"
+
+#: case_01/people.json:hilda
+msgid "Điềm tĩnh, tốt bụng, chỗ dựa của David."
+msgstr "Calm and kind. David leans on her."
+
+#: case_01/people.json:hilda
+msgid "21:15 đứng ngay trước cửa phòng Simeon. Không thấy ai đi ra."
+msgstr "At 9.15 she was standing at Simeon's very door. She saw no one come out."
+
+#: case_01/people.json:harry
+msgid "Harry Lee"
+msgstr "Harry Lee"
+
+#: case_01/people.json:harry
+msgid "Con trai, mới về sau nhiều năm"
+msgstr "A son, back after many years"
+
+#: case_01/people.json:harry
+msgid "Lang bạt khắp nơi, thích trêu chọc. Cha gọi về dịp Giáng sinh."
+msgstr "Has knocked about the whole world, and loves to tease. His father called him home for Christmas."
+
+#: case_01/people.json:harry
+msgid "21:15 đang cãi nhau với Alfred trong phòng ăn. Cùng Stephen phá cửa."
+msgstr "At 9.15 he was quarrelling with Alfred in the dining room. He and Stephen broke down the door."
+
+#: case_01/people.json:stephen
+msgid "Khách từ Nam Phi"
+msgstr "A visitor from South Africa"
+
+#: case_01/people.json:stephen
+msgid "Tự giới thiệu là con trai ông Farr, bạn làm ăn cũ của Simeon."
+msgstr "Introduces himself as the son of Mr Farr, Simeon's old partner."
+
+#: case_01/people.json:stephen
+msgid "Tên thật là Stephen Grant. Mượn tên con trai ông Farr để được vào nhà."
+msgstr "His real name is Stephen Grant. He borrowed the name of Mr Farr's son to get into the house."
+
+#: case_01/people.json:stephen
+msgid "Con ngoài giá thú của Simeon. Đến để nhìn mặt cha."
+msgstr "Simeon's natural son. He came to see what his father was like."
+
+#: case_01/people.json:pilar; bảng tên trên cửa
+msgid "Pilar Estravados"
+msgstr "Pilar Estravados"
+
+#: case_01/people.json:pilar
+msgid "Cháu ngoại, đến từ Tây Ban Nha"
+msgstr "A granddaughter, from Spain"
+
+#: case_01/people.json:pilar
+msgid "Con của Jennifer, cô con gái đã mất của Simeon. Đẹp, cảnh giác, nói thẳng."
+msgstr "The child of Jennifer, the daughter Simeon lost. Beautiful, wary, outspoken."
+
+#: case_01/people.json:pilar
+msgid "21:15 mặc váy trắng, nấp trong hốc hai bức tượng gần phòng Simeon."
+msgstr "At 9.15, in a white dress, she was hiding in the alcove with the two statues, near Simeon's room."
+
+#: case_01/people.json:pilar
+msgid "Tên thật là Conchita Lopez. Mượn danh Pilar, người bạn đã chết ở Tây Ban Nha."
+msgstr "Her real name is Conchita Lopez. She took the name of Pilar, a friend who died in Spain."
+
+#: case_01/people.json:tressilian
+msgid "Quản gia"
+msgstr "The butler"
+
+#: case_01/people.json:tressilian
+msgid "Gần bốn mươi năm trong nhà. Mắt đã kém."
+msgstr "Nearly forty years in the house. His sight is failing."
+
+#: case_01/people.json:horbury
+msgid "Người hầu riêng của Simeon"
+msgstr "Simeon's manservant"
+
+#: case_01/people.json:horbury
+msgid "Đi nhẹ, nói khẽ, hay nghe lỏm."
+msgstr "Walks softly, speaks softly, and listens at doors."
+
+#: case_01/people.json:horbury
+msgid "Tối 24/12 đi xem phim với bạn gái, ở rạp ngay dưới dốc. Có người xác nhận."
+msgstr "On the evening of the 24th he went to the pictures with a lady friend, just down the hill. There are witnesses."
+
+#: case_01/questions.json:Q1
+msgid "Cuộc vật lộn giả"
+msgstr "The sham struggle"
+
+#: case_01/questions.json:Q1
+msgid "Sao một ông già yếu mà đồ nặng đổ nhiều đến thế?"
+msgstr "Why did so much heavy furniture fall, when he was so old and weak?"
+
+#: case_01/questions.json:Q1
+msgid "Người chết có đủ sức chống cự như vậy không? Hãy hỏi người vừa khám cho ông ấy."
+msgstr "Had the dead man strength enough to fight like that? Ask the one who has just examined him."
+
+#: case_01/questions.json:Q1
+msgid "Đồ đạc ngả về cửa sổ hở. Tôi nên xem kỹ cái cửa sổ ấy."
+msgstr "The furniture leans towards the open window. I should take a good look at that window."
+
+#: case_01/questions.json:Q1
+msgid "Simeon khoẻ hơn mọi người nghĩ, và đã chống cự quyết liệt."
+msgstr "Simeon was stronger than anyone thought, and fought hard."
+
+#: case_01/questions.json:Q1
+msgid "Bác sĩ nói một đứa trẻ cũng xô ngã được ông ấy. Không, không phải thế."
+msgstr "The doctor says a child could have pushed him over. No, no, it was not that."
+
+#: case_01/questions.json:Q1
+msgid "Không hề có vật lộn. Ai đó đứng bên ngoài, kéo đổ đồ đạc bằng dây luồn qua khe cửa sổ."
+msgstr "There was no struggle. Someone outside pulled the furniture down with a cord through the gap in the window."
+
+#: case_01/questions.json:Q1
+msgid "Một cuộc vật lộn không có người vật lộn. Ai đó muốn cả nhà nghe thấy nó."
+msgstr "A struggle with no one struggling. Someone wanted the whole house to hear it."
+
+#: case_01/questions.json:Q1
+msgid "Hung thủ xô bàn ghế để chặn cửa trong lúc bỏ trốn."
+msgstr "The murderer threw the furniture down to block the door while he escaped."
+
+#: case_01/questions.json:Q1
+msgid "Đồ đạc nằm phía cửa sổ, chẳng chặn cái cửa ra vào nào cả."
+msgstr "The furniture lies on the window side. It blocks no door at all."
+
+#: case_01/questions.json:Q1
+msgid "Không có cuộc vật lộn nào. Đồ đạc bị kéo đổ bằng dây, từ bên ngoài cửa sổ."
+msgstr "There was no struggle. The furniture was pulled down with a cord, from outside the window."
+
+#: case_01/questions.json:Q2
+msgid "Máu được thêm vào"
+msgstr "Added blood"
+
+#: case_01/questions.json:Q2
+msgid "Sao máu nhiều thế, mà gần một giờ rồi vẫn chưa đông?"
+msgstr "Why is there so much blood, and why had it not clotted after almost an hour?"
+
+#: case_01/questions.json:Q2
+msgid "Vết thương ấy đáng ra phải chảy máu thế nào, và bao lâu thì đông? Bác sĩ biết."
+msgstr "How should such a wound bleed, and how soon should it clot? The doctor knows."
+
+#: case_01/questions.json:Q2
+msgid "Tôi chưa hỏi Lydia ở phòng khách. Bà ấy đã nhìn thấy vũng máu."
+msgstr "I have not yet questioned Lydia in the drawing room. She saw the blood."
+
+#: case_01/questions.json:Q2
+msgid "Trong phòng còn một người nữa bị thương."
+msgstr "Someone else was wounded in that room."
+
+#: case_01/questions.json:Q2
+msgid "Tôi đã nhìn cả nhà. Không ai có lấy một vết xước."
+msgstr "I have looked at them all. Not one of them has so much as a scratch."
+
+#: case_01/questions.json:Q2
+msgid "Simeon mắc bệnh máu khó đông."
+msgstr "Simeon had the bleeding disease."
+
+#: case_01/questions.json:Q2
+msgid "Nếu vậy thì bác sĩ đã nói với tôi rồi."
+msgstr "If so, the doctor would have told me."
+
+#: case_01/questions.json:Q2
+msgid "Có người đổ thêm máu khác vào, thứ máu đã được làm cho không đông lại."
+msgstr "Someone poured in more blood, blood that had been treated so that it would not clot."
+
+#: case_01/questions.json:Q2
+msgid "Đúng. Máu ấy không chỉ của một mình Simeon. Người ta cần một cảnh tượng thật tươi."
+msgstr "Just so. That blood was not Simeon's alone. Someone needed the scene to look very fresh."
+
+#: case_01/questions.json:Q2
+msgid "Có người đổ thêm máu động vật pha chất chống đông, để cái chết trông như vừa xảy ra."
+msgstr "Someone added animal blood, treated so that it would not clot, to make it seem that he had only just died."
+
+#: case_01/questions.json:Q4
+msgid "Khoá cửa từ bên ngoài"
+msgstr "Locked from outside"
+
+#: case_01/questions.json:Q4
+msgid "Cửa khoá trái, chìa nằm bên trong. Hung thủ ra bằng cách nào?"
+msgstr "The door was locked and the key was inside. How did the murderer get out?"
+
+#: case_01/questions.json:Q4
+msgid "Mọi thứ bắt đầu từ ổ khoá. Hãy cầm chìa khoá lên, xoay cho kỹ, nhìn phía đầu chìa."
+msgstr "Everything begins with the lock. Take up the key, turn it over well, and look at the end of it."
+
+#: case_01/questions.json:Q4
+msgid "Simeon tự khoá cửa trước khi chết."
+msgstr "Simeon locked the door himself before he died."
+
+#: case_01/questions.json:Q4
+msgid "Vậy những vết xước còn mới ở đầu chìa từ đâu ra?"
+msgstr "Then where do the fresh scratches on the end of the key come from?"
+
+#: case_01/questions.json:Q4
+msgid "Hung thủ đứng ngoài, dùng kìm nhỏ kẹp vào đầu chìa rồi xoay."
+msgstr "The murderer stood outside, gripped the end of the key with small pliers, and turned it."
+
+#: case_01/questions.json:Q4
+msgid "Một cái kìm mảnh, một cái xoay tay. Căn phòng khoá kín chỉ là trò ảo thuật cũ."
+msgstr "A thin pair of pliers, a turn of the wrist. The locked room is only an old conjuring trick."
+
+#: case_01/questions.json:Q4
+msgid "Hung thủ có một chìa khoá thứ hai."
+msgstr "The murderer had a second key."
+
+#: case_01/questions.json:Q4
+msgid "Chìa này đang cắm trong ổ. Một chìa thứ hai không thể tra vào."
+msgstr "This key was in the lock. A second could not have gone in."
+
+#: case_01/questions.json:Q4
+msgid "Khoá từ ngoài bằng kìm kẹp vào đầu chìa. Hung thủ đã rời phòng một cách bình thường."
+msgstr "Locked from outside, with pliers on the end of the key. The murderer simply walked out of the room."
+
+#: case_01/questions.json:Q7
+msgid "Khuôn mặt của Simeon"
+msgstr "Simeon's face"
+
+#: case_01/questions.json:Q7
+msgid "Ai trong nhà này mang nét của Simeon?"
+msgstr "Who in this house has Simeon's features?"
+
+#: case_01/questions.json:Q7
+msgid "Lão quản gia mắt kém lại thấy một điều rất lạ khi mở cửa đón khách."
+msgstr "The old butler, with his poor sight, noticed something very odd when he opened the door to the guests."
+
+#: case_01/questions.json:Q7
+msgid "Bộ ria mua ở làng để làm gì, nếu không ướm lên bức chân dung?"
+msgstr "What is a moustache from the village for, if not to be held up to the portrait?"
+
+#: case_01/questions.json:Q7
+msgid "Có những người cùng một thói quen: vuốt quai hàm khi nghĩ. Tôi cần đủ ba người."
+msgstr "Certain people share one habit: they stroke the jaw when they think. I need all three."
+
+#: case_01/questions.json:Q7
+msgid "Chỉ có Harry."
+msgstr "Only Harry."
+
+#: case_01/questions.json:Q7
+msgid "Harry thì ai cũng thấy. Nhưng bộ ria đâu phải dành cho Harry."
+msgstr "Anyone can see it in Harry. But that moustache was not bought for Harry."
+
+#: case_01/questions.json:Q7
+msgid "Harry, Stephen, và cả Sugden. Sugden là con trai của Simeon."
+msgstr "Harry, Stephen, and Sugden as well. Sugden is Simeon's son."
+
+#: case_01/questions.json:Q7
+msgid "Ba người, một khuôn mặt. Và một trong ba người ấy là cảnh sát."
+msgstr "Three men, one face. And one of the three is a policeman."
+
+#: case_01/questions.json:Q7
+msgid "Alfred và David."
+msgstr "Alfred and David."
+
+#: case_01/questions.json:Q7
+msgid "Hai người ấy giống mẹ. Bức tranh của bà treo ngay bên cạnh."
+msgstr "Those two take after their mother. Her picture hangs just beside his."
+
+#: case_01/questions.json:Q7
+msgid "Harry, Stephen và Sugden cùng mang nét của Simeon. Sugden là đứa con ông không bao giờ thừa nhận."
+msgstr "Harry, Stephen and Sugden all have Simeon's features. Sugden is the son he never acknowledged."
+
+#: case_01/questions.json:Q6
+msgid "Vụ trộm chỉ có một nhân chứng"
+msgstr "A theft with one witness"
+
+#: case_01/questions.json:Q6
+msgid "Chuyện mất kim cương dựa vào lời của ai?"
+msgstr "Whose word have we for the theft of the diamonds?"
+
+#: case_01/questions.json:Q6
+msgid "Hãy hỏi Alfred, Lydia, George và Magdalene: có ai nghe ông cụ nói mất kim cương không?"
+msgstr "Ask Alfred, Lydia, George and Magdalene: did any of them hear the old man say that diamonds were missing?"
+
+#: case_01/questions.json:Q6
+msgid "Horbury nghe được cuộc điện thoại 17:10, nhưng không biết ai gọi cho ai. Tổng đài thì phải biết. Tôi sẽ nhờ đại tá hỏi."
+msgstr "Horbury heard the call at 5.10, but not who had rung up whom. The exchange must know. I shall have the Colonel ask them."
+
+#: case_01/questions.json:Q6
+msgid "Tổng đài hẹn 27/12 trả lời về cuộc gọi lúc 17:10. Đại tá Johnson sẽ giữ tờ phiếu."
+msgstr "The exchange has promised an answer about the 5.10 call on the 27th. Colonel Johnson will have the slip."
+
+#: case_01/questions.json:Q6
+msgid "Kim cương vẫn còn đây. Vậy ai là người đầu tiên nói chúng bị mất?"
+msgstr "The diamonds are still here. Then who was the first to say they were gone?"
+
+#: case_01/questions.json:Q6
+msgid "Dựa vào lời Horbury, người nghe lỏm cuộc điện thoại."
+msgstr "Horbury's, who overheard the telephone call."
+
+#: case_01/questions.json:Q6
+msgid "Horbury chỉ nghe được một nửa câu chuyện, và không biết đầu dây bên kia là ai."
+msgstr "Horbury heard only one half of the talk, and did not know who was at the other end."
+
+#: case_01/questions.json:Q6
+msgid "Dựa vào lời của cả nhà."
+msgstr "The family's."
+
+#: case_01/questions.json:Q6
+msgid "Bốn người, bốn lần lắc đầu. Không ai nghe Simeon nói gì."
+msgstr "Four people, four shakes of the head. No one heard Simeon say anything."
+
+#: case_01/questions.json:Q6
+msgid "Chỉ dựa vào lời của Sugden."
+msgstr "Only Sugden's."
+
+#: case_01/questions.json:Q6
+msgid "Bỏ lời của thanh tra đi, thì chẳng còn vụ trộm nào cả. Và chính ông ta là người nhấc máy gọi trước."
+msgstr "Take away the Superintendent's word, and there is no theft at all. And it was he who picked up the telephone first."
+
+#: case_01/questions.json:Q6
+msgid "Chỉ có Sugden nói Simeon báo mất kim cương, và cuộc gọi 17:10 cũng do ông ta gọi tới. Ông ta tự tay lấy kim cương, rồi giấu vào Biển Chết."
+msgstr "Only Sugden says that Simeon reported a theft, and it was he who made the call at 5.10. He took the diamonds himself, and hid them in the Dead Sea."
+
+#: case_01/questions.json:Q3
+msgid "Tiếng thét giả"
+msgstr "The sham scream"
+
+#: case_01/questions.json:Q3
+msgid "Tiếng thét từ đâu ra, và ai đã tráo vật chứng?"
+msgstr "Where did the scream come from, and who changed the evidence?"
+
+#: case_01/questions.json:Q3
+msgid "Năm người tả tiếng thét, năm cách khác nhau. Không ai nói đó là giọng Simeon."
+msgstr "Five people describe the scream, in five different ways. Not one says it was Simeon's voice."
+
+#: case_01/questions.json:Q3
+msgid "Mẩu cao su Sugden đưa cho tôi được cắt từ thứ gì trong phòng Simeon?"
+msgstr "From what thing in Simeon's room was Sugden's bit of rubber cut?"
+
+#: case_01/questions.json:Q3
+msgid "Pilar nói thứ cô nhặt được giống quả bóng bay vừa nổ."
+msgstr "Pilar says that what she picked up was like the balloon that burst."
+
+#: case_01/questions.json:Q3
+msgid "Mẩu Pilar nhặt được thì mỏng và nhăn. Mẩu Sugden đưa cho tôi lại dày và phẳng."
+msgstr "The scrap Pilar picked up was thin and puckered. The one Sugden gave me is thick and flat."
+
+#: case_01/questions.json:Q3
+msgid "Simeon thét lúc bị giết. Chuyện quả bóng là do Pilar bịa ra."
+msgstr "Simeon screamed as he was killed. Pilar made up the balloon."
+
+#: case_01/questions.json:Q3
+msgid "Nếu Pilar bịa, thì ai đã cắt cái túi đựng bọt biển?"
+msgstr "If Pilar made it up, who cut the sponge-bag?"
+
+#: case_01/questions.json:Q3
+msgid "Tiếng thét là một quả bóng hơi xì ra. Sugden giữ mẩu bóng thật, và đưa tôi một mẩu cắt từ cái túi."
+msgstr "The scream was a balloon letting out its air. Sugden kept the real scrap, and gave me one cut from the bag."
+
+#: case_01/questions.json:Q3
+msgid "Thứ đồ chơi hội chợ người ta gọi là lợn giãy chết. Và người tráo nó là người của pháp luật."
+msgstr "A fairground toy they call the dying pig. And the one who changed it is an officer of the law."
+
+#: case_01/questions.json:Q3
+msgid "Horbury giả tiếng thét, rồi cắt túi của chủ để đánh lạc hướng."
+msgstr "Horbury faked the scream, then cut his master's bag to mislead us."
+
+#: case_01/questions.json:Q3
+msgid "Lúc ấy Horbury đang ngồi trong rạp phim. Có người nhớ mặt."
+msgstr "At that moment Horbury was sitting in a cinema. There are people who remember him."
+
+#: case_01/questions.json:Q3
+msgid "Tiếng thét là quả bóng hơi, bịt bằng chốt gỗ buộc vào dây. Sugden đã tráo vật Pilar nhặt được."
+msgstr "The scream was a balloon, stopped with a wooden peg on a cord. Sugden changed the thing that Pilar picked up."
+
+#: case_01/questions.json:Q5
+msgid "Giờ chết thật"
+msgstr "The true time of death"
+
+#: case_01/questions.json:Q5
+msgid "Simeon chết lúc nào, và ai là người cuối cùng gặp ông?"
+msgstr "When did Simeon die, and who was the last to see him?"
+
+#: case_01/questions.json:Q5
+msgid "Nếu tiếng đổ vỡ và tiếng thét đều là giả, thì 21:15 chẳng nói lên điều gì."
+msgstr "If the crash and the scream were both sham, then a quarter past nine tells me nothing."
+
+#: case_01/questions.json:Q5
+msgid "Hilda đứng ngay trước cửa mà không thấy ai đi ra. Vậy hung thủ đã đi từ trước đó."
+msgstr "Hilda was at the very door and saw no one come out. So the murderer had already gone."
+
+#: case_01/questions.json:Q5
+msgid "Trước bữa tối, Tressilian đã đưa một người khách lên phòng ông chủ."
+msgstr "Before dinner, Tressilian took a visitor up to his master's room."
+
+#: case_01/questions.json:Q5
+msgid "Sợi dây luồn qua cửa sổ phải có người đứng dưới vườn mà kéo. Vậy lúc 21:15 ai ở ngoài nhà? Hỏi người giữ cửa."
+msgstr "A cord through the window needs someone in the garden to pull it. Who was outside at 9.15? Ask the man who minds the doors."
+
+#: case_01/questions.json:Q5
+msgid "Ông chết từ trước 21:15 khá lâu. Người cuối cùng gặp ông là thanh tra Sugden."
+msgstr "He died well before 9.15. The last person to see him was Superintendent Sugden."
+
+#: case_01/questions.json:Q5
+msgid "Khi cả nhà nghe tiếng thét, Simeon Lee đã chết hơn một giờ. Và lúc ấy, chỉ có một người đứng ngoài những cánh cửa cài then."
+msgstr "When the house heard the scream, Simeon Lee had been dead for more than an hour. And only one person was outside those bolted doors."
+
+#: case_01/questions.json:Q5
+msgid "Ông chết lúc 21:15. Người cuối cùng gặp ông là Hilda."
+msgstr "He died at 9.15. The last person to see him was Hilda."
+
+#: case_01/questions.json:Q5
+msgid "Hilda gõ cửa mà không ai đáp. Lúc ấy bên trong đã im lặng từ lâu."
+msgstr "Hilda knocked and no one answered. It had long been silent in there."
+
+#: case_01/questions.json:Q5
+msgid "Ông chết khi mọi người đang phá cửa. Harry là kẻ ra tay."
+msgstr "He died while they were breaking down the door. Harry did it."
+
+#: case_01/questions.json:Q5
+msgid "Cả nhà cùng vào phòng một lúc. Ông đã nằm đó rồi."
+msgstr "They all came into the room together. He was already lying there."
+
+#: case_01/questions.json:Q5
+msgid "Simeon chết trước bữa tối, ngay sau 19:45. Người cuối cùng gặp ông là thanh tra Sugden. Lúc 21:15 mọi cửa đều cài then từ trong: chỉ mình ông ta đứng ngoài mà kéo dây."
+msgstr "Simeon died before dinner, soon after 7.45. The last to see him was Superintendent Sugden. At 9.15 every door was bolted on the inside: he alone was out there to pull the cord."
+
+#: case_01/rooms.json:hall
+msgid "Sảnh"
+msgstr "The hall"
+
+#: case_01/rooms.json:dining
+msgid "Phòng ăn"
+msgstr "The dining room"
+
+#: case_01/rooms.json:pantry
+msgid "Phòng quản gia"
+msgstr "The butler's pantry"
+
+#: case_01/rooms.json:study
+msgid "Phòng làm việc"
+msgstr "The study"
+
+#: case_01/rooms.json:servants
+msgid "Phòng gia nhân"
+msgstr "The servants' hall"
+
+#: case_01/rooms.json:kitchen
+msgid "Bếp"
+msgstr "The kitchen"
+
+#: case_01/rooms.json:drawing
+msgid "Phòng khách"
+msgstr "The drawing room"
+
+#: case_01/rooms.json:music
+msgid "Phòng nhạc"
+msgstr "The music room"
+
+#: case_01/rooms.json:billiard
+msgid "Phòng bi-a"
+msgstr "The billiard room"
+
+#: case_01/rooms.json:library
+msgid "Thư viện"
+msgstr "The library"
+
+#: case_01/rooms.json:ballroom
+msgid "Phòng khiêu vũ"
+msgstr "The ballroom"
+
+#: case_01/rooms.json:store
+msgid "Kho đồ"
+msgstr "The storeroom"
+
+#: case_01/rooms.json:back_stairs
+msgid "Cầu thang phụ"
+msgstr "The back stairs"
+
+#: case_01/rooms.json:west_b
+msgid "Cuối hành lang tầng trên"
+msgstr "The end of the upstairs passage"
+
+#: case_01/rooms.json:guest_hall
+msgid "Hành lang khách"
+msgstr "The guest passage"
+
+#: case_01/rooms.json:simeon
+msgid "Phòng Simeon Lee"
+msgstr "Simeon Lee's room"
+
+#: case_01/rooms.json:nursery
+msgid "Phòng trẻ con"
+msgstr "The nursery"
+
+#: case_01/rooms.json:alfred
+msgid "Phòng Alfred và Lydia"
+msgstr "Alfred and Lydia's room"
+
+#: case_01/rooms.json:george
+msgid "Phòng George và Magdalene"
+msgstr "George and Magdalene's room"
+
+#: case_01/rooms.json:david
+msgid "Phòng David và Hilda"
+msgstr "David and Hilda's room"
+
+#: case_01/rooms.json:harry
+msgid "Phòng Harry"
+msgstr "Harry's room"
+
+#: case_01/rooms.json:stephen
+msgid "Phòng Stephen Farr"
+msgstr "Stephen Farr's room"
+
+#: case_01/rooms.json:poirot
+msgid "Phòng của tôi"
+msgstr "My room"
+
+#: case_01/rooms.json:bath_a; case_01/rooms.json:bath_b
+msgid "Phòng tắm"
+msgstr "The bathroom"
+
+#: case_01/rooms.json:garden
+msgid "Vườn sau nhà"
+msgstr "The rear garden"
+
+#: case_01/rules.json:broken [N]
+msgid "Câu chuyện dừng ở đó. Không ai muốn trả lời một người đoán mò."
+msgstr "The story stopped there. No one cared to answer a man who was only guessing."
+
+#: case_01/rules.json:broken [P]
+msgid "Tôi đã vội. Phải nghĩ lại, rồi hỏi lại từ đầu."
+msgstr "I was too hasty. I must think again, and ask again from the beginning."
+
+#: case_01/talk_act_2.json:johnson [uneasy]
+msgid "Ông Poirot! Lôi ông ra khỏi lò sưởi nhà tôi vào đúng đêm Giáng sinh, thật không phải phép."
+msgstr "Poirot! Dragging you away from my fireside on Christmas Eve of all nights. It's really too bad."
+
+#: case_01/talk_act_2.json:johnson [P]
+msgid "Không sao đâu, ông bạn. Án mạng thì có bao giờ chọn ngày."
+msgstr "Not at all, mon ami. Murder has never been one to choose its day."
+
+#: case_01/talk_act_2.json:johnson [calm]
+msgid "Simeon Lee, chủ nhà này, bị cắt cổ ngay trong phòng riêng. Mới một tiếng trước thôi."
+msgstr "Simeon Lee, the owner of the house, had his throat cut in his own room. Only an hour ago."
+
+#: case_01/talk_act_2.json:johnson [calm]
+msgid "Có gì mới không, ông Poirot?"
+msgstr "Anything new, Poirot?"
+
+#: case_01/talk_act_2.json:johnson/how
+msgid "Chuyện xảy ra thế nào?"
+msgstr "How did it happen?"
+
+#: case_01/talk_act_2.json:johnson/how [calm]
+msgid "21:15, cả nhà nghe đồ đạc đổ ầm ầm trên gác. Rồi một tiếng thét, ghê lắm."
+msgstr "A quarter past nine. The whole house heard furniture crashing about upstairs. Then a scream, a horrible one."
+
+#: case_01/talk_act_2.json:johnson/how [calm]
+msgid "Họ chạy lên thì cửa khoá trái. Harry với cậu Stephen Farr phải vác ghế dài gỗ sồi mà phá."
+msgstr "They ran up and found the door locked. Harry and young Stephen Farr had to batter it down with an oak bench."
+
+#: case_01/talk_act_2.json:johnson/how [uneasy]
+msgid "Bên trong chỉ có xác ông cụ. Chìa khoá thì vẫn nằm trong ổ, phía trong phòng."
+msgstr "Nothing inside but the old man's body. And the key was still in the lock, on the inside."
+
+#: case_01/talk_act_2.json:johnson/how [P]
+msgid "Một căn phòng khoá kín, và một kẻ giết người tan vào không khí."
+msgstr "A locked room, and a murderer who melts into the air."
+
+#: case_01/talk_act_2.json:johnson/how [uneasy]
+msgid "Chính thế. Tôi chẳng ưa chút nào."
+msgstr "Exactly. I don't like it one bit."
+
+#: case_01/talk_act_2.json:johnson/who
+msgid "Trong nhà có những ai?"
+msgstr "Who is in the house?"
+
+#: case_01/talk_act_2.json:johnson/who [calm]
+msgid "Alfred và vợ là Lydia sống ở đây với ông cụ. George và David đưa vợ về ăn Giáng sinh."
+msgstr "Alfred and his wife, Lydia, live here with the old man. George and David brought their wives down for Christmas."
+
+#: case_01/talk_act_2.json:johnson/who [calm]
+msgid "Harry thì biệt tăm bao năm nay, tự dưng quay lại."
+msgstr "Harry's been goodness knows where for years, and now all at once he turns up again."
+
+#: case_01/talk_act_2.json:johnson/who [calm]
+msgid "Thêm cô cháu ngoại Pilar từ Tây Ban Nha, và Stephen Farr, con một người bạn cũ của ông cụ."
+msgstr "Then there's the granddaughter, Pilar, from Spain, and Stephen Farr, the son of an old friend of Simeon's."
+
+#: case_01/talk_act_2.json:johnson/who [P]
+msgid "Một mùa Giáng sinh sum họp."
+msgstr "A family reunion for Christmas."
+
+#: case_01/talk_act_2.json:johnson/who [uneasy]
+msgid "Sum họp đến nỗi có người chết."
+msgstr "Such a reunion that somebody died of it."
+
+#: case_01/talk_act_2.json:johnson/where
+msgid "Phòng ông cụ ở đâu?"
+msgstr "Where is the old man's room?"
+
+#: case_01/talk_act_2.json:johnson/where [calm]
+msgid "Lên cầu thang rồi rẽ trái. Hết hành lang thì rẽ trái lần nữa. Phòng ở cuối cùng."
+msgstr "Up the stairs and turn left. Left again at the end of the passage. It's the last room."
+
+#: case_01/talk_act_2.json:johnson/where [calm]
+msgid "Thanh tra Sugden và bác sĩ đang ở trên đó. Còn bà Lydia thì ngồi dưới này, trong phòng khách."
+msgstr "Superintendent Sugden and the doctor are up there now. Mrs Lydia is down here, in the drawing room."
+
+#: case_01/talk_act_2.json:johnson/report_2
+msgid "Tôi đã biết ba điều về căn phòng ấy."
+msgstr "I know three things about that room."
+
+#: case_01/talk_act_2.json:johnson/report_2 [P]
+msgid "Bàn ghế bị kéo đổ bằng dây, từ ngoài cửa sổ. Máu được đổ thêm vào. Còn cửa thì khoá từ bên ngoài, bằng một cái kìm."
+msgstr "The furniture was pulled over with a cord, through the window. Blood was added. And the door was locked from outside, with pliers."
+
+#: case_01/talk_act_2.json:johnson/report_2 [uneasy]
+msgid "Khoan đã. Ý ông là không hề có vật lộn?"
+msgstr "Hold on. You mean there was no struggle at all?"
+
+#: case_01/talk_act_2.json:johnson/report_2 [P]
+msgid "Có một màn kịch, ông bạn ạ. Và màn kịch nào cũng cần khán giả. Cả nhà phải nghe thấy nó, đúng 21:15."
+msgstr "There was a performance, mon ami. And every performance needs an audience. The whole house had to hear it, at 9.15 exactly."
+
+#: case_01/talk_act_2.json:johnson/report_2 [calm]
+msgid "Nhưng để làm gì cơ chứ?"
+msgstr "But what on earth for?"
+
+#: case_01/talk_act_2.json:johnson/report_2 [P]
+msgid "Đó là câu hỏi hay nhất đêm nay. Ngày mai ta sẽ hỏi từng người."
+msgstr "That is the best question of the night. Tomorrow we shall ask them, one by one."
+
+#: case_01/talk_act_2.json:sugden [calm]
+msgid "Thưa ông Poirot, tôi là Sugden, thanh tra Addlesfield. Tôi chưa cho ai động vào thứ gì trong phòng."
+msgstr "Mr Poirot, sir. Sugden, Superintendent at Addlesfield. I've let no one touch anything in the room."
+
+#: case_01/talk_act_2.json:sugden [P]
+msgid "Tốt lắm. Ông có mặt ở đây nhanh thật đấy, thanh tra."
+msgstr "Excellent. You were very quickly on the spot, Superintendent."
+
+#: case_01/talk_act_2.json:sugden [calm]
+msgid "Thưa ông, tôi giúp được gì?"
+msgstr "What can I do for you, sir?"
+
+#: case_01/talk_act_2.json:sugden/visit
+msgid "Sao đúng 21:15 ông lại có mặt trước cửa nhà này?"
+msgstr "How did you come to be at the front door at exactly 9.15?"
+
+#: case_01/talk_act_2.json:sugden/visit [calm]
+msgid "Khoảng 17:10 ông Lee gọi điện về đồn cho tôi. Ông ấy muốn gặp tôi lúc 20:00, và dặn phải kín tiếng."
+msgstr "About ten past five Mr Lee telephoned me at the station. He wanted to see me at eight, and I was to keep it quiet."
+
+#: case_01/talk_act_2.json:sugden/visit [calm]
+msgid "Tôi tới sớm hơn giờ hẹn một chút, bảo với quản gia là đi quyên tiền cho trại mồ côi cảnh sát."
+msgstr "I came a little before time, and told the butler I was collecting for the Police Orphanage."
+
+#: case_01/talk_act_2.json:sugden/visit [P]
+msgid "Bảo với quản gia là thế. Còn sự thật?"
+msgstr "That is what you told the butler. And the truth?"
+
+#: case_01/talk_act_2.json:sugden/visit [calm]
+msgid "Ông ấy bị mất trộm. Ông ấy muốn tự dò hỏi trước, nên hẹn tôi 21:15 quay lại."
+msgstr "He'd been robbed. He wanted to put a few questions himself first, so he asked me to come back at a quarter past nine."
+
+#: case_01/talk_act_2.json:sugden/visit [calm]
+msgid "Tôi quay lại đúng giờ, thưa ông. Tay vừa đưa lên chuông thì nghe tiếng thét."
+msgstr "I came back to the minute, sir. I had just put my hand to the bell when I heard the scream."
+
+#: case_01/talk_act_2.json:sugden/stolen
+msgid "Ông ấy mất thứ gì?"
+msgstr "What had been stolen from him?"
+
+#: case_01/talk_act_2.json:sugden/stolen [calm]
+msgid "Kim cương thô, cất trong két. Khoảng mười nghìn bảng, thưa ông."
+msgstr "Uncut diamonds, kept in the safe. About ten thousand pounds' worth, sir."
+
+#: case_01/talk_act_2.json:sugden/stolen [calm]
+msgid "Ông ấy nghi hai người. Tôi đoán là một kẻ hầu hạ, với một người trong nhà. Tên thì ông ấy không chịu nói."
+msgstr "He suspected two people. One of the servants, I fancy, and one of the family. He wouldn't give me names."
+
+#: case_01/talk_act_2.json:sugden/stolen [P]
+msgid "Tiếc thật. Người chết lúc nào cũng quên nói điều quan trọng nhất."
+msgstr "A pity. The dead always forget to mention the most important thing."
+
+#: case_01/talk_act_2.json:sugden/room
+msgid "Ông nghĩ gì về căn phòng này?"
+msgstr "What do you make of this room?"
+
+#: case_01/talk_act_2.json:sugden/room [calm]
+msgid "Vật lộn dữ dội, thưa ông. Cứ nhìn bàn ghế thì biết. Còn hung thủ ra bằng lối nào thì tôi chịu."
+msgstr "A desperate struggle, sir. You've only to look at the furniture. How the murderer got out is beyond me."
+
+#: case_01/talk_act_2.json:sugden/room [P]
+msgid "Ông cụ nhỏ bé như một con chim, thanh tra ạ. Vật lộn dữ dội... với ai?"
+msgstr "The old man was as small as a bird, Superintendent. A desperate struggle... with whom?"
+
+#: case_01/talk_act_2.json:sugden/room [uneasy]
+msgid "Thì với kẻ đã giết ông ấy, thưa ông."
+msgstr "Why, with the man who killed him, sir."
+
+#: case_01/talk_act_2.json:doctor [calm]
+msgid "Cắt cổ. Gọn gàng. Ông muốn nghe tiếng Latin hay nói thường?"
+msgstr "Throat cut. Neat work. Will you have it in Latin or in plain English?"
+
+#: case_01/talk_act_2.json:doctor [P]
+msgid "Nói thường thôi, thưa bác sĩ."
+msgstr "Plain English, Doctor, if you please."
+
+#: case_01/talk_act_2.json:doctor [calm]
+msgid "Ông ấy vẫn chết, nếu ông định hỏi thế."
+msgstr "He's just as dead, if that's what you're wondering."
+
+#: case_01/talk_act_2.json:doctor/how
+msgid "Ông ấy chết thế nào?"
+msgstr "How did he die?"
+
+#: case_01/talk_act_2.json:doctor/how [calm]
+msgid "Một nhát vào cổ, trúng tĩnh mạch. Máu chảy ra chứ không phun."
+msgstr "One cut to the neck, through the vein. The blood ran out. It didn't spurt."
+
+#: case_01/talk_act_2.json:doctor/how [calm]
+msgid "Hung khí chẳng thấy đâu, nên chuyện tự sát thì xin miễn."
+msgstr "There's no sign of a weapon, so kindly spare me the suicide theory."
+
+#: case_01/talk_act_2.json:doctor/how [smile]
+msgid "Người ông ấy vừa nhỏ vừa yếu. Một đứa trẻ cũng xô ngã được."
+msgstr "He was a small man, and a weak one. A child could have pushed him over."
+
+#: case_01/talk_act_2.json:doctor/how [P]
+msgid "Vậy mà ngần ấy bàn ghế lại đổ hết."
+msgstr "And yet all that furniture went down."
+
+#: case_01/talk_act_2.json:doctor/how [smile]
+msgid "À, cái đó thì ông đi mà hỏi bàn ghế."
+msgstr "Ah, now, that's a matter you'll have to take up with the furniture."
+
+#: case_01/talk_act_2.json:doctor/how [P]
+msgid "Còn máu người thì bao lâu sẽ đông lại, thưa bác sĩ?"
+msgstr "And human blood, Doctor: how long does it take to clot?"
+
+#: case_01/talk_act_2.json:doctor/how [calm]
+msgid "Dăm mười phút. Vũng kia sao chưa đông thì ông đừng hỏi tôi. Tôi khám người, không khám thảm."
+msgstr "Five or ten minutes. Why that pool hasn't is no use asking me. I examine people, not carpets."
+
+#: case_01/talk_act_2.json:doctor/when
+msgid "Ông ấy chết lúc nào?"
+msgstr "When did he die?"
+
+#: case_01/talk_act_2.json:doctor/when [calm]
+msgid "Nghe thét lúc 21:15 thì tôi ghi 21:15. Phòng thì nóng như lò bánh, xác vẫn còn ấm."
+msgstr "They heard a scream at 9.15, so I put down 9.15. The room was like a baker's oven, and the body still warm."
+
+#: case_01/talk_act_2.json:doctor/when [calm]
+msgid "Với cái lò sưởi cháy to thế kia, tôi không dám nói chính xác hơn đâu."
+msgstr "With a fire like that roaring away, I won't swear to anything closer."
+
+#: case_01/talk_act_2.json:doctor/when [P]
+msgid "Lửa to thật. Ai đã chất nhiều củi đến thế nhỉ?"
+msgstr "A great fire indeed. Now who, I wonder, piled on so much wood?"
+
+#: case_01/talk_act_2.json:lydia [calm]
+msgid "Ông Poirot. Tôi là Lydia, vợ Alfred. Nhà tôi đi nằm rồi. Anh ấy không chịu nổi."
+msgstr "Mr Poirot. I am Lydia, Alfred's wife. My husband has gone to lie down. It has been too much for him."
+
+#: case_01/talk_act_2.json:lydia [P]
+msgid "Tôi rất tiếc, thưa bà. Tôi sẽ không làm phiền lâu."
+msgstr "I am very sorry, Madame. I shall not trouble you for long."
+
+#: case_01/talk_act_2.json:lydia [calm]
+msgid "Vâng, ông cứ hỏi."
+msgstr "Yes. Ask whatever you like."
+
+#: case_01/talk_act_2.json:lydia/where
+msgid "Bà ở đâu khi nghe tiếng động?"
+msgstr "Where were you when you heard the noise?"
+
+#: case_01/talk_act_2.json:lydia/where [calm]
+msgid "Ngay đây, bên cửa sổ này. Tôi đang nghe David chơi đàn ở phòng bên."
+msgstr "Just here, by this window. I was listening to David at the piano in the next room."
+
+#: case_01/talk_act_2.json:lydia/where [uneasy]
+msgid "Rồi trên gác đổ ầm ầm, cứ như cả căn nhà sập xuống."
+msgstr "Then came that crash overhead, as if the whole house were coming down."
+
+#: case_01/talk_act_2.json:lydia/room
+msgid "Bà đã thấy gì trong phòng?"
+msgstr "What did you see in the room?"
+
+#: case_01/talk_act_2.json:lydia/room [uneasy]
+msgid "Vũng máu ấy. Tôi nhắm mắt lại là thấy."
+msgstr "All that blood. I see it whenever I shut my eyes."
+
+#: case_01/talk_act_2.json:lydia/room [uneasy]
+msgid "Ông cụ khô héo như cành củi. Ai mà ngờ trong người ông lại có nhiều máu đến thế?"
+msgstr "He was as dry as a stick. 'Who would have thought the old man to have had so much blood in him?'"
+
+#: case_01/talk_act_2.json:lydia/room [P]
+msgid "Đúng vậy, thưa bà. Ai mà ngờ được."
+msgstr "Precisely, Madame. Who would have thought it?"
+
+#: case_01/talk_act_2.json:lydia/simeon
+msgid "Ông cụ là người thế nào?"
+msgstr "What kind of man was he?"
+
+#: case_01/talk_act_2.json:lydia/simeon [calm]
+msgid "Ông thích làm người khác đau, rồi ngồi mà xem."
+msgstr "He liked to hurt people, and then sit back and watch."
+
+#: case_01/talk_act_2.json:lydia/simeon [smile]
+msgid "Nhưng ông có duyên lắm. Đó mới là điều đáng sợ."
+msgstr "But he had great charm. That was the frightening part."
+
+#: case_01/talk_act_3.json:johnson [calm]
+msgid "Chào ông Poirot. Tổng đài vừa gửi giấy tới. Ông sẽ thích cho xem."
+msgstr "Good morning, Poirot. The exchange has just sent up a note. You'll enjoy this one."
+
+#: case_01/talk_act_3.json:johnson [calm]
+msgid "Thế nào rồi, ông bạn?"
+msgstr "Well, how goes it, old man?"
+
+#: case_01/talk_act_3.json:johnson/exchange
+msgid "Giấy của tổng đài viết gì?"
+msgstr "What does the exchange's note say?"
+
+#: case_01/talk_act_3.json:johnson/exchange [calm]
+msgid "Từ sau bữa tối cho tới lúc gọi cảnh sát, chỉ có đúng một cuộc. Đi Westeringham, lúc 20:59, dứt lúc 21:04."
+msgstr "From after dinner until we were rung up, there was just one call. To Westeringham, at 8.59, finished at 9.04."
+
+#: case_01/talk_act_3.json:johnson/exchange [calm]
+msgid "Westeringham là khu bầu cử của George Lee."
+msgstr "Westeringham is George Lee's constituency."
+
+#: case_01/talk_act_3.json:johnson/exchange [P]
+msgid "Một cuộc gọi. Để xem có mấy người nhận là mình đã gọi."
+msgstr "One call. Let us see how many people claim to have made it."
+
+#: case_01/talk_act_3.json:johnson/advice
+msgid "Tôi nên hỏi họ điều gì?"
+msgstr "What should I ask them?"
+
+#: case_01/talk_act_3.json:johnson/advice [calm]
+msgid "Hỏi họ ở đâu lúc 21:15, dĩ nhiên rồi. Và tiếng thét nghe ra sao."
+msgstr "Where they were at a quarter past nine, naturally. And what the scream sounded like."
+
+#: case_01/talk_act_3.json:johnson/advice [calm]
+msgid "Cả vụ kim cương nữa. Tôi muốn biết có ai nghe ông cụ nói là bị mất không."
+msgstr "And the diamonds. I'd like to know whether anyone heard the old man say they were missing."
+
+#: case_01/talk_act_3.json:johnson/report_3
+msgid "Tôi có thứ này cho ông xem."
+msgstr "I have something to show you."
+
+#: case_01/talk_act_3.json:johnson/report_3 [uneasy]
+msgid "Trời đất! Kim cương! Nằm trong một chậu sỏi ngoài hiên?"
+msgstr "Good Lord! Diamonds! In a trough of pebbles out on the terrace?"
+
+#: case_01/talk_act_3.json:johnson/report_3 [P]
+msgid "Nếu là trộm, hắn đã mang chúng đi. Kẻ này chỉ cần chúng biến mất."
+msgstr "A thief would have carried them off. This person only needed them to disappear."
+
+#: case_01/talk_act_3.json:johnson/report_3 [calm]
+msgid "Nghĩa là có người muốn ta tin đây là một vụ trộm."
+msgstr "So somebody wants us to believe this was a robbery."
+
+#: case_01/talk_act_3.json:johnson/report_3 [P]
+msgid "Phải. Và tôi có một mẩu cao su mà tôi không tin."
+msgstr "Yes. And I have a scrap of rubber in which I do not believe."
+
+#: case_01/talk_act_3.json:johnson/report_3 [smile]
+msgid "Mai ta tính tiếp. Đêm nay ông phải uống với tôi một ly."
+msgstr "We'll go on with it tomorrow. Tonight you're going to have a drink with me."
+
+#: case_01/talk_act_3.json:alfred [sad]
+msgid "Ông Poirot. Xin ông cứ hỏi. Tôi muốn việc này sáng tỏ, dù có thế nào."
+msgstr "Mr Poirot. Please ask me anything. I want this cleared up, whatever comes of it."
+
+#: case_01/talk_act_3.json:alfred [sad]
+msgid "Tôi vẫn ở đây, thưa ông."
+msgstr "I am still here, Mr Poirot."
+
+#: case_01/talk_act_3.json:alfred/alibi
+msgid "Đêm ấy, lúc 21:15, ông ở đâu?"
+msgstr "Where were you that night, at 9.15?"
+
+#: case_01/talk_act_3.json:alfred/alibi [calm]
+msgid "Trong phòng ăn, với Harry. Chúng tôi... đang cãi nhau."
+msgstr "In the dining room, with Harry. We were... quarrelling."
+
+#: case_01/talk_act_3.json:alfred/alibi [sad]
+msgid "Rồi trên đầu đổ ầm một cái. Phòng cha tôi ở ngay phía trên."
+msgstr "Then there was a great crash over our heads. My father's room is directly above."
+
+#: case_01/talk_act_3.json:alfred/scream; case_01/talk_act_3.json:david/scream; case_01/talk_act_3.json:hilda/scream
+msgid "Tiếng thét nghe thế nào?"
+msgstr "What did the scream sound like?"
+
+#: case_01/talk_act_3.json:alfred/scream [sad]
+msgid "Như tiếng một người hấp hối, đau đớn lắm. Tôi vẫn còn nghe thấy nó."
+msgstr "Like a man in his death agony. I can hear it still."
+
+#: case_01/talk_act_3.json:alfred/diamonds
+msgid "Cha ông có nói bị mất kim cương không?"
+msgstr "Did your father say any diamonds were missing?"
+
+#: case_01/talk_act_3.json:alfred/diamonds [calm]
+msgid "Mất ư? Không. Cha quý chúng lắm, hay lấy ra ngắm. Nếu mất thì ông đã nói với tôi."
+msgstr "Missing? No. Father prized them, and often took them out to look at. If they had gone he would have told me."
+
+#: case_01/talk_act_3.json:alfred/afternoon
+msgid "Chiều hôm ấy đã xảy ra chuyện gì?"
+msgstr "What happened that afternoon?"
+
+#: case_01/talk_act_3.json:alfred/afternoon [calm]
+msgid "Ba rưỡi, cha gọi cả nhà lên. Ông đang nói điện thoại với luật sư, về chuyện đổi di chúc."
+msgstr "At half past three Father sent for us all. He was on the telephone to his solicitor, about changing his will."
+
+#: case_01/talk_act_3.json:alfred/afternoon [sad]
+msgid "Ông để chúng tôi nghe hết, rồi mắng từng người. Cả mẹ tôi, người đã khuất, ông cũng không tha."
+msgstr "He let us hear every word, and then abused us one after another. He did not spare even my mother, who is dead."
+
+#: case_01/talk_act_3.json:alfred/afternoon [angry]
+msgid "Ông còn khoe ngoài kia ông có những đứa con khá hơn chúng tôi nhiều."
+msgstr "He even boasted that he had better sons than us somewhere out in the world."
+
+#: case_01/talk_act_3.json:alfred/afternoon [P]
+msgid "Những đứa con ngoài giá thú?"
+msgstr "Natural sons?"
+
+#: case_01/talk_act_3.json:alfred/afternoon [sad]
+msgid "Ông thích nói thế để chọc tức chúng tôi. Rồi ông bảo tối đó không ai phải lên nữa."
+msgstr "He liked to say it to make us angry. Then he told us that no one need come up again that evening."
+
+#: case_01/talk_act_3.json:lydia [calm]
+msgid "Ông lại đến. Chắc là để hỏi về tiếng thét."
+msgstr "You again. About the scream, I suppose."
+
+#: case_01/talk_act_3.json:lydia [calm]; case_01/talk_act_4a.json:lydia [calm]; case_01/talk_act_4b.json:lydia [calm]
+msgid "Vâng, ông Poirot?"
+msgstr "Yes, Mr Poirot?"
+
+#: case_01/talk_act_3.json:lydia/scream
+msgid "Tiếng thét nghe thế nào, thưa bà?"
+msgstr "What did the scream sound like, Madame?"
+
+#: case_01/talk_act_3.json:lydia/scream [calm]
+msgid "Tôi vốn không tin có địa ngục. Cho tới đêm ấy."
+msgstr "Like a soul in hell. I never believed there was one, until that night."
+
+#: case_01/talk_act_3.json:lydia/diamonds; case_01/talk_act_3.json:magdalene/diamonds
+msgid "Bà có nghe nói mất kim cương không?"
+msgstr "Had you heard of any diamonds being missing?"
+
+#: case_01/talk_act_3.json:lydia/diamonds [smile]
+msgid "Ông cụ mà mất một cái cúc áo thì cả nhà đã phải bò ra tìm. Không, tôi chẳng nghe gì cả."
+msgstr "If he lost so much as a collar stud, we were all down on our knees looking for it. No, I heard nothing."
+
+#: case_01/talk_act_3.json:lydia/troughs
+msgid "Mấy khu vườn nhỏ ngoài hiên là của bà?"
+msgstr "The miniature gardens on the terrace are yours?"
+
+#: case_01/talk_act_3.json:lydia/troughs [smile]
+msgid "Trò tiêu khiển của tôi. Có sa mạc, có Bắc Cực, có cả vườn Nhật."
+msgstr "My one amusement. There is a desert, and the Arctic, and even a Japanese garden."
+
+#: case_01/talk_act_3.json:lydia/troughs [calm]
+msgid "Cái Biển Chết thì chưa xong, ông đừng nhìn vội nhé. Nó ở tận đầu kia sân hiên."
+msgstr "The Dead Sea isn't finished, so please don't look at it yet. It's right down at the far end of the terrace."
+
+#: case_01/talk_act_3.json:lydia/troughs [P]
+msgid "Bà vừa cấm tôi nhìn. Bây giờ thì tôi phải nhìn thôi."
+msgstr "You have just forbidden me to look, Madame. Now I am obliged to."
+
+#: case_01/talk_act_3.json:george [calm]
+msgid "George Lee, nghị sĩ Quốc hội. Tôi trông đợi một cuộc điều tra kín đáo."
+msgstr "George Lee, Member of Parliament. I trust this inquiry will be a discreet one."
+
+#: case_01/talk_act_3.json:george [P]
+msgid "Kín đáo là nghề của tôi, thưa ngài."
+msgstr "Discretion is my profession, monsieur."
+
+#: case_01/talk_act_3.json:george [calm]
+msgid "Tôi bận lắm, xin ông nói ngắn thôi."
+msgstr "I'm a busy man. Kindly be brief."
+
+#: case_01/talk_act_3.json:george/alibi
+msgid "Lúc 21:15 ngài ở đâu?"
+msgstr "Where were you at 9.15?"
+
+#: case_01/talk_act_3.json:george/alibi [calm]
+msgid "Trong phòng làm việc, gọi đường dài về Westeringham. Việc công."
+msgstr "In the study, on a trunk call to Westeringham. Public business."
+
+#: case_01/talk_act_3.json:george/alibi [uneasy]
+msgid "Tôi vừa nói xong, tay còn cầm ống nghe, thì có tiếng đổ vỡ. Thật kinh khủng."
+msgstr "I'd just finished, I still had the receiver in my hand, when I heard the crash. Most shocking."
+
+#: case_01/talk_act_3.json:george/scream
+msgid "Còn tiếng thét?"
+msgstr "And the scream?"
+
+#: case_01/talk_act_3.json:george/scream [angry]
+msgid "Tôi lạnh cả sống lưng. Rõ ràng là có thằng điên nào trốn viện rồi lọt vào đây!"
+msgstr "It made my blood run cold. Obviously some lunatic has escaped from an asylum and got into the house!"
+
+#: case_01/talk_act_3.json:george/scream [P]
+msgid "Một thằng điên biết khoá cửa rất khéo, thưa ngài."
+msgstr "A lunatic with a great gift for locking doors, monsieur."
+
+#: case_01/talk_act_3.json:george/diamonds
+msgid "Ngài có biết chuyện mất kim cương?"
+msgstr "Did you know that some diamonds were missing?"
+
+#: case_01/talk_act_3.json:george/diamonds [angry]
+msgid "Mười nghìn bảng? Tôi vẫn bảo cha để trong phòng là dại! Mà mất hồi nào? Chẳng ai nói với tôi một lời."
+msgstr "Ten thousand pounds? I always told Father it was folly to keep them up there! When did they go? No one said a word to me."
+
+#: case_01/talk_act_3.json:george/call [P]
+msgid "Cuộc gọi của ngài dứt lúc 21:04. Tiếng đổ vỡ là lúc 21:15."
+msgstr "Your call ended at four minutes past nine. The crash came at a quarter past."
+
+#: case_01/talk_act_3.json:george/call [uneasy]
+msgid "À... thế à? Vậy chắc là tôi đang cân nhắc có nên gọi thêm một cuộc nữa không. Gọi đường dài tốn lắm."
+msgstr "Ah... did it? Then I must have been considering whether to put through another. Trunk calls are very expensive."
+
+#: case_01/talk_act_3.json:george/call [P]
+msgid "Ngài cân nhắc suốt mười một phút?"
+msgstr "You considered for eleven minutes?"
+
+#: case_01/talk_act_3.json:george/call [angry]
+msgid "Ông dám nghi ngờ lời một nghị sĩ à? Tôi sẽ đưa lối tra hỏi này ra trước Nghị viện!"
+msgstr "Do you dare to doubt the word of a Member of Parliament? I shall raise these methods in the House!"
+
+#: case_01/talk_act_3.json:george/call [P]
+msgid "Vâng, thưa ngài. Còn tôi thì ghi vào sổ: mười một phút, chưa có lời giải thích."
+msgstr "By all means, monsieur. As for me, I write in my notebook: eleven minutes, not accounted for."
+
+#: case_01/talk_act_3.json:george/call [angry]
+msgid "Cái đó thì dính dáng gì đến cuộc gọi của tôi? Ông làm mất thì giờ của tôi quá."
+msgstr "What has that to do with my telephone call? You are wasting my time, sir."
+
+#: case_01/talk_act_3.json:magdalene [uneasy]
+msgid "Ôi, ông Poirot! Cả đêm tôi không chợp mắt. Trông tôi chắc tệ lắm."
+msgstr "Oh, Mr Poirot! I haven't had a wink of sleep. I must look simply dreadful."
+
+#: case_01/talk_act_3.json:magdalene [P]
+msgid "Bà trông như một bức tranh, thưa bà. Một bức tranh đang lo lắng."
+msgstr "You look like a picture, Madame. A picture that is worried about something."
+
+#: case_01/talk_act_3.json:magdalene [calm]
+msgid "Ông lại muốn hỏi tôi sao?"
+msgstr "Do you want to ask me something else?"
+
+#: case_01/talk_act_3.json:magdalene/alibi
+msgid "Bà ở đâu lúc 21:15?"
+msgstr "Where were you at 9.15?"
+
+#: case_01/talk_act_3.json:magdalene/alibi [calm]
+msgid "Ở phòng khách, tôi nghĩ vậy."
+msgstr "In the drawing room, I think."
+
+#: case_01/talk_act_3.json:magdalene/alibi [P]
+msgid "Bà nghĩ vậy?"
+msgstr "You think?"
+
+#: case_01/talk_act_3.json:magdalene/alibi [uneasy]
+msgid "À không, tôi ngốc quá. Tôi đang gọi điện về Westeringham, trong phòng làm việc. Có một mình tôi thôi."
+msgstr "Oh, no, how silly of me. I was telephoning to Westeringham, in the study. All by myself."
+
+#: case_01/talk_act_3.json:magdalene/alibi [uneasy]
+msgid "Rồi nghe tiếng động kinh khủng ấy. Tôi suýt đánh rơi ống nghe."
+msgstr "Then there was that awful noise. I nearly dropped the receiver."
+
+#: case_01/talk_act_3.json:magdalene/diamonds [uneasy]
+msgid "Kim cương? Kim cương thật ư? Trời ơi. Không, bố chồng tôi chưa từng hé răng, nói gì đến chuyện mất."
+msgstr "Diamonds? Real diamonds? Good heavens. No, my father-in-law never breathed a word of it, let alone that they'd gone."
+
+#: case_01/talk_act_3.json:magdalene/pickup
+msgid "Bà có để ý thấy điều gì lạ không?"
+msgstr "Did you notice anything odd?"
+
+#: case_01/talk_act_3.json:magdalene/pickup [calm]
+msgid "À, có! Lúc cả nhà ùa vào phòng, Pilar cúi xuống chộp thứ gì đó dưới sàn. Nhỏ xíu thôi."
+msgstr "Oh, yes! When we all rushed in, Pilar bent down and snatched something up off the floor. Ever so tiny."
+
+#: case_01/talk_act_3.json:magdalene/pickup [calm]
+msgid "Tôi không nhìn lầm được. Đêm ấy có mỗi cô ta mặc váy trắng. Rồi ông thanh tra bắt cô ta đưa lại."
+msgstr "I couldn't be mistaken. She was the only one in white that night. And then the Superintendent made her hand it over."
+
+#: case_01/talk_act_3.json:magdalene/pickup [P]
+msgid "Lạ nhỉ. Thanh tra không hề kể với tôi chuyện ấy."
+msgstr "Curious. The Superintendent has not said one word to me about that."
+
+#: case_01/talk_act_3.json:magdalene/call [P]
+msgid "Cả buổi tối chỉ có một cuộc gọi đi Westeringham, thưa bà. Và người gọi là chồng bà."
+msgstr "All that evening there was a single call to Westeringham, Madame. And the person who made it was your husband."
+
+#: case_01/talk_act_3.json:magdalene/call [angry]
+msgid "Các ông đi dò cả điện thoại à?"
+msgstr "Do you people go prying into telephones as well?"
+
+#: case_01/talk_act_3.json:magdalene/call [uneasy]
+msgid "Thôi được. Tôi định gọi cho một người bạn. Một người đàn ông. Nhưng George đang dùng máy."
+msgstr "Oh, very well. I was going to ring up a friend. A man. But George was on the telephone."
+
+#: case_01/talk_act_3.json:magdalene/call [uneasy]
+msgid "Tôi nấp ở chỗ treo áo dưới gầm cầu thang mà chờ. Tôi canh cửa phòng làm việc suốt, anh ấy có chịu ra đâu."
+msgstr "I hid among the coats under the stairs and waited. I watched that study door the whole time, and he simply wouldn't come out."
+
+#: case_01/talk_act_3.json:magdalene/call [uneasy]
+msgid "Ông đừng nói với George nhé? Tôi còn nợ nần nữa."
+msgstr "You won't tell George, will you? And I owe some money, too."
+
+#: case_01/talk_act_3.json:magdalene/call [P]
+msgid "Tôi đi tìm kẻ giết người, thưa bà. Còn trái tim của bà thì tôi không điều tra."
+msgstr "I am looking for a murderer, Madame. I do not investigate your heart."
+
+#: case_01/talk_act_3.json:magdalene/call [calm]
+msgid "Tôi không hiểu, thưa ông. Cái đó thì liên quan gì đến tôi?"
+msgstr "I don't understand, Mr Poirot. What has that got to do with me?"
+
+#: case_01/talk_act_3.json:david [calm]
+msgid "Ông cứ hỏi. Tôi bình tĩnh lắm. Lạ thật, phải không?"
+msgstr "Ask away. I'm perfectly calm. Strange, isn't it?"
+
+#: case_01/talk_act_3.json:david [calm]; case_01/talk_act_4a.json:stephen [calm]; case_01/talk_act_4a.json:david [calm]
+msgid "Vâng?"
+msgstr "Yes?"
+
+#: case_01/talk_act_3.json:david/alibi; case_01/talk_act_3.json:harry/alibi; case_01/talk_act_3.json:stephen/alibi
+msgid "Anh ở đâu lúc 21:15?"
+msgstr "Where were you at 9.15?"
+
+#: case_01/talk_act_3.json:david/alibi [calm]
+msgid "Ở đây, ngồi chơi đàn. Khúc nhạc tang lễ của Handel. Hilda ngồi cạnh tôi suốt."
+msgstr "Here, at the piano. The Dead March, Handel's. Hilda was sitting beside me the whole time."
+
+#: case_01/talk_act_3.json:david/alibi [P]
+msgid "Nhạc tang lễ, vào đêm Giáng sinh?"
+msgstr "A dead march, on Christmas Eve?"
+
+#: case_01/talk_act_3.json:david/alibi [sad]
+msgid "Tôi nghĩ đến mẹ tôi."
+msgstr "I was thinking of my mother."
+
+#: case_01/talk_act_3.json:david/scream [calm]
+msgid "Cha tôi thì còn có thể ở đâu được nữa?"
+msgstr "Like a soul in hell. Where else would my father be?"
+
+#: case_01/talk_act_3.json:david/father
+msgid "Anh không yêu quý cha mình."
+msgstr "You did not love your father."
+
+#: case_01/talk_act_3.json:david/father [sad]
+msgid "Ông ấy giết mẹ tôi, thưa ông. Không phải bằng dao. Bằng nhiều năm trời."
+msgstr "He killed my mother, Mr Poirot. Not with a knife. It took him years."
+
+#: case_01/talk_act_3.json:david/father [calm]
+msgid "Vậy mà từ đêm ấy tôi lại thấy nhẹ người. Ông muốn nghĩ sao thì nghĩ."
+msgstr "And yet I've felt lighter ever since that night. Think what you like of that."
+
+#: case_01/talk_act_3.json:hilda [calm]
+msgid "Chào ông. Xin ông nhẹ nhàng với David một chút. Anh ấy đã khổ nhiều rồi."
+msgstr "Good morning. Please be a little gentle with David. He has been through a great deal."
+
+#: case_01/talk_act_3.json:hilda [calm]
+msgid "Tôi nghe đây, thưa ông."
+msgstr "I'm listening, Mr Poirot."
+
+#: case_01/talk_act_3.json:hilda/alibi
+msgid "Còn bà, lúc 21:15?"
+msgstr "And you, Madame, at 9.15?"
+
+#: case_01/talk_act_3.json:hilda/alibi [uneasy]
+msgid "Tôi ngồi đây, nghe chồng tôi chơi đàn. Cho tới khi có tiếng đổ vỡ."
+msgstr "I was sitting here, listening to my husband play. Until the crash came."
+
+#: case_01/talk_act_3.json:hilda/alibi [P]
+msgid "Bà ấy nhìn sang chồng trước khi trả lời. Tôi sẽ nhớ điều đó."
+msgstr "She looked across at her husband before she answered. I shall remember that."
+
+#: case_01/talk_act_3.json:hilda/scream [sad]
+msgid "Như một thứ không có linh hồn. Nó giống tiếng thú hơn là tiếng người."
+msgstr "Like something without a soul. More like an animal than a human being."
+
+#: case_01/talk_act_3.json:hilda/simeon
+msgid "Bà nghĩ gì về ông cụ?"
+msgstr "What did you think of the old man?"
+
+#: case_01/talk_act_3.json:hilda/simeon [calm]
+msgid "Một người bất hạnh, và muốn ai cũng bất hạnh như mình."
+msgstr "He was unhappy, and he wanted everyone else to be as unhappy as he was."
+
+#: case_01/talk_act_3.json:hilda/simeon [uneasy]
+msgid "Chiều hôm ấy tôi nán lại sau cùng. Tôi bảo ông là tôi sợ. Không phải sợ ông, mà sợ cho ông."
+msgstr "That afternoon I stayed behind after the others. I told him I was afraid. Not of him. For him."
+
+#: case_01/talk_act_3.json:harry [smile]
+msgid "Ông Poirot! Đứa con hoang đàng trở về, thế là người ta mổ con bê béo. Chỉ có điều lần này họ mổ nhầm ông già."
+msgstr "Mr Poirot! The prodigal son returns, so they kill the fatted calf. Only this time they killed the old man by mistake."
+
+#: case_01/talk_act_3.json:harry [smile]
+msgid "Lại là ông à? Mời ông sưởi ấm."
+msgstr "You again? Come and get warm."
+
+#: case_01/talk_act_3.json:harry/alibi [calm]
+msgid "Trong phòng ăn, cãi nhau với ông anh quý hoá. Alfred không chịu nổi chuyện tôi về ở hẳn."
+msgstr "In the dining room, having words with my dear brother. Alfred couldn't bear the idea of my coming home for good."
+
+#: case_01/talk_act_3.json:harry/alibi [calm]
+msgid "Rồi trên đầu đổ ầm ầm. Chúng tôi quên luôn chuyện cãi nhau."
+msgstr "Then the ceiling nearly came in on us. We clean forgot what we were quarrelling about."
+
+#: case_01/talk_act_3.json:harry/scream [calm]
+msgid "Ông đã nghe người ta chọc tiết lợn bao giờ chưa? Y như thế."
+msgstr "Ever heard a pig being stuck? Exactly like that."
+
+#: case_01/talk_act_3.json:harry/pond
+msgid "Trưa Giáng sinh, người đi với Pilar bên hồ là anh à?"
+msgstr "At noon on Christmas Day, was it you by the pond with Pilar?"
+
+#: case_01/talk_act_3.json:harry/pond [smile]
+msgid "Cậu cháu tôi đi dạo thôi. Ông nhầm tôi với anh chàng Farr à? Anh ta đẹp trai đấy, tôi không giận đâu."
+msgstr "Just an uncle taking his niece for a stroll. Took me for that fellow Farr, did you? He's a good-looking chap. I don't mind."
+
+#: case_01/talk_act_3.json:harry/pond [P]
+msgid "Anh ta ngửa hẳn cổ ra sau mà cười, rồi lấy ngón tay quệt dọc quai hàm."
+msgstr "He threw back his head and laughed. Then he drew one finger along the line of his jaw."
+
+#: case_01/talk_act_3.json:stephen [calm]
+msgid "Chào ông. Tôi chỉ đang xem tranh thôi."
+msgstr "Good morning. I was only looking at the pictures."
+
+#: case_01/talk_act_3.json:stephen [calm]; case_01/talk_act_3.json:sugden [calm]; case_01/talk_act_4a.json:sugden [calm]
+msgid "Vâng, thưa ông?"
+msgstr "Yes, sir?"
+
+#: case_01/talk_act_3.json:stephen/who
+msgid "Anh đến Gorston Hall vì sao?"
+msgstr "What brought you to Gorston Hall?"
+
+#: case_01/talk_act_3.json:stephen/who [smile]
+msgid "Cha tôi là Ebenezer Farr, ngày xưa làm ăn với ông Lee ở Nam Phi. Tôi là con trai duy nhất."
+msgstr "My father was Ebenezer Farr. He was in business with Mr Lee in South Africa, years ago. I'm his only son."
+
+#: case_01/talk_act_3.json:stephen/who [calm]
+msgid "Tôi sang Anh chơi, ghé thăm một chút. Ông ấy giữ tôi lại ăn Giáng sinh."
+msgstr "I came over to see England, and looked in on him. He made me stay for Christmas."
+
+#: case_01/talk_act_3.json:stephen/alibi [calm]
+msgid "Trong phòng khiêu vũ, bật máy hát một mình. Nhạc to lắm, dưới phòng gia nhân ai cũng nghe thấy."
+msgstr "In the ballroom, playing the gramophone by myself. It was loud, too. They could all hear it in the servants' hall."
+
+#: case_01/talk_act_3.json:stephen/alibi [P]
+msgid "Anh ta vừa nghĩ vừa vuốt dọc quai hàm. Cử chỉ ấy tôi đã thấy ở đâu rồi?"
+msgstr "He strokes his jaw while he thinks. Now, where have I seen that before?"
+
+#: case_01/talk_act_3.json:stephen/door
+msgid "Anh là người phá cửa?"
+msgstr "It was you who broke down the door?"
+
+#: case_01/talk_act_3.json:stephen/door [calm]
+msgid "Tôi với Harry. Cái ghế dài gỗ sồi nặng khủng khiếp, mà cái cửa còn lì hơn."
+msgstr "Harry and I. That oak bench weighs a ton, and the door was more stubborn still."
+
+#: case_01/talk_act_3.json:pilar [calm]
+msgid "Ông cũng là người nước ngoài. Ở đây họ nhìn chúng ta như nhìn khỉ trong chuồng."
+msgstr "You are a foreigner also. Here they look at us as if we were monkeys in a cage."
+
+#: case_01/talk_act_3.json:pilar [P]
+msgid "Tôi quen rồi, thưa cô. Và khỉ thì nhìn thấy được nhiều thứ lắm."
+msgstr "I am used to it, Mademoiselle. And a monkey, you know, sees a great many things."
+
+#: case_01/talk_act_3.json:pilar [calm]
+msgid "Ông muốn gì nữa?"
+msgstr "What more do you want?"
+
+#: case_01/talk_act_3.json:pilar/who
+msgid "Cô mới đến đây lần đầu?"
+msgstr "Is this your first visit here?"
+
+#: case_01/talk_act_3.json:pilar/who [calm]
+msgid "Lần đầu. Mẹ tôi là Jennifer Lee, bà bỏ nhà theo cha tôi sang Tây Ban Nha. Mẹ mất rồi, cha tôi cũng vậy."
+msgstr "The first. My mother was Jennifer Lee. She ran away to Spain with my father. She is dead, and he is dead too."
+
+#: case_01/talk_act_3.json:pilar/alibi
+msgid "Cô ở đâu lúc 21:15?"
+msgstr "Where were you at 9.15?"
+
+#: case_01/talk_act_3.json:pilar/alibi [calm]
+msgid "Trong phòng tôi, đầu kia của nhà. Tôi nghe tiếng thét, thế là chạy tới."
+msgstr "In my room, at the other end of the house. I heard the scream, and I ran."
+
+#: case_01/talk_act_3.json:pilar/grandfather
+msgid "Cô có quý ông ngoại không?"
+msgstr "Were you fond of your grandfather?"
+
+#: case_01/talk_act_3.json:pilar/grandfather [smile]
+msgid "Có chứ. Ông xấu tính, nhưng vui. Hồi trẻ chắc ông đẹp trai lắm."
+msgstr "Oh, yes. He was wicked, but he was fun. I think he was very handsome when he was young."
+
+#: case_01/talk_act_3.json:pilar/grandfather [smile]
+msgid "Đẹp trai như ông Sugden ấy. Tôi nói thẳng với ông ta như thế, và ông ta đỏ bừng cả mặt."
+msgstr "Handsome like Mr Sugden. I said so to his face, and he went quite red."
+
+#: case_01/talk_act_3.json:pilar/grandfather [P]
+msgid "Như thanh tra Sugden. Thú vị thật."
+msgstr "Like Superintendent Sugden. How very interesting."
+
+#: case_01/talk_act_3.json:pilar/pickup
+msgid "Cô đã nhặt thứ gì trong phòng ông?"
+msgstr "What did you pick up in your grandfather's room?"
+
+#: case_01/talk_act_3.json:pilar/pickup [shock]
+msgid "Ai nói với ông?"
+msgstr "Who told you that?"
+
+#: case_01/talk_act_3.json:pilar/pickup [uneasy]
+msgid "Một mẩu cao su mỏng dính, nhăn nhúm, với một cái chốt gỗ bé tí. Nằm ngay dưới sàn."
+msgstr "A bit of rubber, very thin, all wrinkled, and a tiny wooden peg. They were on the floor."
+
+#: case_01/talk_act_3.json:pilar/pickup [calm]
+msgid "Tôi vừa nhặt thì ông Sugden bắt đưa lại. Mấy thứ ấy có đáng đồng nào đâu, ông ta giữ làm gì?"
+msgstr "I had just picked them up when Mr Sugden made me give them to him. They're worth nothing. Why does he keep them?"
+
+#: case_01/talk_act_3.json:sugden [calm]
+msgid "Chúc ông Giáng sinh vui vẻ, thưa ông. Nếu nói thế được trong căn nhà này."
+msgstr "A merry Christmas to you, sir. If one can say such a thing in this house."
+
+#: case_01/talk_act_3.json:sugden/county
+msgid "Ông có biết Simeon Lee từ trước không?"
+msgstr "Did you know Simeon Lee before this?"
+
+#: case_01/talk_act_3.json:sugden/county [calm]
+msgid "Tôi là người hạt bên cạnh, thưa ông. Nhưng chuyện về ông ấy thì ai mà chẳng nghe."
+msgstr "I come from the next county, sir. But everyone's heard stories about him."
+
+#: case_01/talk_act_3.json:sugden/county [calm]
+msgid "Hồi trẻ ông ấy lắm gái. Đưa cho họ một món tiền, gả cho ai đó, thế là xong chuyện."
+msgstr "He was a great one for women when he was young. He'd give the girl a sum of money, marry her off, and that was that."
+
+#: case_01/talk_act_3.json:sugden/county [calm]
+msgid "Mà nghe đâu ông ấy thù dai lắm. Ai làm hại mình thì ông ấy đợi, có khi cả chục năm, rồi mới trả."
+msgstr "And he never forgot an injury, they say. He'd wait for it, ten years and more, and then he'd pay it back."
+
+#: case_01/talk_act_3.json:sugden/county [P]
+msgid "Ông ấy vừa nói vừa lấy ngón tay vuốt dọc quai hàm."
+msgstr "As he speaks, he draws one finger along the line of his jaw."
+
+#: case_01/talk_act_3.json:sugden/horbury
+msgid "Lời khai của Horbury có đúng không?"
+msgstr "Is Horbury's story true?"
+
+#: case_01/talk_act_3.json:sugden/horbury [calm]
+msgid "Đúng, thưa ông. Cô bạn gái xác nhận. Người bán vé ở rạp cũng nhớ mặt anh ta."
+msgstr "It is, sir. The young woman bears him out. The man in the ticket office remembers his face as well."
+
+#: case_01/talk_act_3.json:sugden/call
+msgid "Horbury có nghe ông Lee nói chuyện điện thoại, lúc 17:10."
+msgstr "Horbury heard Mr Lee on the telephone, at 5.10."
+
+#: case_01/talk_act_3.json:sugden/call [calm]
+msgid "Đó là lúc ông Lee gọi cho tôi, thưa ông. Giờ giấc khớp cả."
+msgstr "That was when Mr Lee rang me up, sir. The times agree."
+
+#: case_01/talk_act_3.json:sugden/call [P]
+msgid "Anh ta không biết ở đầu dây bên kia là ai."
+msgstr "He did not know who was at the other end."
+
+#: case_01/talk_act_3.json:sugden/call [calm]
+msgid "Thì là tôi đấy ạ."
+msgstr "Well, it was me, sir."
+
+#: case_01/talk_act_3.json:sugden/pickup
+msgid "Pilar nhặt được gì, mà ông không nói với tôi?"
+msgstr "What did Pilar pick up, that you did not mention to me?"
+
+#: case_01/talk_act_3.json:sugden/pickup [uneasy]
+msgid "À, chuyện ấy. Tôi định báo rồi lại quên mất."
+msgstr "Ah, that. I meant to report it, and it slipped my mind."
+
+#: case_01/talk_act_3.json:sugden/pickup [calm]
+msgid "Đây, thưa ông. Một mẩu cao su với cái chốt gỗ. Chẳng có nghĩa gì cả."
+msgstr "Here you are, sir. A bit of rubber and a wooden peg. It doesn't mean anything."
+
+#: case_01/talk_act_3.json:sugden/pickup [P]
+msgid "Có thể. Ông cho tôi giữ chúng nhé?"
+msgstr "Possibly. You will allow me to keep them?"
+
+#: case_01/talk_act_3.json:sugden/pickup [smile]
+msgid "Xin mời ông."
+msgstr "By all means, sir."
+
+#: case_01/talk_act_3.json:tressilian [sad]
+msgid "Gần bốn mươi năm, thưa ông. Tôi hầu hạ trong nhà này gần bốn mươi năm rồi."
+msgstr "Nearly forty years, sir. I have been in service in this house for nearly forty years."
+
+#: case_01/talk_act_3.json:tressilian [calm]
+msgid "Tôi giúp được gì, thưa ông?"
+msgstr "Can I be of any help, sir?"
+
+#: case_01/talk_act_3.json:tressilian/visit
+msgid "Tối ấy ai là người cuối cùng gặp ông chủ?"
+msgstr "Who was the last to see your master that evening?"
+
+#: case_01/talk_act_3.json:tressilian/visit [calm]
+msgid "Thưa, có ông thanh tra, đến ngay trước 20:00. Ông ấy quyên tiền cho trại mồ côi."
+msgstr "That would be the Superintendent, sir, just before eight o'clock. He was collecting for the Orphanage."
+
+#: case_01/talk_act_3.json:tressilian/visit [calm]
+msgid "Tôi đưa ông ấy lên phòng ông chủ, rồi xuống lo bữa tối."
+msgstr "I took him up to the master's room, and came down again to see to the dinner."
+
+#: case_01/talk_act_3.json:tressilian/visit [uneasy]
+msgid "Tôi vừa nhắc tới cảnh sát thì Horbury đánh rơi một cái tách. Mười một năm nay tôi chưa để vỡ cái nào."
+msgstr "I had only just mentioned the police when Horbury dropped a cup. We have not had one broken in eleven years, sir."
+
+#: case_01/talk_act_3.json:tressilian/visit [P]
+msgid "Sau thanh tra, còn ai lên phòng ông chủ nữa không?"
+msgstr "After the Superintendent, did anyone else go up to your master's room?"
+
+#: case_01/talk_act_3.json:tressilian/visit [uneasy]
+msgid "Theo tôi biết thì không, thưa ông."
+msgstr "Not to my knowledge, sir."
+
+#: case_01/talk_act_3.json:tressilian/doors
+msgid "Cửa nẻo đêm ấy ra sao?"
+msgstr "How were the doors that night?"
+
+#: case_01/talk_act_3.json:tressilian/doors [calm]
+msgid "Đều khoá và cài then từ bên trong, thưa ông. Chính tay tôi làm. Còn cửa sau thì nhà bếp lúc nào cũng có người."
+msgstr "All locked and bolted on the inside, sir. I saw to it myself. And there is always someone in the kitchen, by the back door."
+
+#: case_01/talk_act_3.json:tressilian/doors [calm]
+msgid "Khi chuông reo thì ai nấy đang ở trên gác, nên mấy phút sau mới có người ra mở cho ông thanh tra."
+msgstr "When the bell rang they were all upstairs, sir, so it was some minutes before anyone came down to let the Superintendent in."
+
+#: case_01/talk_act_3.json:tressilian/lydia
+msgid "Ngay trước lúc 21:15, ông có thấy ai không?"
+msgstr "Just before 9.15, did you see anyone?"
+
+#: case_01/talk_act_3.json:tressilian/lydia [calm]
+msgid "Tôi vào phòng khách lấy khay cà phê. Bà Lydia đứng ở cửa sổ đằng xa, vén rèm nhìn ra ngoài."
+msgstr "I went into the drawing room for the coffee tray. Madam was at the far window, holding the curtain aside and looking out."
+
+#: case_01/talk_act_3.json:tressilian/lydia [calm]
+msgid "Chỉ một hai phút sau thì trên gác đổ ầm ầm."
+msgstr "Not two minutes after that, sir, came the crash upstairs."
+
+#: case_01/talk_act_3.json:tressilian/lydia [P]
+msgid "Ông nhìn rõ mặt bà ấy chứ?"
+msgstr "You saw her face clearly?"
+
+#: case_01/talk_act_3.json:tressilian/lydia [uneasy]
+msgid "Thưa... tôi nhìn thấy cái váy của bà. Mắt tôi kém lắm rồi, thưa ông."
+msgstr "Well, sir... I saw her dress. My sight is very poor nowadays, sir."
+
+#: case_01/talk_act_3.json:tressilian/same
+msgid "Ông có vẻ đang băn khoăn điều gì?"
+msgstr "Something seems to be troubling you."
+
+#: case_01/talk_act_3.json:tressilian/same [uneasy]
+msgid "Mắt tôi kém rồi, thưa ông. Chuông reo, tôi mở cửa cho cậu Harry. Hôm khác, tôi mở cửa cho ông Farr."
+msgstr "My sight is poor, sir. The bell rang, and I opened the door to Mr Harry. Another day, I opened it to Mr Farr."
+
+#: case_01/talk_act_3.json:tressilian/same [uneasy]
+msgid "Vậy mà cứ như tôi đã làm việc ấy rồi. Vẫn người ấy, đứng ở bậc cửa ấy."
+msgstr "And yet it was as if I had done it all before. The same gentleman, sir, standing on the same step."
+
+#: case_01/talk_act_3.json:tressilian/same [P]
+msgid "Ông đừng xin lỗi. Có khi mắt ông thấy được điều mà người khác bỏ qua."
+msgstr "Do not apologise. It may be that your eyes see what other people miss."
+
+#: case_01/talk_act_3.json:horbury [calm]
+msgid "Thưa ông, tôi chỉ là người hầu. Tôi có biết gì đâu."
+msgstr "I'm only a servant, sir. I don't know anything."
+
+#: case_01/talk_act_3.json:horbury [calm]; case_01/talk_act_4a.json:tressilian [calm]; case_01/talk_act_4b.json:tressilian [calm]
+msgid "Thưa ông?"
+msgstr "Yes, sir?"
+
+#: case_01/talk_act_3.json:horbury/cinema
+msgid "Tối ấy anh ở đâu?"
+msgstr "Where were you that evening?"
+
+#: case_01/talk_act_3.json:horbury/cinema [calm]
+msgid "Tôi ra khỏi nhà ngay trước 20:00, thưa ông. Rạp phim ở ngay dưới dốc, đi bộ năm phút. Tôi đi với bạn gái."
+msgstr "I left just before eight, sir. The cinema's at the foot of the hill, five minutes' walk. I was with a young lady."
+
+#: case_01/talk_act_3.json:horbury/cinema [P]
+msgid "Năm phút. Vậy thì quay về cũng nhanh lắm nhỉ."
+msgstr "Five minutes. Then it is also very quick to come back, is it not?"
+
+#: case_01/talk_act_3.json:horbury/cinema [uneasy]
+msgid "Tôi ngồi tới hết phim, thưa ông! Cô ấy làm chứng. Người bán vé cũng nhớ mặt tôi."
+msgstr "I sat through the whole programme, sir! She'll bear me out. The man in the ticket office remembers me too."
+
+#: case_01/talk_act_3.json:horbury/cup
+msgid "Nghe nói có cảnh sát, anh đánh rơi một cái tách."
+msgstr "When you heard that the police had come, you dropped a cup."
+
+#: case_01/talk_act_3.json:horbury/cup [uneasy]
+msgid "Tay tôi trơn, thưa ông. Với lại nghe tới cảnh sát, ai mà chẳng giật mình."
+msgstr "It slipped, sir. And anyone would give a start, hearing it was the police."
+
+#: case_01/talk_act_3.json:horbury/cup [P]
+msgid "Người ta chỉ giật mình khi nhớ ra một chuyện gì đó."
+msgstr "People only give a start when they have remembered something."
+
+#: case_01/talk_act_3.json:horbury/call
+msgid "Hôm ấy anh có tình cờ nghe thấy gì không?"
+msgstr "Did you happen to overhear anything that day?"
+
+#: case_01/talk_act_3.json:horbury/call [calm]
+msgid "Dạ không. Tôi không có thói quen nghe lỏm, thưa ông."
+msgstr "No, sir. I am not in the habit of listening at doors, sir."
+
+#: case_01/talk_act_3.json:horbury/call [P]
+msgid "Tất nhiên rồi. Nhưng có những cánh cửa rất mỏng."
+msgstr "Naturally not. But there are doors which are very thin."
+
+#: case_01/talk_act_3.json:horbury/call [uneasy]
+msgid "Thì... khoảng 17:10 ông chủ nói chuyện điện thoại. Tôi nghe được mấy chữ: trộm cắp, rồi kim cương."
+msgstr "Well... about ten past five the master was on the telephone. I caught a word or two: robbery, and then diamonds."
+
+#: case_01/talk_act_3.json:horbury/call [uneasy]
+msgid "Ông ấy bảo không biết phải nghi ai. Rồi hẹn người ta 20:00 tối đó. Còn ai gọi cho ai thì tôi chịu."
+msgstr "He said he didn't know who to suspect. Then he told them to come at eight that evening. Who rang up whom I couldn't say."
+
+#: case_01/talk_act_3.json:horbury/last
+msgid "Lần cuối anh thấy ông chủ là khi nào?"
+msgstr "When did you last see your master?"
+
+#: case_01/talk_act_3.json:horbury/last [calm]
+msgid "19:30, thưa ông. Tôi dọn khay bữa tối, để sẵn chai sherry với hai cái ly theo lời ông ấy, rồi lui."
+msgstr "Half past seven, sir. I cleared his supper tray, set out the sherry and two glasses as he had ordered, and withdrew."
+
+#: case_01/talk_act_3.json:horbury/last [P]
+msgid "Hai cái ly. Vậy là ông ấy đang đợi khách. Trông ông ấy thế nào?"
+msgstr "Two glasses. So he was expecting a visitor. How did he seem?"
+
+#: case_01/talk_act_3.json:horbury/last [calm]
+msgid "Lặng lẽ, như đang nghĩ ngợi. Hơn 18:00 cậu Harry ở đó đi ra, cười ngửa cả cổ, còn ông chủ thì đã ngồi im như thế rồi."
+msgstr "Quiet, as if he was thinking. Mr Harry had come out just after six, roaring with laughter, and the master was sitting like that then."
+
+#: case_01/talk_act_4a.json:johnson [calm]
+msgid "Có điện tín từ Nam Phi, ông Poirot. Ông đoán đúng rồi đấy."
+msgstr "There's a cable from South Africa, Poirot. You were right."
+
+#: case_01/talk_act_4a.json:johnson [calm]
+msgid "Ông tìm được gì chưa?"
+msgstr "Found anything yet?"
+
+#: case_01/talk_act_4a.json:johnson/telegram
+msgid "Điện tín nói gì?"
+msgstr "What does the cable say?"
+
+#: case_01/talk_act_4a.json:johnson/telegram [calm]
+msgid "Ebenezer Farr chỉ có một người con trai. Cậu ta chết hai năm trước rồi."
+msgstr "Ebenezer Farr had only the one son. He died two years ago."
+
+#: case_01/talk_act_4a.json:johnson/telegram [uneasy]
+msgid "Vậy thì anh chàng đang ở trong nhà này là ai? Có lần anh ta bước vào, tôi cứ tưởng là Harry."
+msgstr "Then who is this young man in the house? Once, when he walked in, I took him for Harry."
+
+#: case_01/talk_act_4a.json:johnson/telegram [P]
+msgid "Một câu hỏi hay, và một nhận xét còn hay hơn. Tôi sẽ hỏi chính anh ta."
+msgstr "A good question, and a still better observation. I shall ask him myself."
+
+#: case_01/talk_act_4a.json:johnson/trace
+msgid "Tôi muốn nhờ ông hỏi tổng đài thêm một việc."
+msgstr "I should like you to ask the exchange one thing more."
+
+#: case_01/talk_act_4a.json:johnson/trace [P]
+msgid "17:10 hôm 24/12 có một cuộc điện thoại. Xin ông hỏi giùm: máy nào gọi cho máy nào?"
+msgstr "At 5.10 on the 24th there was a telephone call. Would you ask them, please, which number rang up which?"
+
+#: case_01/talk_act_4a.json:johnson/trace [uneasy]
+msgid "Chuyện ấy ta biết rồi mà. Simeon Lee gọi cho Sugden, báo mất kim cương."
+msgstr "But we know that already. Simeon Lee rang up Sugden, to report the diamonds missing."
+
+#: case_01/talk_act_4a.json:johnson/trace [P]
+msgid "Vâng. Nhưng tôi là một ông già khó tính. Cái gì tôi cũng muốn thấy trên giấy."
+msgstr "Yes. But I am a tiresome old man. I like to see everything on paper."
+
+#: case_01/talk_act_4a.json:johnson/trace [smile]
+msgid "Được rồi, chiều ông. Có điều đang lễ, họ làm chậm lắm. Phải đến mai đấy."
+msgstr "All right, have it your own way. But it's the holidays and they're slow. You won't get it before tomorrow."
+
+#: case_01/talk_act_4a.json:johnson/report_4a
+msgid "Có người đã đứng ngay trước cửa phòng."
+msgstr "Someone was standing at the very door."
+
+#: case_01/talk_act_4a.json:johnson/report_4a [P]
+msgid "Lúc 21:15, Hilda Lee đứng ngay trước cửa. Bên trong đổ sập, rồi có tiếng thét. Và không ai đi ra."
+msgstr "At 9.15 Hilda Lee was standing at the door. Inside, everything came down, and then the scream. And no one came out."
+
+#: case_01/talk_act_4a.json:johnson/report_4a [uneasy]
+msgid "Thế thì hung thủ bốc hơi à?"
+msgstr "So the murderer vanished into thin air?"
+
+#: case_01/talk_act_4a.json:johnson/report_4a [P]
+msgid "Không ai bốc hơi cả, ông bạn. Để tôi ngủ một giấc đã. Sáng mai tôi phải xuống làng mua một món đồ."
+msgstr "No one vanishes into thin air, mon ami. Let me sleep on it. In the morning I must go down to the village and buy something."
+
+#: case_01/talk_act_4a.json:stephen [calm]
+msgid "Ông Poirot. Trông ông như người vừa nhận được thư."
+msgstr "Mr Poirot. You look like a man who's just had a letter."
+
+#: case_01/talk_act_4a.json:stephen/statues
+msgid "Đêm ấy chạy trên hành lang, anh có thấy gì lạ không?"
+msgstr "When you ran along the passage that night, did you see anything odd?"
+
+#: case_01/talk_act_4a.json:stephen/statues [calm]
+msgid "Lạ thì không. Tôi chạy ngang hốc tường có mấy bức tượng trắng. Ba bức, mờ mờ trong tối."
+msgstr "Odd? No. I ran past the alcove with the white statues. Three of them, dim in the dark."
+
+#: case_01/talk_act_4a.json:stephen/statues [P]
+msgid "Ba bức?"
+msgstr "Three?"
+
+#: case_01/talk_act_4a.json:stephen/statues [uneasy]
+msgid "Vâng, ba. Sao ông nhìn tôi thế?"
+msgstr "Yes, three. Why are you looking at me like that?"
+
+#: case_01/talk_act_4a.json:stephen/statues [P]
+msgid "Vì trong hốc ấy chỉ có hai bức thôi, anh Grant ạ."
+msgstr "Because there are only two in that alcove, Mr Grant."
+
+#: case_01/talk_act_4a.json:stephen/pilar
+msgid "Anh nghĩ gì về cô Pilar?"
+msgstr "What do you think of Mademoiselle Pilar?"
+
+#: case_01/talk_act_4a.json:stephen/pilar [smile]
+msgid "Cô ấy nói dối dở lắm. Tôi thích thế."
+msgstr "She tells lies very badly. I like that."
+
+#: case_01/talk_act_4a.json:stephen/name [P]
+msgid "Con trai duy nhất của ông Farr đã chết hai năm trước, thưa anh."
+msgstr "Mr Farr's only son died two years ago, monsieur."
+
+#: case_01/talk_act_4a.json:stephen/name [uneasy]
+msgid "Vậy là ông đã đánh điện. Được rồi. Tên tôi là Stephen Grant. Tôi quen cả hai cha con nhà Farr."
+msgstr "So you cabled. All right. My name's Stephen Grant. I knew both the Farrs, father and son."
+
+#: case_01/talk_act_4a.json:stephen/name [smile]
+msgid "Trên tàu tôi gặp một cô gái, rồi liếc thấy nhãn vali của cô ấy: Gorston Hall. Thế là tôi mượn một cái tên."
+msgstr "I met a girl on the train, and caught sight of the label on her suitcase: Gorston Hall. So I borrowed a name."
+
+#: case_01/talk_act_4a.json:stephen/name [P]
+msgid "Vì một cô gái. Đẹp lắm, anh Grant."
+msgstr "For the sake of a girl. Very pretty, Mr Grant."
+
+#: case_01/talk_act_4a.json:stephen/name [P]
+msgid "Đẹp thật. Nhưng anh ta kể trơn tru quá. Vẫn còn một nửa câu chuyện."
+msgstr "Very pretty indeed. But he tells it too smoothly. There is another half to this story."
+
+#: case_01/talk_act_4a.json:stephen/name [calm]
+msgid "Tôi không hiểu cái đó nói lên điều gì về tôi, thưa ông."
+msgstr "I don't see what that tells you about me, sir."
+
+#: case_01/talk_act_4a.json:stephen/father [P]
+msgid "Cái mũi ấy. Quai hàm ấy. Và ngón tay anh cứ vuốt dọc cằm khi nghĩ. Tôi vừa gặp khuôn mặt này trong một bức tranh."
+msgstr "That nose. That jaw. And the finger that strokes your chin when you think. I have just met this face, in a picture."
+
+#: case_01/talk_act_4a.json:stephen/father [uneasy]
+msgid "Mắt ông tinh thật. Mẹ tôi quen Simeon Lee ở Nam Phi, trước khi ông ấy phủi tay ra đi. Tôi là con ông ấy."
+msgstr "You've sharp eyes. My mother knew Simeon Lee in South Africa, before he washed his hands of her and left. I'm his son."
+
+#: case_01/talk_act_4a.json:stephen/father [calm]
+msgid "Cô gái trên tàu thì có thật. Nhưng tôi đã định đến đây từ trước đó. Tôi chỉ muốn nhìn mặt ông ấy một lần."
+msgstr "The girl on the train was real enough. But I'd meant to come before that. I only wanted to look him in the face, once."
+
+#: case_01/talk_act_4a.json:stephen/father [P]
+msgid "Rồi anh thấy gì?"
+msgstr "And what did you see?"
+
+#: case_01/talk_act_4a.json:stephen/father [uneasy]
+msgid "Một lão già độc ác. Và tôi lại thấy mến lão. Ngớ ngẩn thật."
+msgstr "A wicked old man. And I found that I liked him. Ridiculous, isn't it?"
+
+#: case_01/talk_act_4a.json:stephen/father [calm]
+msgid "Tôi đã khai hết rồi còn gì. Cái đó thì liên quan gì tới tôi?"
+msgstr "I've told you everything, haven't I? What has that to do with me?"
+
+#: case_01/talk_act_4a.json:pilar [calm]
+msgid "Người ta treo người chết lên tường, rồi ngày nào cũng đi ngang qua họ. Lạ thật."
+msgstr "They hang their dead on the wall, and then walk past them every day. It is strange."
+
+#: case_01/talk_act_4a.json:pilar [P]
+msgid "Để khỏi quên, thưa cô."
+msgstr "It is so as not to forget, Mademoiselle."
+
+#: case_01/talk_act_4a.json:pilar [smile]
+msgid "Tôi thì nhớ ở trong đầu."
+msgstr "Me, I remember inside my head."
+
+#: case_01/talk_act_4a.json:pilar [calm]
+msgid "Tôi vẫn đang xem tranh."
+msgstr "I am still looking at the pictures."
+
+#: case_01/talk_act_4a.json:pilar/passport
+msgid "Tôi xem hộ chiếu của cô được không?"
+msgstr "May I see your passport?"
+
+#: case_01/talk_act_4a.json:pilar/passport [uneasy]
+msgid "Hộ chiếu à? Tôi lỡ tay làm nó văng qua cửa sổ. Vừa phải chạy xuống nhặt. Đây."
+msgstr "My passport? I knocked it out of the window by mistake. Just now I had to run down and fetch it. Here."
+
+#: case_01/talk_act_4a.json:pilar/passport [P]
+msgid "Trời rét căm căm mà cô mở cửa sổ sao?"
+msgstr "In this bitter cold, you had your window open?"
+
+#: case_01/talk_act_4a.json:pilar/passport [uneasy]
+msgid "Tôi thích gió."
+msgstr "I like the wind."
+
+#: case_01/talk_act_4a.json:pilar/room [P]
+msgid "Từ phòng cô không thể nghe thấy tiếng thét. Tôi đã thử, và tôi hét to lắm."
+msgstr "One cannot hear a scream from your room. I have tried it, and I scream very loudly."
+
+#: case_01/talk_act_4a.json:pilar/room [shock]
+msgid "Ông... ông đi thử à?"
+msgstr "You... you went and tried it?"
+
+#: case_01/talk_act_4a.json:pilar/room [uneasy]
+msgid "Được rồi. Tôi ở ngoài hành lang. Tôi chỉ đi ngang qua thôi!"
+msgstr "All right. I was in the passage. I was only going by!"
+
+#: case_01/talk_act_4a.json:pilar/room [calm]
+msgid "Thì sao? Tôi ở trong phòng tôi. Ông chẳng chứng minh được gì cả."
+msgstr "So? I was in my room. You cannot prove anything."
+
+#: case_01/talk_act_4a.json:pilar/corridor [P]
+msgid "Trong hốc tường có hai bức tượng. Vậy mà Stephen đếm được ba. Đêm ấy cô mặc váy trắng, phải không?"
+msgstr "In the alcove there are two statues. And yet Stephen counted three. You were in white that night, were you not?"
+
+#: case_01/talk_act_4a.json:pilar/corridor [uneasy]
+msgid "Tôi định lên gặp ông ngoại. Nhưng có một người phụ nữ đang đứng trước cửa phòng ông. Tôi sợ bị mắng nên nấp vào đó."
+msgstr "I was going to see my grandfather. But a woman was standing at his door. I was afraid of being scolded, so I hid in there."
+
+#: case_01/talk_act_4a.json:pilar/corridor [uneasy]
+msgid "Rồi bên trong đổ ầm ầm. Rồi tiếng thét. Tôi không dám thở."
+msgstr "Then inside everything fell down. Then the scream. I did not dare to breathe."
+
+#: case_01/talk_act_4a.json:pilar/corridor [P]
+msgid "Người phụ nữ ấy là ai?"
+msgstr "Who was this woman?"
+
+#: case_01/talk_act_4a.json:pilar/corridor [calm]
+msgid "Tối lắm. Tôi chỉ biết là một phụ nữ."
+msgstr "It was so dark. I only know that it was a woman."
+
+#: case_01/talk_act_4a.json:pilar/corridor [calm]
+msgid "Tôi đã nói rồi, tôi chỉ đi ngang qua."
+msgstr "I told you already, I was only going by."
+
+#: case_01/talk_act_4a.json:hilda [calm]
+msgid "Ông Poirot. Trông ông như sắp hỏi một câu khó."
+msgstr "Mr Poirot. You look as if you were about to ask something difficult."
+
+#: case_01/talk_act_4a.json:hilda [calm]; case_01/talk_act_4b.json:hilda [calm]
+msgid "Vâng, thưa ông."
+msgstr "Yes, Mr Poirot."
+
+#: case_01/talk_act_4a.json:hilda/david
+msgid "David thế nào rồi?"
+msgstr "How is David?"
+
+#: case_01/talk_act_4a.json:hilda/david [calm]
+msgid "Anh ấy ngủ được. Lần đầu tiên sau nhiều năm. Thật kinh khủng khi phải nói ra điều đó."
+msgstr "He can sleep. For the first time in years. It's dreadful to have to say so."
+
+#: case_01/talk_act_4a.json:hilda/beside [P]
+msgid "Có người thấy một phụ nữ trước cửa phòng Simeon. Lydia ở phòng khách, Magdalene ở dưới gầm cầu thang. Chỉ còn bà."
+msgstr "A woman was seen at Simeon's door. Lydia was in the drawing room, Magdalene under the stairs. That leaves only you."
+
+#: case_01/talk_act_4a.json:hilda/beside [sad]
+msgid "Vâng. Là tôi."
+msgstr "Yes. It was I."
+
+#: case_01/talk_act_4a.json:hilda/beside [calm]
+msgid "Tôi lên nói với ông cụ là vợ chồng tôi đi ngay trong đêm. Tôi gõ cửa. Không ai đáp. Cửa khoá."
+msgstr "I went up to tell him that we should be leaving that very night. I knocked. No one answered. The door was locked."
+
+#: case_01/talk_act_4a.json:hilda/beside [uneasy]
+msgid "Rồi mọi thứ trong phòng sập xuống, cùng một lúc. Sau đó mới tới tiếng thét. Tôi đứng ngay đấy, mà không ai đi ra cả."
+msgstr "Then everything in the room came down, all at once. Only after that, the scream. I stood right there, and no one came out."
+
+#: case_01/talk_act_4a.json:hilda/beside [P]
+msgid "Sao bà không nói sớm hơn?"
+msgstr "Why did you not say so before?"
+
+#: case_01/talk_act_4a.json:hilda/beside [sad]
+msgid "Người cuối cùng đứng trước cửa phòng một người chết. Liệu ai sẽ tin tôi?"
+msgstr "The last person to stand at a dead man's door. Who would have believed me?"
+
+#: case_01/talk_act_4a.json:hilda/beside [calm]
+msgid "Tôi e là ông nhầm rồi. Tôi ngồi với chồng tôi mà."
+msgstr "I'm afraid you are mistaken. I was sitting with my husband."
+
+#: case_01/talk_act_4a.json:david [calm]
+msgid "Cây đàn này lạc điệu mất rồi. Nhưng tôi vẫn chơi được."
+msgstr "This piano has gone out of tune. I can still play it, though."
+
+#: case_01/talk_act_4a.json:david/mother
+msgid "Trong nhà có tranh mẹ anh phải không?"
+msgstr "There is a portrait of your mother in the house, is there not?"
+
+#: case_01/talk_act_4a.json:david/mother [sad]
+msgid "Ở hành lang cửa vườn, gần cửa ra sân hiên. Hoạ sĩ vẽ đẹp, nhưng không vẽ được bà buồn đến thế nào."
+msgstr "In the garden passage, by the door to the terrace. It's well painted, but he couldn't paint how unhappy she was."
+
+#: case_01/talk_act_4a.json:david/beside [P]
+msgid "Vợ anh đã rời phòng, trong lúc anh chơi đàn."
+msgstr "Your wife left the room while you were playing."
+
+#: case_01/talk_act_4a.json:david/beside [uneasy]
+msgid "Tôi biết. Tôi nghe tiếng cửa."
+msgstr "I know. I heard the door."
+
+#: case_01/talk_act_4a.json:david/beside [sad]
+msgid "Tôi không nói, vì tôi sợ cho cô ấy. Tôi biết cô ấy không làm chuyện đó."
+msgstr "I said nothing because I was afraid for her. I know she didn't do it."
+
+#: case_01/talk_act_4a.json:david/beside [calm]
+msgid "Tôi chơi đàn, thưa ông. Cả nhà đều nghe thấy."
+msgstr "I was playing the piano, Mr Poirot. The whole house heard me."
+
+#: case_01/talk_act_4a.json:sugden [calm]
+msgid "Thưa ông, tôi đang canh dãy phòng này. Ông cần gì ạ?"
+msgstr "I'm keeping an eye on these rooms, sir. Is there anything you need?"
+
+#: case_01/talk_act_4a.json:sugden/test
+msgid "Tôi muốn nhờ ông một việc hơi lạ."
+msgstr "I should like to ask you to do something a little odd."
+
+#: case_01/talk_act_4a.json:sugden/test [P]
+msgid "Xin ông vào phòng cô Estravados, đóng cửa lại và lắng nghe. Tôi sẽ sang phòng Simeon rồi hét."
+msgstr "Please go into Miss Estravados's room, shut the door, and listen. I shall go across to Simeon's room and scream."
+
+#: case_01/talk_act_4a.json:sugden/test [uneasy]
+msgid "Hét ạ?"
+msgstr "Scream, sir?"
+
+#: case_01/talk_act_4a.json:sugden/test [P]
+msgid "Hét hết sức mình. Rồi ông cho tôi biết ông nghe thấy gì."
+msgstr "With all my strength. And then you will tell me what you heard."
+
+#: case_01/talk_act_4a.json:sugden/test [N]
+msgid "Thanh tra ngửa hẳn cổ ra sau mà cười. Tiếng cười vang suốt hành lang."
+msgstr "The Superintendent throws back his head and laughs. The laugh rings all down the passage."
+
+#: case_01/talk_act_4a.json:sugden/test [smile]
+msgid "Vâng, nếu ông muốn thế. Kìa, ông sao vậy? Trông ông như vừa thấy ma."
+msgstr "Very good, sir, if you say so. Why, what's the matter? You look as if you'd seen a ghost."
+
+#: case_01/talk_act_4a.json:sugden/test [P]
+msgid "Tôi cũng không chắc nữa, thanh tra. Không chắc chút nào."
+msgstr "I am not sure myself, Superintendent. Not at all sure."
+
+#: case_01/talk_act_4a.json:alfred [sad]
+msgid "Ông Poirot, tôi muốn nhờ ông ở lại. Ông tìm ra kẻ đó cho tôi, dù là ai đi nữa."
+msgstr "Mr Poirot, I want to ask you to stay. Find this person for me, whoever it may be."
+
+#: case_01/talk_act_4a.json:alfred [P]
+msgid "Dù là ai, thưa ông? Kể cả người trong gia đình?"
+msgstr "Whoever it may be, monsieur? Even one of the family?"
+
+#: case_01/talk_act_4a.json:alfred [sad]
+msgid "Kể cả người trong gia đình."
+msgstr "Even one of the family."
+
+#: case_01/talk_act_4a.json:alfred [P]
+msgid "Vậy tôi nhận lời. Nhưng một khi đã đi, tôi không quay lại giữa chừng, dù lối ấy dẫn tới đâu."
+msgstr "Then I accept. But once I set out I do not turn back halfway, wherever the road may lead."
+
+#: case_01/talk_act_4a.json:alfred [sad]
+msgid "Vâng. Phòng của ông đã dọn xong, trên lầu, cuối hành lang khách. Xin ông cứ ở bao lâu tuỳ ý."
+msgstr "I understand. Your room is ready, upstairs, at the end of the guest passage. Please stay as long as you wish."
+
+#: case_01/talk_act_4a.json:alfred [P]
+msgid "Cảm ơn ông. Nhưng sẽ không lâu đâu."
+msgstr "I thank you. But it will not be long."
+
+#: case_01/talk_act_4a.json:alfred [calm]
+msgid "Không lâu, nghĩa là sao ạ?"
+msgstr "Not long? What do you mean?"
+
+#: case_01/talk_act_4a.json:alfred [P]
+msgid "Số người có thể làm việc này rất ít, thưa ông. Ít thì mau xong."
+msgstr "The people who could have done this are very few, monsieur. With so few, it is soon finished."
+
+#: case_01/talk_act_4a.json:alfred [sad]
+msgid "Tôi trông cậy ở ông."
+msgstr "I am relying on you."
+
+#: case_01/talk_act_4a.json:lydia [calm]
+msgid "Trong nhà ai cũng nhìn ai cũng nghi. Ông có thấy thế không?"
+msgstr "Everyone in this house looks at everyone else and wonders. Have you noticed?"
+
+#: case_01/talk_act_4a.json:lydia/troughs
+msgid "Tôi đã lục Biển Chết của bà. Xin bà thứ lỗi."
+msgstr "I have been digging in your Dead Sea, Madame. Forgive me."
+
+#: case_01/talk_act_4a.json:lydia/troughs [smile]
+msgid "Tôi nghe nói rồi. Kim cương trong chậu sỏi. Lần đầu tiên có người thấy vườn của tôi đáng giá."
+msgstr "So I hear. Diamonds in a trough of pebbles. It's the first time anyone has found my gardens worth anything."
+
+#: case_01/talk_act_4a.json:george [angry]
+msgid "Hai ngày rồi! Tôi có lịch họp, thưa ông. Bao giờ chúng tôi mới được về?"
+msgstr "Two days! I have meetings to attend, sir. When are we to be allowed to go home?"
+
+#: case_01/talk_act_4a.json:george [angry]
+msgid "Lại chuyện gì nữa?"
+msgstr "What is it now?"
+
+#: case_01/talk_act_4a.json:magdalene [uneasy]
+msgid "Ông chưa nói gì với George đấy chứ? Về cuộc điện thoại ấy?"
+msgstr "You haven't said anything to George, have you? About that telephone call?"
+
+#: case_01/talk_act_4a.json:magdalene [P]
+msgid "Một lời cũng không, thưa bà."
+msgstr "Not one word, Madame."
+
+#: case_01/talk_act_4a.json:magdalene [calm]
+msgid "Tôi đợi ở đây thôi."
+msgstr "I'll just wait here."
+
+#: case_01/talk_act_4a.json:harry [smile]
+msgid "Cảnh sát đếm thìa bạc chưa ông? Tôi mà là họ thì tôi nghi tôi đầu tiên."
+msgstr "Have the police counted the silver spoons yet? If I were them, I'd suspect me first."
+
+#: case_01/talk_act_4a.json:harry [smile]
+msgid "Vẫn chưa bắt tôi à?"
+msgstr "Still not arrested me?"
+
+#: case_01/talk_act_4a.json:harry/father
+msgid "Anh có giận cha không?"
+msgstr "Are you angry with your father?"
+
+#: case_01/talk_act_4a.json:harry/father [calm]
+msgid "Ông già ấy à? Tôi giống ông quá, giận sao được. Soi gương là thấy ông."
+msgstr "The old man? I'm too like him to be angry. I look in the glass, and there he is."
+
+#: case_01/talk_act_4a.json:tressilian [calm]
+msgid "Bữa tối sẽ dọn muộn, thưa ông. Chẳng ai muốn ăn cả."
+msgstr "Dinner will be late, sir. No one has much appetite."
+
+#: case_01/talk_act_4b.json:johnson [calm]
+msgid "Nghe nói ông vừa đi mua ria giả. Tôi không dám hỏi để làm gì."
+msgstr "I hear you've been out buying a false moustache. I don't dare ask what for."
+
+#: case_01/talk_act_4b.json:johnson [P]
+msgid "Để ướm lên một người đã chết, ông bạn ạ."
+msgstr "To try it on a dead man, mon ami."
+
+#: case_01/talk_act_4b.json:johnson [uneasy]
+msgid "Sắp xong chưa, ông Poirot?"
+msgstr "Nearly there, Poirot?"
+
+#: case_01/talk_act_4b.json:johnson/answer
+msgid "Tổng đài đã trả lời chưa?"
+msgstr "Has the exchange answered yet?"
+
+#: case_01/talk_act_4b.json:johnson/answer [calm]
+msgid "Rồi. Phiếu ghi cuộc gọi lúc 17:10 đây. Nhưng nó không như ta tưởng."
+msgstr "It has. Here's the slip for the 5.10 call. But it isn't what we thought."
+
+#: case_01/talk_act_4b.json:johnson/answer [uneasy]
+msgid "Cuộc ấy không đi từ Gorston Hall. Nó gọi tới Gorston Hall, từ đồn cảnh sát Addlesfield."
+msgstr "That call didn't go out from Gorston Hall. It came in to Gorston Hall, from Addlesfield police station."
+
+#: case_01/talk_act_4b.json:johnson/answer [P]
+msgid "Vậy là lúc 17:10 Simeon Lee không gọi cho ai cả. Có người gọi cho ông ấy."
+msgstr "So at 5.10 Simeon Lee was not telephoning to anyone. Someone was telephoning to him."
+
+#: case_01/talk_act_4b.json:johnson/answer [uneasy]
+msgid "Chắc Sugden nhớ nhầm. Mấy hôm nay cậu ấy có được ngủ đâu."
+msgstr "Sugden must have got it muddled. The fellow has hardly slept these last few days."
+
+#: case_01/talk_act_4b.json:johnson/answer [P]
+msgid "Có thể lắm, ông bạn. Ông cho tôi giữ tờ giấy này nhé."
+msgstr "Very possibly, mon ami. You will allow me to keep this slip."
+
+#: case_01/talk_act_4b.json:johnson/report_4b
+msgid "Xin mời mọi người vào phòng khách."
+msgstr "Please ask everyone to come to the drawing room."
+
+#: case_01/talk_act_4b.json:johnson/report_4b [uneasy]
+msgid "Ông biết là ai rồi sao?"
+msgstr "You know who it is, then?"
+
+#: case_01/talk_act_4b.json:johnson/report_4b [P]
+msgid "Tôi biết từ lúc một cái mặt trong tranh mọc thêm bộ ria."
+msgstr "I have known since the moment when a face in a picture grew a moustache."
+
+#: case_01/talk_act_4b.json:johnson/report_4b [calm]
+msgid "Tôi sẽ bảo Sugden gọi mọi người."
+msgstr "I'll tell Sugden to call them together."
+
+#: case_01/talk_act_4b.json:johnson/report_4b [P]
+msgid "Phải. Nhất là Sugden."
+msgstr "Yes. Sugden above all."
+
+#: case_01/talk_act_4b.json:pilar [smile]
+msgid "Ông vào đây! Lydia cho tôi thổi bóng. Ở chỗ tôi không có thứ này."
+msgstr "Come in here! Lydia is letting me blow up balloons. We do not have these where I come from."
+
+#: case_01/talk_act_4b.json:pilar [calm]
+msgid "Ông đi nhẹ như mèo ấy."
+msgstr "You walk so softly, like a cat."
+
+#: case_01/talk_act_4b.json:pilar/balloon
+msgid "Cô thổi một quả cho tôi xem nào."
+msgstr "Blow one up for me. I should like to see."
+
+#: case_01/talk_act_4b.json:pilar/balloon [smile]
+msgid "Nhìn này, to chưa—"
+msgstr "Look, see how big—"
+
+#: case_01/talk_act_4b.json:pilar/balloon [N]
+msgid "Quả bóng chạm vào cành ô rô."
+msgstr "The balloon touches a sprig of holly."
+
+#: case_01/talk_act_4b.json:pilar/balloon [shock]
+msgid "Ôi! Nổ mất rồi..."
+msgstr "Oh! It has burst..."
+
+#: case_01/talk_act_4b.json:pilar/balloon [calm]
+msgid "Ơ. Cái mẩu này giống hệt thứ tôi nhặt trong phòng ông ngoại. Chỉ khác là cái kia hồng sẫm."
+msgstr "Oh. This bit is just like the thing I picked up in my grandfather's room. Only that one was dark pink."
+
+#: case_01/talk_act_4b.json:pilar/balloon [P]
+msgid "Mỏng và nhăn như thế này sao?"
+msgstr "Thin and wrinkled, like this?"
+
+#: case_01/talk_act_4b.json:pilar/balloon [calm]
+msgid "Đúng thế. Với một cái chốt gỗ nhỏ nữa."
+msgstr "Yes, just like that. And there was a little wooden peg too."
+
+#: case_01/talk_act_4b.json:pilar/balloon [P]
+msgid "Suỵt. Cô nói khẽ thôi. Căn nhà này lúc nào cũng có cửa để ngỏ, và có tai sau những cánh cửa ấy."
+msgstr "Hush. Speak softly. In this house there is always a door left open, and there are ears behind it."
+
+#: case_01/talk_act_4b.json:pilar/trap
+msgid "Cô có sao không?"
+msgstr "Are you hurt?"
+
+#: case_01/talk_act_4b.json:pilar/trap [shock]
+msgid "Tôi vừa đẩy cửa thì nó rơi xuống! Váy tôi vướng vào cái đinh, nếu không thì trúng đầu tôi rồi."
+msgstr "I pushed the door, and down it came! My dress caught on a nail, or it would have hit me on the head."
+
+#: case_01/talk_act_4b.json:pilar/trap [P]
+msgid "Tạ ơn cái đinh, thưa cô. Có người đã đặt quả cầu ở đó, và biết cô sẽ về phòng."
+msgstr "Thank heaven for that nail, Mademoiselle. Someone put the ball there, knowing that you would go back to your room."
+
+#: case_01/talk_act_4b.json:pilar/trap [uneasy]
+msgid "Nhưng tôi có làm gì đâu!"
+msgstr "But I have not done anything!"
+
+#: case_01/talk_act_4b.json:pilar/trap [P]
+msgid "Cô đã nói. Đôi khi thế là đủ."
+msgstr "You have talked. Sometimes that is enough."
+
+#: case_01/talk_act_4b.json:pilar/name [P]
+msgid "Mẹ mắt xanh. Cha mắt xanh. Hai người như thế không thể có một đứa con mắt nâu, thưa cô."
+msgstr "A mother with blue eyes. A father with blue eyes. Two such people cannot have a child with brown eyes, Mademoiselle."
+
+#: case_01/talk_act_4b.json:pilar/name [calm]
+msgid "Tôi không phải Pilar. Pilar chết rồi. Xe chúng tôi trúng bom ở Tây Ban Nha. Tôi là Conchita Lopez."
+msgstr "I am not Pilar. Pilar is dead. In Spain a bomb hit our car. I am Conchita Lopez."
+
+#: case_01/talk_act_4b.json:pilar/name [uneasy]
+msgid "Tôi cầm hộ chiếu của cô ấy. Tôi nghĩ sang Anh thì sẽ có một ông ngoại giàu, và một mái nhà."
+msgstr "I had her passport. I thought, in England there will be a rich grandfather, and a home."
+
+#: case_01/talk_act_4b.json:pilar/name [P]
+msgid "Rồi cô lại quý ông ấy thật."
+msgstr "And then you grew truly fond of him."
+
+#: case_01/talk_act_4b.json:pilar/name [uneasy]
+msgid "Vâng. Ông ấy làm tôi cười. Lâu lắm rồi chẳng có ai làm được thế."
+msgstr "Yes. He made me laugh. It was a long time since anyone had done that."
+
+#: case_01/talk_act_4b.json:pilar/name [calm]
+msgid "Tôi là Pilar. Hộ chiếu ghi thế còn gì."
+msgstr "I am Pilar. It says so in the passport, doesn't it?"
+
+#: case_01/talk_act_4b.json:lydia [smile]
+msgid "Tôi mang bóng bay với pháo giấy ra. Bữa tiệc Giáng sinh thì chẳng còn, nhưng căn nhà này cần một chút màu."
+msgstr "I've brought out the balloons and the crackers. There's no Christmas party left, but this house needs a little colour."
+
+#: case_01/talk_act_4b.json:lydia/box
+msgid "Bà cất những thứ này ở đâu?"
+msgstr "Where do you keep these things?"
+
+#: case_01/talk_act_4b.json:lydia/box [calm]
+msgid "Trong cái kho ở đầu kia của nhà. Bóng bay, pháo giấy, người tuyết bằng bông. Alfred vẫn thích chúng, như trẻ con."
+msgstr "In the storeroom at the other end of the house. Balloons, crackers, cotton-wool snowmen. Alfred still loves them, like a child."
+
+#: case_01/talk_act_4b.json:stephen [smile]
+msgid "Cô ấy thổi vỡ ba quả rồi. Tôi được giao việc buộc dây."
+msgstr "She's burst three already. I've been put in charge of the string."
+
+#: case_01/talk_act_4b.json:stephen/guard
+msgid "Anh đứng canh ở đây à?"
+msgstr "You are standing guard here?"
+
+#: case_01/talk_act_4b.json:stephen/guard [uneasy]
+msgid "Tôi nghe tiếng rơi thì chạy lên ngay. Kẻ nào làm việc này thì phải bước qua tôi trước đã."
+msgstr "I heard it fall and ran straight up. Whoever did this will have to get past me first."
+
+#: case_01/talk_act_4b.json:sugden [calm]
+msgid "Chào ông. Vụ này kéo dài quá, phải không ạ?"
+msgstr "Good day, sir. It's a long business, this one, isn't it?"
+
+#: case_01/talk_act_4b.json:sugden [P]
+msgid "Tôi nghĩ nó sắp xong rồi, thanh tra."
+msgstr "I think it is almost over, Superintendent."
+
+#: case_01/talk_act_4b.json:sugden/trap
+msgid "Có người vừa định giết cô Pilar."
+msgstr "Someone has just tried to kill Mademoiselle Pilar."
+
+#: case_01/talk_act_4b.json:sugden/trap [shock]
+msgid "Quả cầu đá ấy ạ? Chắc là tai nạn thôi, thưa ông."
+msgstr "With that stone ball, sir? It must have been an accident, surely."
+
+#: case_01/talk_act_4b.json:sugden/trap [P]
+msgid "Quả cầu đá thì không tự leo lên cánh cửa."
+msgstr "A stone ball does not climb on to a door by itself."
+
+#: case_01/talk_act_4b.json:sugden/trap [uneasy]
+msgid "Vâng... không ạ."
+msgstr "No... no, sir."
+
+#: case_01/talk_act_4b.json:harry [calm]
+msgid "Một căn nhà toàn người thừa kế. Ông mà không nhanh thì chúng tôi tự giết nhau mất."
+msgstr "A house full of heirs. If you don't hurry up, we'll have killed one another."
+
+#: case_01/talk_act_4b.json:harry [smile]
+msgid "Ông vẫn đi loanh quanh à?"
+msgstr "Still prowling about?"
+
+#: case_01/talk_act_4b.json:alfred [calm]
+msgid "Lydia muốn trang trí lại phòng khách. Tôi mừng là cô ấy còn sức."
+msgstr "Lydia wants to brighten up the drawing room again. I'm glad she still has the strength for it."
+
+#: case_01/talk_act_4b.json:alfred [calm]
+msgid "Tôi chờ tin ông."
+msgstr "I am waiting to hear from you."
+
+#: case_01/talk_act_4b.json:george [calm]
+msgid "Ông nói ông sắp kết luận? Tôi mong là một kẻ lang thang nào đó."
+msgstr "You say you are about to reach a conclusion? I trust it will be some tramp or other."
+
+#: case_01/talk_act_4b.json:george [P]
+msgid "Tôi e là không được như ý ngài."
+msgstr "I fear that you will be disappointed, monsieur."
+
+#: case_01/talk_act_4b.json:george [angry]
+msgid "Nhanh lên giúp cho."
+msgstr "Get on with it, if you please."
+
+#: case_01/talk_act_4b.json:magdalene [calm]
+msgid "Bóng bay với chẳng bóng bay. Trong khi cả nhà đang bị nghi là giết người."
+msgstr "Balloons, of all things! And every one of us suspected of murder."
+
+#: case_01/talk_act_4b.json:david [calm]
+msgid "Tôi vừa ngồi trong phòng mẹ. Nó chỉ còn là một căn phòng thôi, ông ạ."
+msgstr "I've just been sitting in Mother's room. It's only a room now, Mr Poirot."
+
+#: case_01/talk_act_4b.json:hilda [calm]
+msgid "Nói ra rồi, tôi thấy nhẹ hẳn. Cảm ơn ông đã không la mắng tôi."
+msgstr "I feel so much lighter for having told you. Thank you for not scolding me."
+
+#: case_01/talk_act_4b.json:tressilian [calm]
+msgid "Tôi vẫn rung chiêng đúng giờ, thưa ông. Có thế thì nhà này mới còn ra một cái nhà."
+msgstr "I still sound the gong at the proper time, sir. That much keeps the place a home."
+
+#: case_01/talk_act_4b.json:tressilian/ball
+msgid "Ông có thấy thiếu thứ gì ở cửa trước không?"
+msgstr "Is anything missing from the front door?"
+
+#: case_01/talk_act_4b.json:tressilian/ball [uneasy]
+msgid "Quả cầu đá, thưa ông! Mất một quả rồi. Sáng nay tôi quét bậc cửa, vẫn còn đủ cả hai."
+msgstr "The stone ball, sir! One of them has gone. When I swept the step this morning they were both there."
+
+#: case_01/talk_act_4b.json:tressilian/ball [sad]
+msgid "Từ hôm ông chủ mất, tôi cứ như đi trong mơ. Có lúc tôi chẳng còn dám tin mắt mình nữa."
+msgstr "Ever since the master died, sir, I have been walking in a dream. At times I hardly dare trust my own eyes."
+
+#: case_01/talk_act_4b.json:tressilian/ball [P]
+msgid "Ông sai rồi, ông Tressilian. Mắt ông tốt hơn ông tưởng nhiều. Cứ tin nó đi."
+msgstr "You are wrong, Tressilian. Your eyes are a great deal better than you suppose. Trust them."
+
+#: case_01/timeline.json:
+msgid "24/12, 15:30"
+msgstr "24th December, 3.30 p.m."
+
+#: case_01/timeline.json:
+msgid "Simeon gọi cả nhà lên, bàn đổi di chúc và mắng từng người."
+msgstr "Simeon calls the family up, talks of changing his will, and abuses them one by one."
+
+#: case_01/timeline.json:
+msgid "17:10"
+msgstr "5.10 p.m."
+
+#: case_01/timeline.json:
+msgid "Simeon nói chuyện điện thoại: trộm cắp, kim cương, không biết phải nghi ai."
+msgstr "Simeon is on the telephone: robbery, diamonds, he does not know whom to suspect."
+
+#: case_01/timeline.json:
+msgid "Cuộc gọi ấy đi từ đồn cảnh sát Addlesfield. Simeon là người nghe máy."
+msgstr "That call came from Addlesfield police station. Simeon was the one who answered it."
+
+#: case_01/timeline.json:
+msgid "19:45"
+msgstr "7.45 p.m."
+
+#: case_01/timeline.json:
+msgid "Sugden đến quyên tiền cho trại mồ côi. Tressilian đưa ông ta lên gặp Simeon."
+msgstr "Sugden comes to collect for the Police Orphanage. Tressilian takes him up to Simeon."
+
+#: case_01/timeline.json:
+msgid "Trước 20:00"
+msgstr "Before 8 p.m."
+
+#: case_01/timeline.json:
+msgid "Simeon Lee bị giết."
+msgstr "Simeon Lee is murdered."
+
+#: case_01/timeline.json:
+msgid "Horbury rời nhà đi xem phim."
+msgstr "Horbury leaves the house to go to the cinema."
+
+#: case_01/timeline.json:
+msgid "20:59 - 21:04"
+msgstr "8.59 to 9.04 p.m."
+
+#: case_01/timeline.json:
+msgid "George gọi điện về Westeringham."
+msgstr "George telephones to Westeringham."
+
+#: case_01/timeline.json:
+msgid "21:04 - 21:15"
+msgstr "9.04 to 9.15 p.m."
+
+#: case_01/timeline.json:
+msgid "George vẫn ở trong phòng làm việc. Ông nói là cân nhắc gọi thêm một cuộc."
+msgstr "George stays in the study. He says he was considering a second call."
+
+#: case_01/timeline.json:
+msgid "Magdalene nấp dưới gầm cầu thang, canh cửa phòng làm việc."
+msgstr "Magdalene hides under the stairs and watches the study door."
+
+#: case_01/timeline.json:
+msgid "Khoảng 21:10"
+msgstr "About 9.10 p.m."
+
+#: case_01/timeline.json:
+msgid "Hilda gõ cửa phòng Simeon. Không ai đáp."
+msgstr "Hilda knocks at Simeon's door. No one answers."
+
+#: case_01/timeline.json:
+msgid "Khoảng 21:12"
+msgstr "About 9.12 p.m."
+
+#: case_01/timeline.json:
+msgid "Pilar thấy một phụ nữ trước cửa phòng Simeon, bèn nấp vào hốc tượng."
+msgstr "Pilar sees a woman at Simeon's door, and hides in the alcove with the statues."
+
+#: case_01/timeline.json:
+msgid "Ngay trước 21:15"
+msgstr "Just before 9.15 p.m."
+
+#: case_01/timeline.json:
+msgid "Tressilian vào lấy khay cà phê, thấy Lydia bên cửa sổ phòng khách."
+msgstr "Tressilian comes in for the coffee tray, and sees Lydia by the drawing-room window."
+
+#: case_01/timeline.json:
+msgid "Đồ đạc đổ. Tiếng thét. Harry và Stephen phá cửa."
+msgstr "The furniture falls. The scream. Harry and Stephen break down the door."
+
+#: case_01/timeline.json:
+msgid "Sugden đứng dưới cửa sổ kéo dây: đồ đổ, quả bóng xì hơi."
+msgstr "Sugden stands under the window and pulls the cord: the furniture falls, the balloon lets out its air."
+
+#: case_01/timeline.json:
+msgid "Ngay sau đó"
+msgstr "Immediately afterwards"
+
+#: case_01/timeline.json:
+msgid "Pilar nhặt một vật nhỏ. Sugden bắt cô đưa lại."
+msgstr "Pilar picks up some small thing. Sugden makes her hand it over."
+
+#: case_01/timeline.json:
+msgid "Tôi tìm thấy kim cương trong tiểu cảnh Biển Chết."
+msgstr "I find the diamonds in the miniature Dead Sea."
+
+#: case_01/timeline.json:
+msgid "Thử tiếng thét: phòng Pilar không nghe thấy gì."
+msgstr "A test of the scream: in Pilar's room there is nothing to be heard."
+
+#: case_01/timeline.json:
+msgid "Quả bóng nổ. Pilar nhận ra thứ mình đã nhặt."
+msgstr "The balloon bursts. Pilar recognises the thing she picked up."
+
+#: case_01/timeline.json:
+msgid "Ai đó đặt quả cầu đá trên cửa phòng Pilar."
+msgstr "Someone puts the stone ball on top of Pilar's door."

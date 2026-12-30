@@ -1,0 +1,480 @@
+{
+	"ev_furniture": {
+		"kind": "place",
+		"name": "Đồ đạc đổ",
+		"where": "Phòng Simeon",
+		"text": "Bàn và ghế gỗ dái ngựa rất nặng, đổ chồng lên nhau. Tất cả ngả về cùng một phía: phía cửa sổ hở."
+	},
+	"ev_blood": {
+		"kind": "place",
+		"name": "Vũng máu",
+		"where": "Phòng Simeon, trước lò sưởi",
+		"text": "Nhiều đến khó tin, bắn cả lên bàn ghế. Đã gần một giờ mà vẫn ướt và đỏ tươi, không hề đông lại."
+	},
+	"ev_window": {
+		"kind": "place",
+		"name": "Khe cửa sổ",
+		"where": "Phòng Simeon",
+		"text": "Một cửa sổ chốt chặt. Cửa kia bị vít cứng, hở khoảng 5 cm ở dưới. Người không chui lọt, nhưng bậu cửa có vết dây hằn. Tường ngoài nhẵn, không trèo được."
+	},
+	"ev_safe": {
+		"kind": "place",
+		"name": "Két sắt",
+		"where": "Phòng Simeon",
+		"text": "Không có dấu cạy. Thanh tra mở bằng mã số chép trong sổ tay của Simeon: chỉ còn túi da rỗng và bản di chúc cũ. Kẻ lấy kim cương cũng biết mã số, hoặc được mở cho xem."
+	},
+	"ev_key": {
+		"kind": "object",
+		"name": "Chìa khoá phòng Simeon",
+		"where": "Trong ổ khoá, phía trong phòng",
+		"text": "Đầu chìa có những vết xước mờ còn mới."
+	},
+	"st_johnson_door": {
+		"kind": "testimony",
+		"name": "Cửa khoá từ bên trong",
+		"who": "johnson",
+		"text": "Cửa phòng khoá, chìa nằm phía trong. Harry và Stephen phải dùng ghế dài gỗ sồi để phá.",
+		"about": ["harry", "stephen"]
+	},
+	"st_doctor": {
+		"kind": "testimony",
+		"name": "Lời bác sĩ",
+		"who": "doctor",
+		"text": "Bị cắt cổ, không có hung khí nên không phải tự sát. Vết cắt vào tĩnh mạch: máu chảy ra chứ không phun, và dăm mười phút là đông. Nạn nhân nhỏ và yếu."
+	},
+	"st_lydia_alibi": {
+		"kind": "testimony",
+		"name": "Lydia lúc 21:15",
+		"who": "lydia",
+		"text": "Ở phòng khách từ sau bữa tối, đứng gần cửa sổ, nghe David chơi đàn ở phòng bên.",
+		"about": ["david"]
+	},
+	"st_lydia_blood": {
+		"kind": "testimony",
+		"name": "Câu nói của Lydia",
+		"who": "lydia",
+		"text": "Bà kinh ngạc: ai ngờ một ông già khô héo lại có nhiều máu đến thế."
+	},
+	"st_sugden_visit": {
+		"kind": "testimony",
+		"name": "Sugden và cuộc hẹn 21:15",
+		"who": "sugden",
+		"text": "Đến gặp Simeon trước 20:00, và được hẹn quay lại lúc 21:15. Vừa định bấm chuông cửa trước thì nghe tiếng thét."
+	},
+	"st_sugden_call": {
+		"kind": "testimony",
+		"name": "Sugden: ông Lee gọi cho tôi",
+		"who": "sugden",
+		"text": "Khoảng 17:10 ngày 24/12, Simeon Lee gọi điện về đồn cảnh sát, mời thanh tra đến lúc 20:00.",
+		"broken_by": "ev_station_call"
+	},
+	"st_sugden_diamonds": {
+		"kind": "testimony",
+		"name": "Sugden và kim cương",
+		"who": "sugden",
+		"text": "Theo Sugden, Simeon báo mất một túi kim cương thô trị giá khoảng mười nghìn bảng, và nghi hai người trong nhà."
+	},
+	"ob_statues": {
+		"kind": "observation",
+		"name": "Hốc tượng",
+		"where": "Hành lang tầng trên",
+		"text": "Trong hốc tường gần phòng Simeon có đúng hai bức tượng cẩm thạch trắng."
+	},
+	"ob_pond": {
+		"kind": "observation",
+		"name": "Nhìn nhầm bên hồ",
+		"text": "Trưa 25/12, từ sân hiên tôi thấy Pilar đi với một người đàn ông bên hồ và đinh ninh là Stephen. Hoá ra là Harry.",
+		"about": ["pilar", "harry", "stephen"]
+	},
+	"ev_exchange": {
+		"kind": "document",
+		"name": "Giấy của tổng đài",
+		"where": "Đại tá Johnson đưa",
+		"text": "Từ sau bữa tối 24/12 cho tới lúc gọi cảnh sát chỉ có một cuộc gọi: đi Westeringham, từ 20:59 đến 21:04.",
+		"about": ["george", "magdalene"]
+	},
+	"ev_station_call": {
+		"kind": "document",
+		"name": "Phiếu cuộc gọi 17:10",
+		"where": "Đại tá Johnson đưa",
+		"text": "Cuộc gọi lúc 17:10 ngày 24/12 đi từ đồn cảnh sát Addlesfield tới Gorston Hall. Chiều ấy Gorston Hall không gọi tới đồn.",
+		"about": ["sugden"]
+	},
+	"st_alfred_alibi": {
+		"kind": "testimony",
+		"name": "Alfred lúc 21:15",
+		"who": "alfred",
+		"text": "Ở lại phòng ăn với Harry sau bữa tối. Hai anh em đang to tiếng thì trên đầu có tiếng đổ vỡ.",
+		"about": ["harry"]
+	},
+	"st_alfred_family": {
+		"kind": "testimony",
+		"name": "Buổi chiều 24/12",
+		"who": "alfred",
+		"text": "Khoảng 15:30 Simeon gọi cả nhà lên, để mọi người nghe ông gọi luật sư bàn đổi di chúc, rồi mắng từng người và xúc phạm người vợ đã mất. Ông khoe mình có những đứa con rơi khá hơn họ, và bảo tối đó không ai phải lên nữa."
+	},
+	"st_alfred_scream": {
+		"kind": "testimony",
+		"name": "Alfred tả tiếng thét",
+		"who": "alfred",
+		"text": "Như tiếng một người hấp hối trong đau đớn."
+	},
+	"st_alfred_diamonds": {
+		"kind": "testimony",
+		"name": "Alfred về kim cương",
+		"who": "alfred",
+		"text": "Cha hay lấy kim cương ra ngắm. Không hề nghe ông nói bị mất."
+	},
+	"st_lydia_scream": {
+		"kind": "testimony",
+		"name": "Lydia tả tiếng thét",
+		"who": "lydia",
+		"text": "Như một linh hồn dưới địa ngục."
+	},
+	"st_lydia_diamonds": {
+		"kind": "testimony",
+		"name": "Lydia về kim cương",
+		"who": "lydia",
+		"text": "Nếu mất kim cương thì ông cụ đã làm ầm cả nhà lên. Bà không nghe gì."
+	},
+	"st_george_call": {
+		"kind": "testimony",
+		"name": "George: đang gọi điện",
+		"who": "george",
+		"text": "Nói rằng đang gọi điện đường dài trong phòng làm việc, vừa nói xong thì có tiếng động.",
+		"broken_by": "st_george_truth"
+	},
+	"st_george_truth": {
+		"kind": "testimony",
+		"name": "George: mười một phút bỏ trống",
+		"who": "george",
+		"text": "Cuộc gọi dứt lúc 21:04. Ông nói mình ngồi cân nhắc có nên gọi thêm một cuộc nữa không, suốt mười một phút. Nghe không ổn, nhưng ông không chịu nói thêm."
+	},
+	"st_george_diamonds": {
+		"kind": "testimony",
+		"name": "George về kim cương",
+		"who": "george",
+		"text": "Một món lớn như thế mà mất thì ông phải được biết. Không ai nói gì với ông."
+	},
+	"st_magdalene_call": {
+		"kind": "testimony",
+		"name": "Magdalene: đang gọi điện",
+		"who": "magdalene",
+		"text": "Thoạt đầu nói mình ở phòng khách, rồi đổi lời: đang gọi điện về Westeringham, một mình trong phòng làm việc.",
+		"broken_by": "st_magdalene_truth"
+	},
+	"st_magdalene_truth": {
+		"kind": "testimony",
+		"name": "Magdalene dưới gầm cầu thang",
+		"who": "magdalene",
+		"text": "Định gọi lén cho một người đàn ông. Máy bận nên bà nấp ở chỗ treo áo dưới cầu thang, canh cửa phòng làm việc: George không hề ra khỏi đó.",
+		"about": ["george"]
+	},
+	"st_magdalene_diamonds": {
+		"kind": "testimony",
+		"name": "Magdalene về kim cương",
+		"who": "magdalene",
+		"text": "Không biết trong nhà có kim cương, nói gì đến chuyện mất. Bố chồng chưa từng hé răng."
+	},
+	"st_magdalene_pickup": {
+		"kind": "testimony",
+		"name": "Pilar nhặt một vật",
+		"who": "magdalene",
+		"text": "Khi mọi người vừa vào phòng, Pilar cúi xuống chộp một vật rất nhỏ dưới sàn. Sugden bắt cô đưa lại. Đêm ấy chỉ có Pilar mặc váy trắng.",
+		"about": ["pilar", "sugden"]
+	},
+	"st_david_piano": {
+		"kind": "testimony",
+		"name": "David: chơi đàn, có vợ bên cạnh",
+		"who": "david",
+		"text": "Chơi khúc nhạc tang lễ trong phòng nhạc. Hilda ngồi cạnh suốt.",
+		"broken_by": "st_hilda_truth",
+		"about": ["hilda"]
+	},
+	"st_david_scream": {
+		"kind": "testimony",
+		"name": "David tả tiếng thét",
+		"who": "david",
+		"text": "Như một linh hồn bị đày dưới địa ngục."
+	},
+	"st_hilda_alibi": {
+		"kind": "testimony",
+		"name": "Hilda: ở cạnh David",
+		"who": "hilda",
+		"text": "Nói rằng ngồi nghe chồng chơi đàn cho tới lúc có tiếng động.",
+		"broken_by": "st_hilda_truth",
+		"about": ["david"]
+	},
+	"st_hilda_scream": {
+		"kind": "testimony",
+		"name": "Hilda tả tiếng thét",
+		"who": "hilda",
+		"text": "Như một thứ không có linh hồn. Giống thú vật hơn là người."
+	},
+	"st_harry_alibi": {
+		"kind": "testimony",
+		"name": "Harry lúc 21:15",
+		"who": "harry",
+		"text": "Đang cãi nhau với Alfred trong phòng ăn, ngay dưới phòng Simeon.",
+		"about": ["alfred"]
+	},
+	"st_harry_scream": {
+		"kind": "testimony",
+		"name": "Harry tả tiếng thét",
+		"who": "harry",
+		"text": "Như con lợn bị chọc tiết."
+	},
+	"ob_harry": {
+		"kind": "observation",
+		"name": "Điệu bộ của Harry",
+		"text": "Ngửa hẳn cổ ra sau mà cười. Lấy ngón tay quệt dọc quai hàm. Sống mũi cao.",
+		"about": ["harry"]
+	},
+	"st_stephen_alibi": {
+		"kind": "testimony",
+		"name": "Stephen lúc 21:15",
+		"who": "stephen",
+		"text": "Bật máy hát một mình trong phòng khiêu vũ. Gia nhân nghe thấy tiếng nhạc."
+	},
+	"st_stephen_name": {
+		"kind": "testimony",
+		"name": "Stephen: con trai ông Farr",
+		"who": "stephen",
+		"text": "Tự nhận là con trai duy nhất của Ebenezer Farr, bạn làm ăn cũ của Simeon ở Nam Phi.",
+		"broken_by": "st_stephen_grant|st_stephen_truth"
+	},
+	"st_stephen_grant": {
+		"kind": "testimony",
+		"name": "Stephen Grant: đi theo một cô gái",
+		"who": "stephen",
+		"text": "Tên thật là Stephen Grant. Nói rằng mình phải lòng Pilar trên tàu, nên mượn tên con trai ông Farr để được vào nhà.",
+		"broken_by": "st_stephen_truth"
+	},
+	"ob_stephen": {
+		"kind": "observation",
+		"name": "Điệu bộ của Stephen",
+		"text": "Sống mũi cao. Khi nghĩ ngợi thì lấy ngón tay vuốt dọc quai hàm.",
+		"about": ["stephen"]
+	},
+	"st_pilar_family": {
+		"kind": "testimony",
+		"name": "Pilar: cháu ngoại của Simeon",
+		"who": "pilar",
+		"text": "Tự giới thiệu là con gái của Jennifer Lee và ông Estravados.",
+		"broken_by": "st_pilar_name"
+	},
+	"st_pilar_alibi": {
+		"kind": "testimony",
+		"name": "Pilar: ở trong phòng mình",
+		"who": "pilar",
+		"text": "Nói rằng ở trong phòng, đầu kia của nhà, và nghe thấy tiếng thét.",
+		"broken_by": "st_pilar_truth"
+	},
+	"st_pilar_handsome": {
+		"kind": "testimony",
+		"name": "Pilar về ông ngoại",
+		"who": "pilar",
+		"text": "Hồi trẻ ông ngoại chắc đẹp trai lắm. Đẹp trai như ông Sugden. Cô nói thẳng với thanh tra như thế, và ông ta đỏ bừng mặt.",
+		"about": ["sugden"]
+	},
+	"st_pilar_pickup": {
+		"kind": "testimony",
+		"name": "Vật Pilar nhặt được",
+		"who": "pilar",
+		"text": "Một mẩu cao su rất mỏng, nhăn nhúm, và một cái chốt gỗ nhỏ, dưới sàn phòng Simeon. Sugden bắt cô đưa lại ngay.",
+		"about": ["sugden"]
+	},
+	"st_horbury_cinema": {
+		"kind": "testimony",
+		"name": "Horbury ở rạp phim",
+		"who": "horbury",
+		"text": "Rời nhà ngay trước 20:00, đi xem phim với bạn gái ở rạp ngay dưới dốc, đi bộ năm phút. Cô ấy và người bán vé đều xác nhận."
+	},
+	"st_horbury_call": {
+		"kind": "testimony",
+		"name": "Cuộc điện thoại 17:10",
+		"who": "horbury",
+		"text": "Nghe lỏm Simeon nói chuyện điện thoại: trộm cắp, kim cương, không biết phải nghi ai, rồi hẹn 20:00. Không biết là ai gọi cho ai."
+	},
+	"st_tressilian_visit": {
+		"kind": "testimony",
+		"name": "Tressilian: người khách trước bữa tối",
+		"who": "tressilian",
+		"text": "Sugden đến ngay trước 20:00. Tressilian đưa ông ta lên phòng Simeon. Sau đó không ai trong nhà gặp ông chủ nữa.",
+		"about": ["sugden"]
+	},
+	"st_tressilian_doors": {
+		"kind": "testimony",
+		"name": "Tressilian: cửa nẻo",
+		"who": "tressilian",
+		"text": "Lúc 21:15 mọi cửa ra ngoài đều đã khoá và cài then từ bên trong. Cửa sau thì nhà bếp luôn có người."
+	},
+	"st_tressilian_lydia": {
+		"kind": "testimony",
+		"name": "Tressilian: bà Lydia bên cửa sổ",
+		"who": "tressilian",
+		"text": "Một hai phút trước tiếng động, thấy Lydia đứng ở cửa sổ phòng khách nhìn ra ngoài. Nhưng mắt ông kém, ông nhận ra bà nhờ cái váy.",
+		"about": ["lydia"]
+	},
+	"st_tressilian_same": {
+		"kind": "testimony",
+		"name": "Tressilian: vẫn người ấy",
+		"who": "tressilian",
+		"text": "Mở cửa cho Harry rồi cho Stephen, ông cứ ngỡ chuyện này đã xảy ra rồi, như thể vẫn là người ấy đứng ở bậc cửa.",
+		"about": ["harry", "stephen"]
+	},
+	"st_sugden_county": {
+		"kind": "testimony",
+		"name": "Sugden kể chuyện cũ",
+		"who": "sugden",
+		"text": "Là người hạt bên cạnh. Nghe kể rằng Simeon từng trả tiền cho các cô gái rồi gả họ đi cho xong chuyện."
+	},
+	"ob_sugden": {
+		"kind": "observation",
+		"name": "Điệu bộ của Sugden",
+		"text": "Cao lớn, sống mũi cao. Vừa nghĩ vừa lấy ngón tay vuốt quai hàm.",
+		"about": ["sugden"]
+	},
+	"ob_sugden_laugh": {
+		"kind": "observation",
+		"name": "Tiếng cười của Sugden",
+		"text": "Ngửa hẳn cổ ra sau mà cười. Tôi đã thấy đúng cái cười ấy một lần rồi, bên hồ.",
+		"about": ["sugden", "harry"]
+	},
+	"ev_fake": {
+		"kind": "object",
+		"name": "Mẩu cao su và chốt gỗ",
+		"where": "Sugden đưa",
+		"text": "Một miếng cao su hồng hình tam giác, dày và phẳng, mép cắt thẳng, cùng một cái chốt gỗ thô. Sugden nói đó là thứ Pilar nhặt được.",
+		"about": ["pilar", "sugden"]
+	},
+	"ev_sponge": {
+		"kind": "object",
+		"name": "Túi đựng bọt biển",
+		"where": "Phòng Simeon, trên tủ rửa mặt",
+		"text": "Túi cao su hồng của Simeon. Một góc bị cắt, vết cắt còn mới."
+	},
+	"ev_pebbles": {
+		"kind": "object",
+		"name": "Sỏi lạ ở Biển Chết",
+		"where": "Bồn đá ngoài sân hiên",
+		"text": "Lẫn trong sỏi của Lydia là những viên kim cương thô. Kẻ lấy chúng không cần tiền.",
+		"about": ["lydia"]
+	},
+	"ev_portrait": {
+		"kind": "place",
+		"name": "Chân dung Simeon thời trẻ",
+		"where": "Hành lang cửa vườn",
+		"text": "Sống mũi cao, quai hàm dài, đầu hơi ngửa ra sau. Nhìn cứ như Harry mười năm trước.",
+		"about": ["harry"]
+	},
+	"ob_jennifer": {
+		"kind": "place",
+		"name": "Chân dung Jennifer",
+		"where": "Hành lang cửa vườn",
+		"text": "Con gái Simeon, mẹ của Pilar. Tóc vàng, mắt xanh. Người cha trong mặt dây chuyền của Pilar cũng mắt xanh. Còn mắt Pilar thì màu nâu.",
+		"about": ["pilar"]
+	},
+	"ev_moustache": {
+		"kind": "object",
+		"name": "Bộ ria giả",
+		"where": "Mua ở làng",
+		"text": "Ướm lên bức chân dung thì người trong tranh không còn giống Harry nữa. Tôi nhận ra ngay khuôn mặt ấy."
+	},
+	"ev_telegram": {
+		"kind": "document",
+		"name": "Điện tín từ Nam Phi",
+		"where": "Đại tá Johnson đưa",
+		"text": "Con trai duy nhất của Ebenezer Farr đã chết hai năm trước.",
+		"about": ["stephen"]
+	},
+	"st_stephen_truth": {
+		"kind": "testimony",
+		"name": "Stephen: con trai của Simeon",
+		"who": "stephen",
+		"text": "Con ngoài giá thú của Simeon ở Nam Phi. Đến Gorston Hall chỉ để nhìn mặt cha mình, từ trước cả khi gặp Pilar trên tàu."
+	},
+	"st_stephen_three": {
+		"kind": "testimony",
+		"name": "Ba bức tượng",
+		"who": "stephen",
+		"text": "Đêm án mạng, chạy qua hốc tường trên hành lang, anh nhớ là thấy ba bóng trắng. Hốc ấy chỉ có hai bức tượng."
+	},
+	"ev_scream_test": {
+		"kind": "observation",
+		"name": "Thử tiếng thét",
+		"text": "Tôi hét thật to trong phòng Simeon. Đứng trong phòng Pilar thì không nghe thấy gì.",
+		"about": ["pilar"]
+	},
+	"ev_passport": {
+		"kind": "document",
+		"name": "Hộ chiếu của Pilar",
+		"where": "Pilar đưa",
+		"text": "Lấm bùn. Cô nói lỡ tay làm văng qua cửa sổ, giữa ngày đông giá rét mà cửa sổ lại mở.",
+		"about": ["pilar"]
+	},
+	"st_pilar_corridor": {
+		"kind": "testimony",
+		"name": "Pilar: đi ngang hành lang",
+		"who": "pilar",
+		"text": "Đổi lời: lúc có tiếng thét, cô chỉ tình cờ đi ngang hành lang.",
+		"broken_by": "st_pilar_truth"
+	},
+	"st_pilar_truth": {
+		"kind": "testimony",
+		"name": "Pilar trong hốc tượng",
+		"who": "pilar",
+		"text": "Định lên gặp ông ngoại, thấy một người phụ nữ đứng trước cửa phòng thì nấp vào hốc tượng. Rồi có tiếng đổ vỡ, rồi tiếng thét."
+	},
+	"st_hilda_truth": {
+		"kind": "testimony",
+		"name": "Hilda trước cửa phòng Simeon",
+		"who": "hilda",
+		"text": "Lên báo là vợ chồng bà đi ngay trong đêm. Gõ cửa, không ai đáp. Cửa khoá. Rồi mọi thứ trong phòng sập xuống cùng một lúc, rồi mới có tiếng thét. Không ai đi ra khỏi phòng."
+	},
+	"st_pilar_balloon": {
+		"kind": "testimony",
+		"name": "Pilar và quả bóng bay",
+		"who": "pilar",
+		"text": "Quả bóng nổ. Cô nhìn mẩu cao su trong tay rồi buột miệng: thứ cô nhặt trong phòng ông ngoại cũng là như vậy, chỉ khác màu hồng sẫm."
+	},
+	"ev_ball": {
+		"kind": "object",
+		"name": "Quả cầu đá",
+		"where": "Phòng Pilar",
+		"text": "Lấy từ cửa trước, đặt chênh vênh trên cánh cửa phòng Pilar. Ai đó muốn cô im lặng mãi mãi.",
+		"about": ["pilar"]
+	},
+	"st_pilar_name": {
+		"kind": "testimony",
+		"name": "Conchita Lopez",
+		"who": "pilar",
+		"text": "Pilar thật đã chết ở Tây Ban Nha khi xe trúng bom. Cô là bạn đồng hành, cầm hộ chiếu của bạn rồi đến Anh."
+	},
+	"st_family_diamonds": {
+		"kind": "derived",
+		"name": "Cả nhà không ai nghe chuyện mất trộm",
+		"from": ["st_alfred_diamonds", "st_lydia_diamonds", "st_george_diamonds", "st_magdalene_diamonds"],
+		"text": "Alfred, Lydia, George và Magdalene đều nói như nhau: Simeon chưa từng nhắc chuyện kim cương bị mất."
+	},
+	"ev_screams": {
+		"kind": "derived",
+		"name": "Năm cách tả một tiếng thét",
+		"from": ["st_alfred_scream", "st_lydia_scream", "st_david_scream", "st_hilda_scream", "st_harry_scream"],
+		"text": "Alfred: người hấp hối. Lydia và David: linh hồn dưới địa ngục. Hilda: thứ không có linh hồn. Harry: con lợn bị chọc tiết. Không ai nghe ra giọng của Simeon."
+	},
+	"ev_gestures": {
+		"kind": "derived",
+		"name": "Cử chỉ giống nhau",
+		"from": ["ob_pond", "ob_harry", "ob_stephen", "ob_sugden", "ob_sugden_laugh"],
+		"text": "Harry, Stephen và Sugden: cùng sống mũi cao, cùng thói quen lấy ngón tay vuốt quai hàm. Harry và Sugden còn ngửa cổ cười y như nhau. Từ xa, tôi đã nhầm người nọ với người kia.",
+		"about": ["harry", "stephen", "sugden"]
+	},
+	"st_david_truth": {
+		"kind": "testimony",
+		"name": "David nói thật",
+		"who": "david",
+		"text": "Biết Hilda đã rời phòng nhưng im lặng, vì sợ cho vợ.",
+		"about": ["hilda"]
+	}
+}

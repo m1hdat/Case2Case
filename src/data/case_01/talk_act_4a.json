@@ -1,0 +1,193 @@
+{
+	"johnson": {
+		"greeting": [["calm", "Có điện tín từ Nam Phi, ông Poirot. Ông đoán đúng rồi đấy."]],
+		"again": [["calm", "Ông tìm được gì chưa?"]],
+		"topics": [
+			{"id": "telegram", "ask": "Điện tín nói gì?", "picture": "ev_telegram", "important": true, "lines": [
+				["calm", "Ebenezer Farr chỉ có một người con trai. Cậu ta chết hai năm trước rồi."],
+				["uneasy", "Vậy thì anh chàng đang ở trong nhà này là ai? Có lần anh ta bước vào, tôi cứ tưởng là Harry."],
+				["P", "Một câu hỏi hay, và một nhận xét còn hay hơn. Tôi sẽ hỏi chính anh ta."]
+			], "gives": ["ev_telegram"]},
+			{"id": "trace", "ask": "Tôi muốn nhờ ông hỏi tổng đài thêm một việc.", "needs": ["st_sugden_call"], "important": true, "lines": [
+				["P", "17:10 hôm 24/12 có một cuộc điện thoại. Xin ông hỏi giùm: máy nào gọi cho máy nào?"],
+				["uneasy", "Chuyện ấy ta biết rồi mà. Simeon Lee gọi cho Sugden, báo mất kim cương."],
+				["P", "Vâng. Nhưng tôi là một ông già khó tính. Cái gì tôi cũng muốn thấy trên giấy."],
+				["smile", "Được rồi, chiều ông. Có điều đang lễ, họ làm chậm lắm. Phải đến mai đấy."]
+			], "gives": ["asked_exchange"]},
+			{"id": "report_4a", "ask": "Có người đã đứng ngay trước cửa phòng.", "needs": ["st_hilda_truth", "asked_exchange", "ob_jennifer"], "important": true, "lines": [
+				["P", "Lúc 21:15, Hilda Lee đứng ngay trước cửa. Bên trong đổ sập, rồi có tiếng thét. Và không ai đi ra."],
+				["uneasy", "Thế thì hung thủ bốc hơi à?"],
+				["P", "Không ai bốc hơi cả, ông bạn. Để tôi ngủ một giấc đã. Sáng mai tôi phải xuống làng mua một món đồ."]
+			], "gives": ["report_4a"]}
+		]
+	},
+	"stephen": {
+		"greeting": [["calm", "Ông Poirot. Trông ông như người vừa nhận được thư."]],
+		"again": [["calm", "Vâng?"]],
+		"topics": [
+			{"id": "statues", "ask": "Đêm ấy chạy trên hành lang, anh có thấy gì lạ không?", "needs": ["st_stephen_truth"], "important": true, "lines": [
+				["calm", "Lạ thì không. Tôi chạy ngang hốc tường có mấy bức tượng trắng. Ba bức, mờ mờ trong tối."],
+				["P", "Ba bức?"],
+				["uneasy", "Vâng, ba. Sao ông nhìn tôi thế?"],
+				["P", "Vì trong hốc ấy chỉ có hai bức thôi, anh Grant ạ."]
+			], "gives": ["st_stephen_three", "ob_statues"]},
+			{"id": "pilar", "ask": "Anh nghĩ gì về cô Pilar?", "lines": [
+				["smile", "Cô ấy nói dối dở lắm. Tôi thích thế."]
+			]}
+		],
+		"press": [
+			{"id": "name", "claim": "st_stephen_name", "accept": ["ev_telegram"], "lines": [
+				["P", "Con trai duy nhất của ông Farr đã chết hai năm trước, thưa anh."],
+				["uneasy", "Vậy là ông đã đánh điện. Được rồi. Tên tôi là Stephen Grant. Tôi quen cả hai cha con nhà Farr."],
+				["smile", "Trên tàu tôi gặp một cô gái, rồi liếc thấy nhãn vali của cô ấy: Gorston Hall. Thế là tôi mượn một cái tên."],
+				["P", "Vì một cô gái. Đẹp lắm, anh Grant."],
+				["P", "Đẹp thật. Nhưng anh ta kể trơn tru quá. Vẫn còn một nửa câu chuyện.", "thought"]
+			], "gives": ["st_stephen_grant"], "wrong": [
+				["calm", "Tôi không hiểu cái đó nói lên điều gì về tôi, thưa ông."]
+			]},
+			{"id": "father", "claim": "st_stephen_grant", "needs": ["ev_portrait"], "accept": ["ev_portrait", "ob_stephen", "st_tressilian_same", "ev_gestures"], "lines": [
+				["P", "Cái mũi ấy. Quai hàm ấy. Và ngón tay anh cứ vuốt dọc cằm khi nghĩ. Tôi vừa gặp khuôn mặt này trong một bức tranh."],
+				["uneasy", "Mắt ông tinh thật. Mẹ tôi quen Simeon Lee ở Nam Phi, trước khi ông ấy phủi tay ra đi. Tôi là con ông ấy."],
+				["calm", "Cô gái trên tàu thì có thật. Nhưng tôi đã định đến đây từ trước đó. Tôi chỉ muốn nhìn mặt ông ấy một lần."],
+				["P", "Rồi anh thấy gì?"],
+				["uneasy", "Một lão già độc ác. Và tôi lại thấy mến lão. Ngớ ngẩn thật."]
+			], "gives": ["st_stephen_truth"], "wrong": [
+				["calm", "Tôi đã khai hết rồi còn gì. Cái đó thì liên quan gì tới tôi?"]
+			]}
+		]
+	},
+	"pilar": {
+		"greeting": [
+			["calm", "Người ta treo người chết lên tường, rồi ngày nào cũng đi ngang qua họ. Lạ thật."],
+			["P", "Để khỏi quên, thưa cô."],
+			["smile", "Tôi thì nhớ ở trong đầu."]
+		],
+		"again": [["calm", "Tôi vẫn đang xem tranh."]],
+		"topics": [
+			{"id": "passport", "ask": "Tôi xem hộ chiếu của cô được không?", "picture": "ev_passport", "lines": [
+				["uneasy", "Hộ chiếu à? Tôi lỡ tay làm nó văng qua cửa sổ. Vừa phải chạy xuống nhặt. Đây."],
+				["P", "Trời rét căm căm mà cô mở cửa sổ sao?"],
+				["uneasy", "Tôi thích gió."]
+			], "gives": ["ev_passport"]}
+		],
+		"press": [
+			{"id": "room", "claim": "st_pilar_alibi", "accept": ["ev_scream_test"], "lines": [
+				["P", "Từ phòng cô không thể nghe thấy tiếng thét. Tôi đã thử, và tôi hét to lắm."],
+				["shock", "Ông... ông đi thử à?"],
+				["uneasy", "Được rồi. Tôi ở ngoài hành lang. Tôi chỉ đi ngang qua thôi!"]
+			], "gives": ["st_pilar_corridor"], "wrong": [
+				["calm", "Thì sao? Tôi ở trong phòng tôi. Ông chẳng chứng minh được gì cả."]
+			]},
+			{"id": "corridor", "claim": "st_pilar_corridor", "needs": ["st_stephen_three"], "accept": ["st_stephen_three", "ob_statues"], "lines": [
+				["P", "Trong hốc tường có hai bức tượng. Vậy mà Stephen đếm được ba. Đêm ấy cô mặc váy trắng, phải không?"],
+				["shock", "..."],
+				["uneasy", "Tôi định lên gặp ông ngoại. Nhưng có một người phụ nữ đang đứng trước cửa phòng ông. Tôi sợ bị mắng nên nấp vào đó."],
+				["uneasy", "Rồi bên trong đổ ầm ầm. Rồi tiếng thét. Tôi không dám thở."],
+				["P", "Người phụ nữ ấy là ai?"],
+				["calm", "Tối lắm. Tôi chỉ biết là một phụ nữ."]
+			], "gives": ["st_pilar_truth"], "wrong": [
+				["calm", "Tôi đã nói rồi, tôi chỉ đi ngang qua."]
+			]}
+		]
+	},
+	"hilda": {
+		"greeting": [["calm", "Ông Poirot. Trông ông như sắp hỏi một câu khó."]],
+		"again": [["calm", "Vâng, thưa ông."]],
+		"topics": [
+			{"id": "david", "ask": "David thế nào rồi?", "lines": [
+				["calm", "Anh ấy ngủ được. Lần đầu tiên sau nhiều năm. Thật kinh khủng khi phải nói ra điều đó."]
+			]}
+		],
+		"press": [
+			{"id": "beside", "claim": "st_hilda_alibi", "accept": ["st_pilar_truth"], "lines": [
+				["P", "Có người thấy một phụ nữ trước cửa phòng Simeon. Lydia ở phòng khách, Magdalene ở dưới gầm cầu thang. Chỉ còn bà."],
+				["sad", "Vâng. Là tôi."],
+				["calm", "Tôi lên nói với ông cụ là vợ chồng tôi đi ngay trong đêm. Tôi gõ cửa. Không ai đáp. Cửa khoá."],
+				["uneasy", "Rồi mọi thứ trong phòng sập xuống, cùng một lúc. Sau đó mới tới tiếng thét. Tôi đứng ngay đấy, mà không ai đi ra cả."],
+				["P", "Sao bà không nói sớm hơn?"],
+				["sad", "Người cuối cùng đứng trước cửa phòng một người chết. Liệu ai sẽ tin tôi?"]
+			], "gives": ["st_hilda_truth"], "wrong": [
+				["calm", "Tôi e là ông nhầm rồi. Tôi ngồi với chồng tôi mà."]
+			]}
+		]
+	},
+	"david": {
+		"greeting": [["calm", "Cây đàn này lạc điệu mất rồi. Nhưng tôi vẫn chơi được."]],
+		"again": [["calm", "Vâng?"]],
+		"topics": [
+			{"id": "mother", "ask": "Trong nhà có tranh mẹ anh phải không?", "lines": [
+				["sad", "Ở hành lang cửa vườn, gần cửa ra sân hiên. Hoạ sĩ vẽ đẹp, nhưng không vẽ được bà buồn đến thế nào."]
+			]}
+		],
+		"press": [
+			{"id": "beside", "claim": "st_david_piano", "accept": ["st_hilda_truth"], "lines": [
+				["P", "Vợ anh đã rời phòng, trong lúc anh chơi đàn."],
+				["uneasy", "Tôi biết. Tôi nghe tiếng cửa."],
+				["sad", "Tôi không nói, vì tôi sợ cho cô ấy. Tôi biết cô ấy không làm chuyện đó."]
+			], "gives": ["st_david_truth"], "wrong": [
+				["calm", "Tôi chơi đàn, thưa ông. Cả nhà đều nghe thấy."]
+			]}
+		]
+	},
+	"sugden": {
+		"greeting": [["calm", "Thưa ông, tôi đang canh dãy phòng này. Ông cần gì ạ?"]],
+		"again": [["calm", "Vâng, thưa ông?"]],
+		"topics": [
+			{"id": "test", "ask": "Tôi muốn nhờ ông một việc hơi lạ.", "important": true, "lines": [
+				["P", "Xin ông vào phòng cô Estravados, đóng cửa lại và lắng nghe. Tôi sẽ sang phòng Simeon rồi hét."],
+				["uneasy", "Hét ạ?"],
+				["P", "Hét hết sức mình. Rồi ông cho tôi biết ông nghe thấy gì."],
+				["N", "Thanh tra ngửa hẳn cổ ra sau mà cười. Tiếng cười vang suốt hành lang.", ""],
+				["smile", "Vâng, nếu ông muốn thế. Kìa, ông sao vậy? Trông ông như vừa thấy ma."],
+				["P", "Tôi cũng không chắc nữa, thanh tra. Không chắc chút nào."]
+			], "gives": ["test_ready", "ob_sugden_laugh"]}
+		]
+	},
+	"alfred": {
+		"greeting": [
+			["sad", "Ông Poirot, tôi muốn nhờ ông ở lại. Ông tìm ra kẻ đó cho tôi, dù là ai đi nữa."],
+			["P", "Dù là ai, thưa ông? Kể cả người trong gia đình?"],
+			["sad", "Kể cả người trong gia đình."],
+			["P", "Vậy tôi nhận lời. Nhưng một khi đã đi, tôi không quay lại giữa chừng, dù lối ấy dẫn tới đâu."],
+			["sad", "Vâng. Phòng của ông đã dọn xong, trên lầu, cuối hành lang khách. Xin ông cứ ở bao lâu tuỳ ý."],
+			["P", "Cảm ơn ông. Nhưng sẽ không lâu đâu."],
+			["calm", "Không lâu, nghĩa là sao ạ?"],
+			["P", "Số người có thể làm việc này rất ít, thưa ông. Ít thì mau xong."]
+		],
+		"again": [["sad", "Tôi trông cậy ở ông."]],
+		"topics": []
+	},
+	"lydia": {
+		"greeting": [["calm", "Trong nhà ai cũng nhìn ai cũng nghi. Ông có thấy thế không?"]],
+		"again": [["calm", "Vâng, ông Poirot?"]],
+		"topics": [
+			{"id": "troughs", "ask": "Tôi đã lục Biển Chết của bà. Xin bà thứ lỗi.", "lines": [
+				["smile", "Tôi nghe nói rồi. Kim cương trong chậu sỏi. Lần đầu tiên có người thấy vườn của tôi đáng giá."]
+			]}
+		]
+	},
+	"george": {
+		"greeting": [["angry", "Hai ngày rồi! Tôi có lịch họp, thưa ông. Bao giờ chúng tôi mới được về?"]],
+		"again": [["angry", "Lại chuyện gì nữa?"]],
+		"topics": []
+	},
+	"magdalene": {
+		"greeting": [["uneasy", "Ông chưa nói gì với George đấy chứ? Về cuộc điện thoại ấy?"], ["P", "Một lời cũng không, thưa bà."]],
+		"again": [["calm", "Tôi đợi ở đây thôi."]],
+		"topics": []
+	},
+	"harry": {
+		"greeting": [["smile", "Cảnh sát đếm thìa bạc chưa ông? Tôi mà là họ thì tôi nghi tôi đầu tiên."]],
+		"again": [["smile", "Vẫn chưa bắt tôi à?"]],
+		"topics": [
+			{"id": "father", "ask": "Anh có giận cha không?", "lines": [
+				["calm", "Ông già ấy à? Tôi giống ông quá, giận sao được. Soi gương là thấy ông."]
+			]}
+		]
+	},
+	"tressilian": {
+		"greeting": [["calm", "Bữa tối sẽ dọn muộn, thưa ông. Chẳng ai muốn ăn cả."]],
+		"again": [["calm", "Thưa ông?"]],
+		"topics": []
+	}
+}

@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://src/levels/materials/bark.gdshader" id="e1"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/bark.png" id="e2"]
+
+
+[resource]
+shader = ExtResource("e1")
+shader_parameter/sway = 0.0
+shader_parameter/albedo_tex = ExtResource("e2")

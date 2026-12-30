@@ -1,0 +1,203 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://src/ui/manor_theme.tres" id="1_manor_theme"]
+[ext_resource type="Script" path="res://src/ui/piece_picker.gd" id="2_piece_picker"]
+[ext_resource type="Texture2D" path="res://src/ui/art/desk.webp" id="9_desk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_leather"]
+atlas = ExtResource("9_desk")
+region = Rect2(196, 244, 1530, 700)
+
+[node name="PiecePicker" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+visible = false
+theme = ExtResource("1_manor_theme")
+script = ExtResource("2_piece_picker")
+
+[node name="Desk" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_leather")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.022, 0.013, 0.01, 0.34)
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 20.0
+offset_right = -40.0
+offset_bottom = -20.0
+theme_type_variation = &"BarePanel"
+mouse_filter = 2
+
+[node name="Body" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_top = 14.0
+offset_right = -30.0
+offset_bottom = -24.0
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="Head" type="VBoxContainer" parent="Panel/Body"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="Ask" type="Label" parent="Panel/Body/Head"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"NameLabel"
+theme_override_constants/line_spacing = -6
+autowrap_mode = 3
+
+[node name="Claim" type="Label" parent="Panel/Body/Head"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PieceTextLabel"
+autowrap_mode = 3
+
+[node name="Row" type="HBoxContainer" parent="Panel/Body"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+theme_override_constants/separation = 28
+
+[node name="Left" type="VBoxContainer" parent="Panel/Body/Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 12
+
+[node name="Filters" type="HBoxContainer" parent="Panel/Body/Row/Left"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="All" type="Button" parent="Panel/Body/Row/Left/Filters"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 54)
+toggle_mode = true
+theme_type_variation = &"FilterButton"
+text = "Tất cả"
+
+[node name="Things" type="Button" parent="Panel/Body/Row/Left/Filters"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 54)
+toggle_mode = true
+theme_type_variation = &"FilterButton"
+text = "Vật chứng"
+
+[node name="Words" type="Button" parent="Panel/Body/Row/Left/Filters"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 54)
+toggle_mode = true
+theme_type_variation = &"FilterButton"
+text = "Lời khai"
+
+[node name="Thoughts" type="Button" parent="Panel/Body/Row/Left/Filters"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 54)
+toggle_mode = true
+theme_type_variation = &"FilterButton"
+text = "Suy nghĩ"
+
+[node name="Scroll" type="ScrollContainer" parent="Panel/Body/Row/Left"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+scroll_deadzone = 14
+
+[node name="Grid" type="GridContainer" parent="Panel/Body/Row/Left/Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+columns = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+
+[node name="Piece" type="VBoxContainer" parent="Panel/Body/Row"]
+layout_mode = 2
+custom_minimum_size = Vector2(372, 0)
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Picture" type="TextureRect" parent="Panel/Body/Row/Piece"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 100.0
+custom_minimum_size = Vector2(0, 110)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PieceName" type="Label" parent="Panel/Body/Row/Piece"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PieceNameLabel"
+theme_override_constants/line_spacing = -4
+autowrap_mode = 3
+
+[node name="PieceText" type="Label" parent="Panel/Body/Row/Piece"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+autowrap_mode = 3
+theme_type_variation = &"PieceTextLabel"
+
+[node name="Gap" type="Control" parent="Panel/Body/Row/Piece"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 4)
+mouse_filter = 2
+
+[node name="Buttons" type="HBoxContainer" parent="Panel/Body/Row/Piece"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="BackButton" type="Button" parent="Panel/Body/Row/Piece/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(122, 66)
+text = "Thôi"
+
+[node name="ConfirmButton" type="Button" parent="Panel/Body/Row/Piece/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 66)
+text = "Chìa ra"

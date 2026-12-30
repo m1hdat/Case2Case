@@ -1,0 +1,10 @@
+{
+	"title": "Án mạng đêm Giáng sinh",
+	"max_open_questions": 3,
+	"credibility": 3,
+	"culprit": "sugden",
+	"broken": [
+		["N", "Câu chuyện dừng ở đó. Không ai muốn trả lời một người đoán mò."],
+		["P", "Tôi đã vội. Phải nghĩ lại, rồi hỏi lại từ đầu.", "thought"]
+	]
+}

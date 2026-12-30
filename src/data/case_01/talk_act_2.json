@@ -1,0 +1,108 @@
+{
+	"johnson": {
+		"greeting": [
+			["uneasy", "Ông Poirot! Lôi ông ra khỏi lò sưởi nhà tôi vào đúng đêm Giáng sinh, thật không phải phép."],
+			["P", "Không sao đâu, ông bạn. Án mạng thì có bao giờ chọn ngày."],
+			["calm", "Simeon Lee, chủ nhà này, bị cắt cổ ngay trong phòng riêng. Mới một tiếng trước thôi."]
+		],
+		"again": [["calm", "Có gì mới không, ông Poirot?"]],
+		"topics": [
+			{"id": "how", "ask": "Chuyện xảy ra thế nào?", "lines": [
+				["calm", "21:15, cả nhà nghe đồ đạc đổ ầm ầm trên gác. Rồi một tiếng thét, ghê lắm."],
+				["calm", "Họ chạy lên thì cửa khoá trái. Harry với cậu Stephen Farr phải vác ghế dài gỗ sồi mà phá."],
+				["uneasy", "Bên trong chỉ có xác ông cụ. Chìa khoá thì vẫn nằm trong ổ, phía trong phòng."],
+				["P", "Một căn phòng khoá kín, và một kẻ giết người tan vào không khí."],
+				["uneasy", "Chính thế. Tôi chẳng ưa chút nào."]
+			], "gives": ["st_johnson_door"]},
+			{"id": "who", "ask": "Trong nhà có những ai?", "lines": [
+				["calm", "Alfred và vợ là Lydia sống ở đây với ông cụ. George và David đưa vợ về ăn Giáng sinh."],
+				["calm", "Harry thì biệt tăm bao năm nay, tự dưng quay lại."],
+				["calm", "Thêm cô cháu ngoại Pilar từ Tây Ban Nha, và Stephen Farr, con một người bạn cũ của ông cụ."],
+				["P", "Một mùa Giáng sinh sum họp."],
+				["uneasy", "Sum họp đến nỗi có người chết."]
+			]},
+			{"id": "where", "ask": "Phòng ông cụ ở đâu?", "lines": [
+				["calm", "Lên cầu thang rồi rẽ trái. Hết hành lang thì rẽ trái lần nữa. Phòng ở cuối cùng."],
+				["calm", "Thanh tra Sugden và bác sĩ đang ở trên đó. Còn bà Lydia thì ngồi dưới này, trong phòng khách."]
+			]},
+			{"id": "report_2", "ask": "Tôi đã biết ba điều về căn phòng ấy.", "needs": ["Q1", "Q2", "Q4", "st_sugden_diamonds", "st_lydia_alibi"], "important": true, "lines": [
+				["P", "Bàn ghế bị kéo đổ bằng dây, từ ngoài cửa sổ. Máu được đổ thêm vào. Còn cửa thì khoá từ bên ngoài, bằng một cái kìm."],
+				["uneasy", "Khoan đã. Ý ông là không hề có vật lộn?"],
+				["P", "Có một màn kịch, ông bạn ạ. Và màn kịch nào cũng cần khán giả. Cả nhà phải nghe thấy nó, đúng 21:15."],
+				["calm", "Nhưng để làm gì cơ chứ?"],
+				["P", "Đó là câu hỏi hay nhất đêm nay. Ngày mai ta sẽ hỏi từng người."]
+			], "gives": ["report_2"]}
+		]
+	},
+	"sugden": {
+		"greeting": [
+			["calm", "Thưa ông Poirot, tôi là Sugden, thanh tra Addlesfield. Tôi chưa cho ai động vào thứ gì trong phòng."],
+			["P", "Tốt lắm. Ông có mặt ở đây nhanh thật đấy, thanh tra."]
+		],
+		"again": [["calm", "Thưa ông, tôi giúp được gì?"]],
+		"topics": [
+			{"id": "visit", "ask": "Sao đúng 21:15 ông lại có mặt trước cửa nhà này?", "lines": [
+				["calm", "Khoảng 17:10 ông Lee gọi điện về đồn cho tôi. Ông ấy muốn gặp tôi lúc 20:00, và dặn phải kín tiếng."],
+				["calm", "Tôi tới sớm hơn giờ hẹn một chút, bảo với quản gia là đi quyên tiền cho trại mồ côi cảnh sát."],
+				["P", "Bảo với quản gia là thế. Còn sự thật?"],
+				["calm", "Ông ấy bị mất trộm. Ông ấy muốn tự dò hỏi trước, nên hẹn tôi 21:15 quay lại."],
+				["calm", "Tôi quay lại đúng giờ, thưa ông. Tay vừa đưa lên chuông thì nghe tiếng thét."]
+			], "gives": ["st_sugden_visit", "st_sugden_call"]},
+			{"id": "stolen", "ask": "Ông ấy mất thứ gì?", "needs": ["st_sugden_visit"], "lines": [
+				["calm", "Kim cương thô, cất trong két. Khoảng mười nghìn bảng, thưa ông."],
+				["calm", "Ông ấy nghi hai người. Tôi đoán là một kẻ hầu hạ, với một người trong nhà. Tên thì ông ấy không chịu nói."],
+				["P", "Tiếc thật. Người chết lúc nào cũng quên nói điều quan trọng nhất."]
+			], "gives": ["st_sugden_diamonds"]},
+			{"id": "room", "ask": "Ông nghĩ gì về căn phòng này?", "lines": [
+				["calm", "Vật lộn dữ dội, thưa ông. Cứ nhìn bàn ghế thì biết. Còn hung thủ ra bằng lối nào thì tôi chịu."],
+				["P", "Ông cụ nhỏ bé như một con chim, thanh tra ạ. Vật lộn dữ dội... với ai?"],
+				["uneasy", "Thì với kẻ đã giết ông ấy, thưa ông."]
+			]}
+		]
+	},
+	"doctor": {
+		"greeting": [
+			["calm", "Cắt cổ. Gọn gàng. Ông muốn nghe tiếng Latin hay nói thường?"],
+			["P", "Nói thường thôi, thưa bác sĩ."]
+		],
+		"again": [["calm", "Ông ấy vẫn chết, nếu ông định hỏi thế."]],
+		"topics": [
+			{"id": "how", "ask": "Ông ấy chết thế nào?", "lines": [
+				["calm", "Một nhát vào cổ, trúng tĩnh mạch. Máu chảy ra chứ không phun."],
+				["calm", "Hung khí chẳng thấy đâu, nên chuyện tự sát thì xin miễn."],
+				["smile", "Người ông ấy vừa nhỏ vừa yếu. Một đứa trẻ cũng xô ngã được."],
+				["P", "Vậy mà ngần ấy bàn ghế lại đổ hết."],
+				["smile", "À, cái đó thì ông đi mà hỏi bàn ghế."],
+				["P", "Còn máu người thì bao lâu sẽ đông lại, thưa bác sĩ?"],
+				["calm", "Dăm mười phút. Vũng kia sao chưa đông thì ông đừng hỏi tôi. Tôi khám người, không khám thảm."]
+			], "gives": ["st_doctor"]},
+			{"id": "when", "ask": "Ông ấy chết lúc nào?", "lines": [
+				["calm", "Nghe thét lúc 21:15 thì tôi ghi 21:15. Phòng thì nóng như lò bánh, xác vẫn còn ấm."],
+				["calm", "Với cái lò sưởi cháy to thế kia, tôi không dám nói chính xác hơn đâu."],
+				["P", "Lửa to thật. Ai đã chất nhiều củi đến thế nhỉ?"]
+			]}
+		]
+	},
+	"lydia": {
+		"greeting": [
+			["calm", "Ông Poirot. Tôi là Lydia, vợ Alfred. Nhà tôi đi nằm rồi. Anh ấy không chịu nổi."],
+			["P", "Tôi rất tiếc, thưa bà. Tôi sẽ không làm phiền lâu."]
+		],
+		"again": [["calm", "Vâng, ông cứ hỏi."]],
+		"topics": [
+			{"id": "where", "ask": "Bà ở đâu khi nghe tiếng động?", "lines": [
+				["calm", "Ngay đây, bên cửa sổ này. Tôi đang nghe David chơi đàn ở phòng bên."],
+				["uneasy", "Rồi trên gác đổ ầm ầm, cứ như cả căn nhà sập xuống."]
+			], "gives": ["st_lydia_alibi"]},
+			{"id": "room", "ask": "Bà đã thấy gì trong phòng?", "important": true, "lines": [
+				["uneasy", "Vũng máu ấy. Tôi nhắm mắt lại là thấy."],
+				["uneasy", "Ông cụ khô héo như cành củi. Ai mà ngờ trong người ông lại có nhiều máu đến thế?"],
+				["P", "Đúng vậy, thưa bà. Ai mà ngờ được."]
+			], "gives": ["st_lydia_blood"]},
+			{"id": "simeon", "ask": "Ông cụ là người thế nào?", "lines": [
+				["calm", "Ông thích làm người khác đau, rồi ngồi mà xem."],
+				["smile", "Nhưng ông có duyên lắm. Đó mới là điều đáng sợ."]
+			]}
+		]
+	}
+}

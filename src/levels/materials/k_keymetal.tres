@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://src/levels/textures/stone.png" id="e1"]
+
+
+[resource]
+albedo_color = Color(0.5, 0.37, 0.22, 1)
+albedo_texture = ExtResource("e1")
+metallic = 0.55
+roughness = 0.55
+roughness_texture = ExtResource("e1")
+emission_enabled = true
+emission = Color(0.13, 0.085, 0.045, 1)
+uv1_triplanar = true
+uv1_scale = Vector3(2, 2, 2)

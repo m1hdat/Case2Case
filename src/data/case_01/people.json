@@ -1,0 +1,105 @@
+{
+	"poirot": {"name": "Hercule Poirot", "role": "Thám tử"},
+	"simeon": {
+		"name": "Simeon Lee", "role": "Chủ Gorston Hall. Nạn nhân",
+		"notes": [
+			{"text": "Triệu phú, làm giàu nhờ kim cương ở Nam Phi. Già yếu, gần như không rời phòng."},
+			{"needs": ["st_alfred_family"], "text": "Chiều 24/12 gọi cả nhà lên nghe mình bàn đổi di chúc, rồi mắng từng người."},
+			{"needs": ["st_sugden_county"], "text": "Hồi trẻ đa tình. Trả tiền cho các cô gái rồi gả họ đi. Thù ai thì chờ nhiều năm để trả."}
+		]
+	},
+	"johnson": {
+		"name": "Đại tá Johnson", "role": "Cảnh sát trưởng hạt",
+		"notes": [{"text": "Bạn cũ của tôi. Tôi đang nghỉ lễ ở nhà ông thì có án mạng."}]
+	},
+	"sugden": {
+		"name": "Thanh tra Sugden", "short_name": "Sugden", "role": "Cảnh sát Addlesfield",
+		"notes": [
+			{"text": "Cao lớn, ria đẹp, đứng thẳng như lính. Có mặt ngoài cửa trước đúng lúc tiếng thét vang lên."},
+			{"needs": ["st_sugden_county"], "text": "Người hạt bên cạnh. Biết khá nhiều chuyện cũ của Simeon."},
+			{"needs": ["ev_station_call"], "text": "Nói Simeon gọi cho mình lúc 17:10. Tổng đài thì ghi cuộc ấy đi từ đồn cảnh sát."},
+			{"needs": ["Q3"], "text": "Đã tráo mẩu cao su và chốt gỗ Pilar nhặt được."},
+			{"needs": ["Q7"], "text": "Con trai không được thừa nhận của Simeon Lee."}
+		]
+	},
+	"doctor": {
+		"name": "Bác sĩ pháp y", "role": "Khám nghiệm cho cảnh sát",
+		"notes": [{"text": "Già, gầy, nói về cái chết như nói về thời tiết."}]
+	},
+	"alfred": {
+		"name": "Alfred Lee", "role": "Con trai cả",
+		"notes": [
+			{"text": "Sống cùng cha, trông coi việc nhà. Tận tuỵ và rất đau buồn."},
+			{"needs": ["st_alfred_alibi"], "text": "21:15 đang cãi nhau với Harry trong phòng ăn."}
+		]
+	},
+	"lydia": {
+		"name": "Lydia Lee", "role": "Vợ Alfred",
+		"notes": [
+			{"text": "Nhanh trí, duyên dáng. Làm các tiểu cảnh trong bồn đá ngoài sân hiên."},
+			{"needs": ["st_tressilian_lydia"], "text": "Ngay trước 21:15, Tressilian thấy một người mặc váy của bà bên cửa sổ phòng khách."}
+		]
+	},
+	"george": {
+		"name": "George Lee", "role": "Con trai thứ, nghị sĩ",
+		"notes": [
+			{"text": "Bệ vệ, thích diễn văn, tiếc tiền."},
+			{"needs": ["st_george_truth"], "text": "Gọi điện xong lúc 21:04. Mười một phút sau đó thì không chịu giải thích."}
+		]
+	},
+	"magdalene": {
+		"name": "Magdalene Lee", "role": "Vợ George",
+		"notes": [
+			{"text": "Trẻ, đẹp, lúc nào cũng như đang đứng trước ống kính."},
+			{"needs": ["st_magdalene_truth"], "text": "Nấp ở chỗ treo áo dưới cầu thang, chờ gọi lén cho một người đàn ông. Đang mắc nợ."}
+		]
+	},
+	"david": {
+		"name": "David Lee", "role": "Con trai, hoạ sĩ",
+		"notes": [
+			{"text": "Bỏ nhà đi từ khi mẹ mất. Chưa bao giờ tha thứ cho cha."},
+			{"needs": ["st_hilda_truth"], "text": "Chơi đàn một mình. Đã nói đỡ cho vợ."}
+		]
+	},
+	"hilda": {
+		"name": "Hilda Lee", "role": "Vợ David",
+		"notes": [
+			{"text": "Điềm tĩnh, tốt bụng, chỗ dựa của David."},
+			{"needs": ["st_hilda_truth"], "text": "21:15 đứng ngay trước cửa phòng Simeon. Không thấy ai đi ra."}
+		]
+	},
+	"harry": {
+		"name": "Harry Lee", "role": "Con trai, mới về sau nhiều năm",
+		"notes": [
+			{"text": "Lang bạt khắp nơi, thích trêu chọc. Cha gọi về dịp Giáng sinh."},
+			{"needs": ["st_harry_alibi"], "text": "21:15 đang cãi nhau với Alfred trong phòng ăn. Cùng Stephen phá cửa."}
+		]
+	},
+	"stephen": {
+		"name": "Stephen Farr", "role": "Khách từ Nam Phi",
+		"notes": [
+			{"text": "Tự giới thiệu là con trai ông Farr, bạn làm ăn cũ của Simeon."},
+			{"needs": ["st_stephen_grant|st_stephen_truth"], "text": "Tên thật là Stephen Grant. Mượn tên con trai ông Farr để được vào nhà."},
+			{"needs": ["st_stephen_truth"], "text": "Con ngoài giá thú của Simeon. Đến để nhìn mặt cha."}
+		]
+	},
+	"pilar": {
+		"name": "Pilar Estravados", "role": "Cháu ngoại, đến từ Tây Ban Nha",
+		"notes": [
+			{"text": "Con của Jennifer, cô con gái đã mất của Simeon. Đẹp, cảnh giác, nói thẳng."},
+			{"needs": ["st_pilar_truth"], "text": "21:15 mặc váy trắng, nấp trong hốc hai bức tượng gần phòng Simeon."},
+			{"needs": ["st_pilar_name"], "text": "Tên thật là Conchita Lopez. Mượn danh Pilar, người bạn đã chết ở Tây Ban Nha."}
+		]
+	},
+	"tressilian": {
+		"name": "Tressilian", "role": "Quản gia",
+		"notes": [{"text": "Gần bốn mươi năm trong nhà. Mắt đã kém."}]
+	},
+	"horbury": {
+		"name": "Horbury", "role": "Người hầu riêng của Simeon",
+		"notes": [
+			{"text": "Đi nhẹ, nói khẽ, hay nghe lỏm."},
+			{"needs": ["st_horbury_cinema"], "text": "Tối 24/12 đi xem phim với bạn gái, ở rạp ngay dưới dốc. Có người xác nhận."}
+		]
+	}
+}

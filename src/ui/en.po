@@ -1,0 +1,341 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/main.gd
+msgid "Manh mối mới"
+msgstr "New clue"
+
+#: src/main.gd
+msgid "Lời khai mới"
+msgstr "New statement"
+
+#: src/main.gd
+msgid "Tôi để ý thấy"
+msgstr "I noticed"
+
+#: src/main.gd; src/ui/notebook_view.gd
+msgid "Tôi ghép lại được"
+msgstr "What I put together"
+
+#: src/main.gd
+msgid "Chương %d"
+msgstr "Chapter %d"
+
+#: src/main.gd
+msgid "Bắt đầu"
+msgstr "Begin"
+
+#: src/main.gd; src/ui/case_select.tscn; src/ui/title_menu.tscn
+msgid "Tiếp tục"
+msgstr "Continue"
+
+#: src/main.gd
+msgid "Điều tra lại"
+msgstr "Investigate again"
+
+#: src/main.gd
+msgid "Manh mối và lời khai đã ghi: %d trên %d."
+msgstr "Clues and statements noted: %d of %d."
+
+#: src/main.gd
+msgid "Chưa lần nào chìa nhầm bằng chứng."
+msgstr "Not once was the wrong evidence shown."
+
+#: src/main.gd
+msgid "Chìa nhầm bằng chứng: %d lần."
+msgstr "Wrong evidence shown: %d."
+
+#: src/main.gd
+msgid "Chỉ đúng hung thủ ngay lần đầu."
+msgstr "The murderer was named at the first attempt."
+
+#: src/main.gd
+msgid "Buộc tội nhầm người: %d lần."
+msgstr "Wrong people accused: %d."
+
+#: src/main.gd
+msgid "Câu hỏi mới"
+msgstr "New question"
+
+#: src/flow/finale_flow.gd
+msgid "Đưa ra"
+msgstr "Put forward"
+
+#: src/flow/notebook_flow.gd
+msgid "Chọn %d mảnh trong sổ tay giúp tôi trả lời câu này."
+msgstr "Which pages of my notebook answer this? Pieces to choose: %d."
+
+#: src/flow/notebook_flow.gd
+msgid "Ghép lại"
+msgstr "Put together"
+
+#: src/flow/notebook_flow.gd
+msgid "Không mảnh nào giúp được tôi ở đây."
+msgstr "None of these helps me here."
+
+#: src/flow/notebook_flow.gd
+msgid "%d trong %d mảnh là đúng chỗ. Còn lại thì chưa."
+msgstr "Pieces in their right place: %d of %d. Not yet the rest."
+
+#: src/flow/talk_flow.gd
+msgid "Tạm biệt."
+msgstr "Goodbye."
+
+#: src/flow/talk_flow.gd
+msgid "Chất vấn: %s"
+msgstr "Challenge: %s"
+
+#: src/flow/talk_flow.gd
+msgid "Tôi có bằng chứng ngược lại"
+msgstr "I have proof to the contrary"
+
+#: src/flow/talk_flow.gd; src/ui/piece_picker.tscn
+msgid "Chìa ra"
+msgstr "Show this"
+
+#: src/ui/case_select.gd
+msgid "Bỏ ván đang chơi và điều tra lại từ đầu?"
+msgstr "Give up the present inquiry and begin again from the start?"
+
+#: src/ui/case_select.gd
+msgid "Chơi lại từ “%s”? Những gì tìm ra từ đó trở đi sẽ ghi lại từ đầu."
+msgstr "Play again from ‘%s’? Everything found from there on will be written afresh."
+
+#: src/ui/inspector_view.gd
+msgid "Vuốt để xoay"
+msgstr "Swipe to turn"
+
+#: src/ui/notebook_view.gd
+msgid "Hiện trường và đồ vật"
+msgstr "Rooms and objects"
+
+#: src/ui/notebook_view.gd
+msgid "Điều tôi nhận thấy"
+msgstr "What I noticed"
+
+#: src/ui/notebook_view.gd
+msgid "Chưa có gì. Hãy đi quanh nhà, chạm vào những chỗ có vòng sáng."
+msgstr "Nothing yet. I must walk about the house, and touch whatever has a ring of light."
+
+#: src/ui/notebook_view.gd
+msgid "Chưa ai khai gì. Tôi phải nói chuyện với họ."
+msgstr "No one has told me anything yet. I must talk to them."
+
+#: src/ui/notebook_view.gd
+msgid "Lúc này ở: %s"
+msgstr "Now in: %s"
+
+#: src/ui/notebook_view.gd
+msgid "Đã khai"
+msgstr "Has stated"
+
+#: src/ui/notebook_view.gd
+msgid "đã bị lật"
+msgstr "disproved"
+
+#: src/ui/notebook_view.gd
+msgid "Có dính tới người này"
+msgstr "Concerning this person"
+
+#: src/ui/notebook_view.gd
+msgid "Câu hỏi còn treo"
+msgstr "Questions still open"
+
+#: src/ui/notebook_view.gd
+msgid "Đã suy ra"
+msgstr "Answered"
+
+#: src/ui/notebook_view.gd
+msgid "Chưa có câu hỏi nào đáng ghi lại."
+msgstr "There is no question worth writing down yet."
+
+#: src/ui/notebook_view.gd
+msgid "Chưa biết được giờ giấc nào chắc chắn."
+msgstr "I am not yet sure of a single time."
+
+#: src/ui/notebook_view.gd
+msgid "ĐÃ BỊ LẬT"
+msgstr "DISPROVED"
+
+#: src/ui/notebook_view.gd
+msgid "Cầm lên xem"
+msgstr "Take a closer look"
+
+#: src/ui/notebook_view.gd
+msgid "Ghép từ"
+msgstr "Put together from"
+
+#: src/ui/notebook_view.gd
+msgid "Có dính tới"
+msgstr "Concerning"
+
+#: src/ui/notebook_view.gd
+msgid "ĐÃ GIẢI"
+msgstr "SOLVED"
+
+#: src/ui/notebook_view.gd
+msgid "Dựa vào"
+msgstr "Resting on"
+
+#: src/ui/notebook_view.gd
+msgid "Vậy tôi kết luận:"
+msgstr "Therefore I conclude:"
+
+#: src/ui/notebook_view.gd
+msgid "Tôi cần %d mảnh ghép lại với nhau."
+msgstr "I need %d pieces that fit together."
+
+#: src/ui/notebook_view.gd
+msgid "Tôi cần đúng %d mảnh."
+msgstr "I need just %d piece."
+
+#: src/ui/notebook_view.gd
+msgid "Chọn mảnh ghép"
+msgstr "Choose pieces"
+
+#: src/ui/notebook_view.gd
+msgid "Gợi ý"
+msgstr "Hint"
+
+#: src/ui/piece_picker.gd
+msgid "Chạm vào một mảnh để xem."
+msgstr "Tap a piece to read it."
+
+#: src/ui/suspect_picker.gd; src/ui/suspect_picker.tscn
+msgid "Buộc tội"
+msgstr "Accuse"
+
+#: src/ui/suspect_picker.gd
+msgid "Buộc tội %s"
+msgstr "Accuse %s"
+
+#: src/ui/calendar_card.tscn
+msgid "THÁNG MƯỜI HAI"
+msgstr "DECEMBER"
+
+#: src/ui/case_folder.tscn; src/ui/ending_view.tscn
+msgid "Đã phá án"
+msgstr "Case solved"
+
+#: src/ui/case_select.tscn
+msgid "Hồ sơ vụ án"
+msgstr "Case files"
+
+#: src/ui/case_select.tscn
+msgid "Điều tra lại từ đầu"
+msgstr "Begin again from the start"
+
+#: src/ui/case_select.tscn; src/ui/piece_picker.tscn
+msgid "Thôi"
+msgstr "Back"
+
+#: src/ui/case_select.tscn
+msgid "Đồng ý"
+msgstr "Yes"
+
+#: src/ui/credibility_row.tscn
+msgid "Uy tín"
+msgstr "Reputation"
+
+#: src/ui/ending_view.tscn
+msgid "Vụ án khép lại"
+msgstr "The case is closed"
+
+#: src/ui/ending_view.tscn
+msgid "Cất hồ sơ"
+msgstr "Put the file away"
+
+#: src/ui/film_view.tscn; src/ui/story_view.tscn
+msgid "Bỏ qua"
+msgstr "Skip"
+
+#: src/ui/inspector_view.tscn; src/ui/piece_picker.tscn
+msgid "Vật chứng"
+msgstr "Evidence"
+
+#: src/ui/inspector_view.tscn
+msgid "Đặt lại"
+msgstr "Reset"
+
+#: src/ui/notebook_view.tscn
+msgid "Manh mối"
+msgstr "Clues"
+
+#: src/ui/notebook_view.tscn; src/ui/piece_picker.tscn
+msgid "Lời khai"
+msgstr "Statements"
+
+#: src/ui/notebook_view.tscn
+msgid "Nhân vật"
+msgstr "People"
+
+#: src/ui/notebook_view.tscn
+msgid "Suy luận"
+msgstr "Deductions"
+
+#: src/ui/notebook_view.tscn
+msgid "Giờ giấc"
+msgstr "Timetable"
+
+#: src/ui/options_panel.tscn; src/ui/pause_view.tscn; src/ui/title_menu.tscn
+msgid "Cài đặt"
+msgstr "Settings"
+
+#: src/ui/options_panel.tscn
+msgid "Ngôn ngữ"
+msgstr "Language"
+
+#: src/ui/options_panel.tscn
+msgid "Âm lượng"
+msgstr "Volume"
+
+#: src/ui/options_panel.tscn
+msgid "Nhạc"
+msgstr "Music"
+
+#: src/ui/options_panel.tscn
+msgid "Cỡ chữ"
+msgstr "Text size"
+
+#: src/ui/options_panel.tscn
+msgid "Độ nhạy khi xoay"
+msgstr "Look speed"
+
+#: src/ui/options_panel.tscn
+msgid "Giảm chuyển động (đỡ chóng mặt)"
+msgstr "Reduce motion (easier on the eyes)"
+
+#: src/ui/options_panel.tscn
+msgid "Xong"
+msgstr "Done"
+
+#: src/ui/pause_view.tscn
+msgid "Điều tra tiếp"
+msgstr "Resume"
+
+#: src/ui/pause_view.tscn
+msgid "Lưu và rời vụ án"
+msgstr "Save and leave"
+
+#: src/ui/piece_picker.tscn
+msgid "Tất cả"
+msgstr "All"
+
+#: src/ui/piece_picker.tscn
+msgid "Suy nghĩ"
+msgstr "Thoughts"
+
+#: src/ui/story_view.tscn
+msgid "Buộc tội lại"
+msgstr "Accuse again"
+
+#: src/ui/title_menu.tscn
+msgid "Hercule Poirot điều tra, theo tiểu thuyết của Agatha Christie"
+msgstr "Hercule Poirot investigates, after the novel by Agatha Christie"
+
+#: src/ui/title_menu.tscn
+msgid "Chọn vụ án"
+msgstr "Choose a case"

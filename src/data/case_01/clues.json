@@ -1,0 +1,91 @@
+{
+	"cl_body": {
+		"acts": ["act_2"], "name": "Simeon Lee", "at": [-8.95, 4.25, 4.55], "size": [1.2, 0.6, 2.0],
+		"view": {"at": [-11.2, 5.8, 4.3], "look": [-9.0, 4.2, 4.6], "fov": 46},
+		"lines": ["Simeon Lee nằm dưới tấm khăn trắng. Một ông già nhỏ thó trong áo choàng xanh.", "Triệu bạc trong tay, mà chết trên sàn, trước lò sưởi nhà mình."]
+	},
+	"cl_furniture": {
+		"acts": ["act_2"], "name": "Đồ đạc đổ", "at": [-9.75, 4.45, 6.35], "size": [2.6, 1.0, 1.6],
+		"view": {"at": [-11.7, 5.6, 4.3], "look": [-9.6, 4.35, 6.6], "fov": 58},
+		"lines": ["Bàn gỗ dái ngựa. Phải hai người đàn ông khoẻ mới nhấc nổi.", "Vậy mà tất cả đổ dồn thành đống, và đều ngả về phía cửa sổ."],
+		"gives": ["ev_furniture"]
+	},
+	"cl_blood": {
+		"acts": ["act_2"], "name": "Vũng máu", "at": [-10.05, 4.06, 5.1], "size": [0.9, 0.4, 1.4],
+		"view": {"at": [-10.4, 4.38, 6.12], "look": [-9.68, 3.9, 5.5], "fov": 48},
+		"lines": ["Lạy Chúa. Nhiều máu quá.", "Bắn cả lên bàn ghế. Vẫn ướt, vẫn đỏ tươi.", "Đã gần một giờ rồi. Máu đáng ra phải đông lại chứ."],
+		"gives": ["ev_blood"]
+	},
+	"cl_window": {
+		"acts": ["act_2"], "name": "Cửa sổ", "at": [-9.6, 5.35, 7.9], "size": [1.5, 1.6, 0.5],
+		"view": {"at": [-10.9, 5.75, 6.0], "look": [-9.6, 4.98, 8.0], "fov": 40},
+		"lines": ["Cửa sổ này bị vít cứng, hở chừng năm phân ở dưới. Một con mèo cũng khó chui lọt.", "Nhưng trên bậu có hai vết hằn mảnh. Một sợi dây đã chạy qua đây."],
+		"gives": ["ev_window"]
+	},
+	"cl_safe": {
+		"acts": ["act_2"], "name": "Két sắt", "at": [-7.75, 4.5, 7.55], "size": [0.9, 1.0, 0.9],
+		"view": {"at": [-8.7, 5.45, 5.3], "look": [-7.75, 4.55, 7.6], "fov": 48},
+		"lines": ["Két sắt của Simeon. Thanh tra đã mở nó, bằng mã số chép trong quyển sổ tay của ông cụ.", "Bên trong chỉ còn một cái túi da rỗng, và một bản di chúc cũ mười lăm năm.", "Không có vết cạy nào. Kẻ lấy kim cương cũng biết mã số. Hoặc chính ông cụ đã mở cho khách xem."],
+		"gives": ["ev_safe"]
+	},
+	"cl_statues": {
+		"acts": ["act_2", "act_3", "act_4a"], "name": "Hai bức tượng", "at": [-10.0, 5.2, -0.9], "size": [1.3, 2.4, 1.9],
+		"view": {"at": [-12.3, 5.6, -0.9], "look": [-10.0, 5.25, -0.9], "fov": 55},
+		"lines": ["Hai bức tượng cẩm thạch trắng, trong một hốc tường tối.", "Trong ánh nến, trông như hai người đang nín thở đứng đợi."],
+		"gives": ["ob_statues"]
+	},
+	"cl_sponge": {
+		"acts": ["act_3"], "needs": ["ev_fake"], "name": "Túi đựng bọt biển", "at": [-16.0, 4.95, 7.45], "size": [0.6, 0.6, 0.6],
+		"view": {"at": [-14.9, 5.5, 6.7], "look": [-16.0, 4.9, 7.45], "fov": 34},
+		"lines": ["Túi đựng bọt biển của Simeon. Cao su màu hồng.", "Một góc bị cắt mất. Vết cắt còn mới tinh."],
+		"gives": ["ev_sponge"], "inspect": "ev_sponge"
+	},
+	"cl_pebbles": {
+		"acts": ["act_3"], "name": "Tiểu cảnh Biển Chết", "at": [15.2, 0.65, -20.35], "size": [1.4, 0.8, 1.4],
+		"view": {"at": [15.2, 1.35, -19.45], "look": [15.28, 0.52, -20.2], "fov": 44},
+		"lines": ["Biển Chết của Lydia. Biển bằng gương, bờ bằng sỏi.", "Tôi cho tay vào đám sỏi. Vài viên lạnh hơn, và trơn như bôi mỡ.", "Không phải sỏi. Kim cương thô. Cả một gia tài nằm trong chậu đá."],
+		"gives": ["ev_pebbles"], "inspect": "ev_pebbles"
+	},
+	"cl_portrait": {
+		"acts": ["act_4a", "act_4b"], "name": "Chân dung Simeon trẻ", "at": [-6.75, 1.98, -11.3], "size": [0.5, 1.5, 1.2],
+		"not": ["ev_portrait"],
+		"view": {"at": [-5.35, 1.8, -11.3], "look": [-6.9, 1.95, -11.3], "fov": 52},
+		"lines": ["Simeon Lee, hồi còn trẻ. Sống mũi cao, quai hàm dài, đầu hơi ngửa ra sau.", "Cứ như Harry mười năm trước."],
+		"gives": ["ev_portrait"], "picture": "portrait_simeon"
+	},
+	"cl_moustache": {
+		"acts": ["act_4b"], "needs": ["has_moustache", "ev_portrait"], "not": ["ev_moustache"], "name": "Ướm bộ ria lên tranh", "at": [-6.75, 1.98, -11.3], "size": [0.5, 1.5, 1.2],
+		"view": {"at": [-5.35, 1.8, -11.3], "look": [-6.9, 1.95, -11.3], "fov": 52},
+		"lines": ["Tôi giơ bộ ria lên, ngay dưới sống mũi của người trong tranh.", "Không còn là Harry nữa. Khuôn mặt này, tôi gặp mỗi ngày trong nhà."],
+		"gives": ["ev_moustache"], "picture": "portrait_moustache"
+	},
+	"cl_jennifer": {
+		"acts": ["act_4a"], "not": ["ob_jennifer"], "name": "Chân dung Jennifer", "at": [-6.75, 1.98, -9.2], "size": [0.5, 1.3, 1.0],
+		"view": {"at": [-5.4, 1.8, -9.2], "look": [-6.9, 1.95, -9.2], "fov": 48},
+		"lines": ["Jennifer Lee, hồi mười chín tuổi. Tóc vàng óng, mắt xanh, đang cười.", {"who": "pilar", "face": "smile", "text": "Mẹ tôi đấy! Ông xem, tôi có ảnh bà trong mặt dây chuyền này. Còn bên kia là cha tôi."}, ["P", "Một người đẹp trai. Tóc đen, mắt xanh. Người Tây Ban Nha mắt xanh thì tôi ít gặp."], {"who": "pilar", "face": "calm", "text": "Trên miền bắc cũng có. Với lại bà nội tôi là người Ireland."}, "Hai đôi mắt xanh, trong cùng một mặt dây chuyền. Tôi nhìn sang mắt Pilar. Màu nâu."],
+		"gives": ["ob_jennifer"]
+	},
+	"cl_jennifer_again": {
+		"acts": ["act_4a", "act_4b"], "needs": ["ob_jennifer|act_4b"], "name": "Chân dung Jennifer", "at": [-6.75, 1.98, -9.2], "size": [0.5, 1.3, 1.0],
+		"view": {"at": [-5.4, 1.8, -9.2], "look": [-6.9, 1.95, -9.2], "fov": 48},
+		"lines": ["Jennifer Lee, mẹ của Pilar. Tóc vàng, mắt xanh.", "Pilar có cho tôi xem mặt dây chuyền: người cha trong ảnh cũng mắt xanh.", "Vậy mà mắt Pilar màu nâu."],
+		"gives": ["ob_jennifer"]
+	},
+	"cl_mother": {
+		"acts": ["act_4a", "act_4b"], "name": "Chân dung bà Lee", "at": [-6.75, 1.98, -13.4], "size": [0.5, 1.3, 1.0],
+		"view": {"at": [-5.4, 1.8, -13.4], "look": [-6.9, 1.95, -13.4], "fov": 48},
+		"lines": ["Vợ của Simeon. Khuôn mặt dài hiền hậu, mắt xanh dịu dàng.", "Alfred và David giống bà. Harry thì không."]
+	},
+	"cl_test": {
+		"acts": ["act_4a"], "needs": ["test_ready"], "not": ["ev_scream_test"], "name": "Hét thử một tiếng", "at": [-11.6, 5.3, 5.0], "size": [1.6, 1.6, 1.6],
+		"view": {"at": [-11.8, 5.62, 3.0], "look": [-10.4, 5.3, 7.0], "fov": 60},
+		"lines": ["Tôi chỉnh lại cà vạt. Hít một hơi thật sâu.", {"sound": "poirot_scream", "text": "Và hét."}, "Rất lâu sau, thanh tra Sugden từ đầu kia của nhà đi sang.", {"who": "sugden", "face": "calm", "text": "Ông đã hét chưa, thưa ông? Tôi có nghe thấy gì đâu."}, ["P", "Cảm ơn thanh tra. Ông vừa nói đúng điều tôi muốn nghe."]],
+		"gives": ["ev_scream_test"]
+	},
+	"cl_ball": {
+		"acts": ["act_4b"], "needs": ["ball_trap"], "name": "Quả cầu đá", "at": [15.05, 4.17, -5.05], "size": [0.6, 0.6, 0.6],
+		"view": {"at": [14.3, 5.0, -5.0], "look": [15.1, 4.15, -5.05], "fov": 34},
+		"lines": ["Một trong hai quả cầu đá ở cửa trước. Nặng đủ để vỡ sọ.", "Nó được đặt chênh vênh trên cánh cửa, đợi người đẩy cửa bước vào."],
+		"gives": ["ev_ball"]
+	}
+}

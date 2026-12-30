@@ -1,0 +1,252 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://src/ui/manor_theme.tres" id="1_manor_theme"]
+[ext_resource type="Script" path="res://src/ui/options_panel.gd" id="2_options_panel"]
+[ext_resource type="Texture2D" path="res://src/ui/art/radio.webp" id="3_radio"]
+
+
+[node name="OptionsPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+theme = ExtResource("1_manor_theme")
+visible = false
+script = ExtResource("2_options_panel")
+mouse_filter = 0
+
+[node name="Dark" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+color = Color(0.032, 0.018, 0.013, 1)
+
+[node name="Fit" type="AspectRatioContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+ratio = 1.7778
+
+[node name="Radio" type="TextureRect" parent="Fit"]
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+texture = ExtResource("3_radio")
+
+[node name="Rows" type="VBoxContainer" parent="Fit/Radio"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.374
+anchor_top = 0.118
+anchor_right = 0.934
+anchor_bottom = 0.885
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Fit/Radio/Rows"]
+layout_mode = 2
+mouse_filter = 2
+horizontal_alignment = 1
+text = "Cài đặt"
+theme_type_variation = &"InkTitle"
+
+[node name="LanguageRow" type="HBoxContainer" parent="Fit/Radio/Rows"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="Caption" type="Label" parent="Fit/Radio/Rows/LanguageRow"]
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.82
+autowrap_mode = 3
+size_flags_vertical = 4
+theme_override_constants/line_spacing = -4
+text = "Ngôn ngữ"
+theme_type_variation = &"InkLabel"
+
+[node name="Languages" type="HBoxContainer" parent="Fit/Radio/Rows/LanguageRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 12
+
+[node name="Vietnamese" type="Button" parent="Fit/Radio/Rows/LanguageRow/Languages"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 54)
+text = "Tiếng Việt"
+size_flags_horizontal = 3
+toggle_mode = true
+auto_translate_mode = 2
+theme_type_variation = &"DialButton"
+
+[node name="English" type="Button" parent="Fit/Radio/Rows/LanguageRow/Languages"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 54)
+text = "English"
+size_flags_horizontal = 3
+toggle_mode = true
+auto_translate_mode = 2
+theme_type_variation = &"DialButton"
+
+[node name="VolumeRow" type="HBoxContainer" parent="Fit/Radio/Rows"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="Caption" type="Label" parent="Fit/Radio/Rows/VolumeRow"]
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.82
+autowrap_mode = 3
+size_flags_vertical = 4
+theme_override_constants/line_spacing = -4
+text = "Âm lượng"
+theme_type_variation = &"InkLabel"
+
+[node name="Volume" type="HSlider" parent="Fit/Radio/Rows/VolumeRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+custom_minimum_size = Vector2(0, 56)
+theme_type_variation = &"DialSlider"
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+value = 1.0
+ticks_on_borders = true
+
+[node name="MusicRow" type="HBoxContainer" parent="Fit/Radio/Rows"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="Caption" type="Label" parent="Fit/Radio/Rows/MusicRow"]
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.82
+autowrap_mode = 3
+size_flags_vertical = 4
+theme_override_constants/line_spacing = -4
+text = "Nhạc"
+theme_type_variation = &"InkLabel"
+
+[node name="Music" type="HSlider" parent="Fit/Radio/Rows/MusicRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+custom_minimum_size = Vector2(0, 56)
+theme_type_variation = &"DialSlider"
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+value = 1.0
+ticks_on_borders = true
+
+[node name="TextScaleRow" type="HBoxContainer" parent="Fit/Radio/Rows"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="Caption" type="Label" parent="Fit/Radio/Rows/TextScaleRow"]
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.82
+autowrap_mode = 3
+size_flags_vertical = 4
+theme_override_constants/line_spacing = -4
+text = "Cỡ chữ"
+theme_type_variation = &"InkLabel"
+
+[node name="TextScale" type="HSlider" parent="Fit/Radio/Rows/TextScaleRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+custom_minimum_size = Vector2(0, 56)
+theme_type_variation = &"DialSlider"
+min_value = 0.9
+max_value = 1.3
+step = 0.1
+value = 1.0
+ticks_on_borders = true
+
+[node name="LookSpeedRow" type="HBoxContainer" parent="Fit/Radio/Rows"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="Caption" type="Label" parent="Fit/Radio/Rows/LookSpeedRow"]
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.82
+autowrap_mode = 3
+size_flags_vertical = 4
+theme_override_constants/line_spacing = -4
+text = "Độ nhạy khi xoay"
+theme_type_variation = &"InkLabel"
+
+[node name="LookSpeed" type="HSlider" parent="Fit/Radio/Rows/LookSpeedRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+custom_minimum_size = Vector2(0, 56)
+theme_type_variation = &"DialSlider"
+min_value = 0.5
+max_value = 2.0
+step = 0.1
+value = 1.0
+ticks_on_borders = true
+
+[node name="ReduceMotion" type="CheckButton" parent="Fit/Radio/Rows"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 54)
+theme_type_variation = &"DialSwitch"
+text = "Giảm chuyển động (đỡ chóng mặt)"
+
+[node name="DoneButton" type="Button" parent="Fit/Radio/Rows"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(220, 56)
+text = "Xong"
+size_flags_horizontal = 4
+theme_type_variation = &"DialButton"

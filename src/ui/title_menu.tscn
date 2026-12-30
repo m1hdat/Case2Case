@@ -1,0 +1,158 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://src/ui/manor_theme.tres" id="1_manor_theme"]
+[ext_resource type="Script" path="res://src/ui/title_menu.gd" id="2_title_menu"]
+[ext_resource type="Texture2D" path="res://src/ui/pictures/story/title.webp" id="3_title"]
+[ext_resource type="Texture2D" path="res://src/ui/art/logo_vi.webp" id="4_logo_vi"]
+[ext_resource type="PackedScene" path="res://src/ui/options_panel.tscn" id="5_options_panel"]
+
+[sub_resource type="Gradient" id="Gradient_1"]
+offsets = PackedFloat32Array(0, 0.45, 1)
+colors = PackedColorArray(0.022, 0.013, 0.01, 0.94, 0.022, 0.013, 0.01, 0.58, 0.022, 0.013, 0.01, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2"]
+width = 64
+height = 64
+fill = 0
+fill_from = Vector2(0, 0.6)
+fill_to = Vector2(0.82, 0.42)
+gradient = SubResource("Gradient_1")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_note"]
+content_margin_left = 45.0
+
+[node name="TitleMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+theme = ExtResource("1_manor_theme")
+visible = false
+script = ExtResource("2_title_menu")
+clip_contents = true
+
+[node name="Picture" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+expand_mode = 1
+texture = ExtResource("3_title")
+stretch_mode = 6
+
+[node name="Shade" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+expand_mode = 1
+texture = SubResource("GradientTexture2D_2")
+
+[node name="Column" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 1.0
+offset_left = 72.0
+offset_top = 60.0
+offset_right = 760.0
+offset_bottom = -24.0
+mouse_filter = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="Logo" type="TextureRect" parent="Column"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(560, 270)
+size_flags_horizontal = 0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+texture = ExtResource("4_logo_vi")
+
+[node name="Subtitle" type="Label" parent="Column"]
+layout_mode = 2
+mouse_filter = 2
+text = "Hercule Poirot điều tra, theo tiểu thuyết của Agatha Christie"
+theme_type_variation = &"SmallLabel"
+
+[node name="Gap" type="Control" parent="Column"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 20)
+mouse_filter = 2
+
+[node name="Buttons" type="VBoxContainer" parent="Column"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 2
+
+[node name="ContinueButton" type="Button" parent="Column/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(430, 64)
+text = "Tiếp tục"
+alignment = 0
+theme_type_variation = &"MenuLine"
+
+[node name="ContinueNote" type="Label" parent="Column/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_spacing = 0
+text = " "
+theme_type_variation = &"HintLabel"
+theme_override_styles/normal = SubResource("StyleBoxEmpty_note")
+
+[node name="CasesButton" type="Button" parent="Column/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(430, 64)
+text = "Chọn vụ án"
+alignment = 0
+theme_type_variation = &"MenuLine"
+
+[node name="OptionsButton" type="Button" parent="Column/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(430, 64)
+text = "Cài đặt"
+alignment = 0
+theme_type_variation = &"MenuLine"
+
+[node name="Options" parent="." instance=ExtResource("5_options_panel")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0

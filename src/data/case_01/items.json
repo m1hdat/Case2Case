@@ -1,0 +1,21 @@
+{
+	"ev_key": {
+		"model": "key", "rotation": [18, 34, 10],
+		"hint": "Vuốt để xoay. Xem kỹ cả hai đầu chìa.",
+		"detail": {"toward": [1, 0, 0], "dot": 0.42, "at": [0.5, 0, 0], "text": "Ở đầu chìa có những vết xước mờ, còn mới. Có thứ gì cứng đã kẹp chặt lấy nó."},
+		"gives": ["ev_key"]
+	},
+	"ev_fake": {
+		"model": "fake", "rotation": [28, -18, 6],
+		"hint": "Vuốt để xoay"
+	},
+	"ev_sponge": {
+		"model": "sponge_bag", "scale": 0.88, "rotation": [8, 42, 0],
+		"hint": "Vuốt để xoay",
+		"detail": {"toward": [0.62, -0.5, 0.6], "dot": 0.72, "at": [0.22, -0.3, 0], "text": "Góc này bị cắt mất, một nhát thẳng. Vết cắt còn mới tinh."}
+	},
+	"ev_pebbles": {
+		"model": "diamonds", "rotation": [38, -20, 0],
+		"hint": "Vuốt để xoay"
+	}
+}

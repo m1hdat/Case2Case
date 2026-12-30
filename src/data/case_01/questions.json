@@ -1,0 +1,293 @@
+{
+	"Q1": {
+		"name": "Cuộc vật lộn giả",
+		"text": "Sao một ông già yếu mà đồ nặng đổ nhiều đến thế?",
+		"opens": [
+			"ev_furniture"
+		],
+		"needs": [
+			"ev_furniture",
+			"st_doctor",
+			"ev_window"
+		],
+		"hints": [
+			{
+				"until": "st_doctor",
+				"text": "Người chết có đủ sức chống cự như vậy không? Hãy hỏi người vừa khám cho ông ấy."
+			},
+			{
+				"until": "ev_window",
+				"text": "Đồ đạc ngả về cửa sổ hở. Tôi nên xem kỹ cái cửa sổ ấy."
+			}
+		],
+		"options": [
+			{
+				"text": "Simeon khoẻ hơn mọi người nghĩ, và đã chống cự quyết liệt.",
+				"reply": "Bác sĩ nói một đứa trẻ cũng xô ngã được ông ấy. Không, không phải thế."
+			},
+			{
+				"text": "Không hề có vật lộn. Ai đó đứng bên ngoài, kéo đổ đồ đạc bằng dây luồn qua khe cửa sổ.",
+				"right": true,
+				"reply": "Một cuộc vật lộn không có người vật lộn. Ai đó muốn cả nhà nghe thấy nó."
+			},
+			{
+				"text": "Hung thủ xô bàn ghế để chặn cửa trong lúc bỏ trốn.",
+				"reply": "Đồ đạc nằm phía cửa sổ, chẳng chặn cái cửa ra vào nào cả."
+			}
+		],
+		"solved": "Không có cuộc vật lộn nào. Đồ đạc bị kéo đổ bằng dây, từ bên ngoài cửa sổ."
+	},
+	"Q2": {
+		"name": "Máu được thêm vào",
+		"text": "Sao máu nhiều thế, mà gần một giờ rồi vẫn chưa đông?",
+		"opens": [
+			"ev_blood"
+		],
+		"needs": [
+			"ev_blood",
+			"st_doctor",
+			"st_lydia_blood"
+		],
+		"hints": [
+			{
+				"until": "st_doctor",
+				"text": "Vết thương ấy đáng ra phải chảy máu thế nào, và bao lâu thì đông? Bác sĩ biết."
+			},
+			{
+				"until": "st_lydia_blood",
+				"text": "Tôi chưa hỏi Lydia ở phòng khách. Bà ấy đã nhìn thấy vũng máu."
+			}
+		],
+		"options": [
+			{
+				"text": "Trong phòng còn một người nữa bị thương.",
+				"reply": "Tôi đã nhìn cả nhà. Không ai có lấy một vết xước."
+			},
+			{
+				"text": "Simeon mắc bệnh máu khó đông.",
+				"reply": "Nếu vậy thì bác sĩ đã nói với tôi rồi."
+			},
+			{
+				"text": "Có người đổ thêm máu khác vào, thứ máu đã được làm cho không đông lại.",
+				"right": true,
+				"reply": "Đúng. Máu ấy không chỉ của một mình Simeon. Người ta cần một cảnh tượng thật tươi."
+			}
+		],
+		"solved": "Có người đổ thêm máu động vật pha chất chống đông, để cái chết trông như vừa xảy ra."
+	},
+	"Q4": {
+		"name": "Khoá cửa từ bên ngoài",
+		"text": "Cửa khoá trái, chìa nằm bên trong. Hung thủ ra bằng cách nào?",
+		"opens": [
+			"st_johnson_door"
+		],
+		"needs": [
+			"ev_key"
+		],
+		"hints": [
+			{
+				"until": "ev_key",
+				"text": "Mọi thứ bắt đầu từ ổ khoá. Hãy cầm chìa khoá lên, xoay cho kỹ, nhìn phía đầu chìa."
+			}
+		],
+		"options": [
+			{
+				"text": "Simeon tự khoá cửa trước khi chết.",
+				"reply": "Vậy những vết xước còn mới ở đầu chìa từ đâu ra?"
+			},
+			{
+				"text": "Hung thủ đứng ngoài, dùng kìm nhỏ kẹp vào đầu chìa rồi xoay.",
+				"right": true,
+				"reply": "Một cái kìm mảnh, một cái xoay tay. Căn phòng khoá kín chỉ là trò ảo thuật cũ."
+			},
+			{
+				"text": "Hung thủ có một chìa khoá thứ hai.",
+				"reply": "Chìa này đang cắm trong ổ. Một chìa thứ hai không thể tra vào."
+			}
+		],
+		"solved": "Khoá từ ngoài bằng kìm kẹp vào đầu chìa. Hung thủ đã rời phòng một cách bình thường."
+	},
+	"Q7": {
+		"name": "Khuôn mặt của Simeon",
+		"text": "Ai trong nhà này mang nét của Simeon?",
+		"opens": [
+			"ev_portrait"
+		],
+		"needs": [
+			"ev_portrait",
+			"ev_moustache",
+			"st_tressilian_same",
+			"ev_gestures"
+		],
+		"hints": [
+			{
+				"until": "st_tressilian_same",
+				"text": "Lão quản gia mắt kém lại thấy một điều rất lạ khi mở cửa đón khách."
+			},
+			{
+				"until": "ev_moustache",
+				"text": "Bộ ria mua ở làng để làm gì, nếu không ướm lên bức chân dung?"
+			},
+			{
+				"until": "ev_gestures",
+				"text": "Có những người cùng một thói quen: vuốt quai hàm khi nghĩ. Tôi cần đủ ba người."
+			}
+		],
+		"options": [
+			{
+				"text": "Chỉ có Harry.",
+				"reply": "Harry thì ai cũng thấy. Nhưng bộ ria đâu phải dành cho Harry."
+			},
+			{
+				"text": "Harry, Stephen, và cả Sugden. Sugden là con trai của Simeon.",
+				"right": true,
+				"reply": "Ba người, một khuôn mặt. Và một trong ba người ấy là cảnh sát."
+			},
+			{
+				"text": "Alfred và David.",
+				"reply": "Hai người ấy giống mẹ. Bức tranh của bà treo ngay bên cạnh."
+			}
+		],
+		"solved": "Harry, Stephen và Sugden cùng mang nét của Simeon. Sugden là đứa con ông không bao giờ thừa nhận."
+	},
+	"Q6": {
+		"name": "Vụ trộm chỉ có một nhân chứng",
+		"text": "Chuyện mất kim cương dựa vào lời của ai?",
+		"opens": [
+			"ev_pebbles",
+			"act_4a"
+		],
+		"needs": [
+			"st_sugden_diamonds",
+			"st_family_diamonds",
+			"ev_pebbles",
+			"ev_station_call"
+		],
+		"hints": [
+			{
+				"until": "st_family_diamonds",
+				"text": "Hãy hỏi Alfred, Lydia, George và Magdalene: có ai nghe ông cụ nói mất kim cương không?"
+			},
+			{
+				"until": "asked_exchange",
+				"text": "Horbury nghe được cuộc điện thoại 17:10, nhưng không biết ai gọi cho ai. Tổng đài thì phải biết. Tôi sẽ nhờ đại tá hỏi."
+			},
+			{
+				"until": "ev_station_call",
+				"text": "Tổng đài hẹn 27/12 trả lời về cuộc gọi lúc 17:10. Đại tá Johnson sẽ giữ tờ phiếu."
+			},
+			{
+				"text": "Kim cương vẫn còn đây. Vậy ai là người đầu tiên nói chúng bị mất?"
+			}
+		],
+		"options": [
+			{
+				"text": "Dựa vào lời Horbury, người nghe lỏm cuộc điện thoại.",
+				"reply": "Horbury chỉ nghe được một nửa câu chuyện, và không biết đầu dây bên kia là ai."
+			},
+			{
+				"text": "Dựa vào lời của cả nhà.",
+				"reply": "Bốn người, bốn lần lắc đầu. Không ai nghe Simeon nói gì."
+			},
+			{
+				"text": "Chỉ dựa vào lời của Sugden.",
+				"right": true,
+				"reply": "Bỏ lời của thanh tra đi, thì chẳng còn vụ trộm nào cả. Và chính ông ta là người nhấc máy gọi trước."
+			}
+		],
+		"solved": "Chỉ có Sugden nói Simeon báo mất kim cương, và cuộc gọi 17:10 cũng do ông ta gọi tới. Ông ta tự tay lấy kim cương, rồi giấu vào Biển Chết."
+	},
+	"Q3": {
+		"name": "Tiếng thét giả",
+		"text": "Tiếng thét từ đâu ra, và ai đã tráo vật chứng?",
+		"opens": [
+			"st_pilar_balloon"
+		],
+		"needs": [
+			"ev_screams",
+			"st_pilar_balloon",
+			"ev_fake",
+			"ev_sponge"
+		],
+		"hints": [
+			{
+				"until": "ev_screams",
+				"text": "Năm người tả tiếng thét, năm cách khác nhau. Không ai nói đó là giọng Simeon."
+			},
+			{
+				"until": "ev_sponge",
+				"text": "Mẩu cao su Sugden đưa cho tôi được cắt từ thứ gì trong phòng Simeon?"
+			},
+			{
+				"text": "Pilar nói thứ cô nhặt được giống quả bóng bay vừa nổ."
+			},
+			{
+				"text": "Mẩu Pilar nhặt được thì mỏng và nhăn. Mẩu Sugden đưa cho tôi lại dày và phẳng."
+			}
+		],
+		"options": [
+			{
+				"text": "Simeon thét lúc bị giết. Chuyện quả bóng là do Pilar bịa ra.",
+				"reply": "Nếu Pilar bịa, thì ai đã cắt cái túi đựng bọt biển?"
+			},
+			{
+				"text": "Tiếng thét là một quả bóng hơi xì ra. Sugden giữ mẩu bóng thật, và đưa tôi một mẩu cắt từ cái túi.",
+				"right": true,
+				"reply": "Thứ đồ chơi hội chợ người ta gọi là lợn giãy chết. Và người tráo nó là người của pháp luật."
+			},
+			{
+				"text": "Horbury giả tiếng thét, rồi cắt túi của chủ để đánh lạc hướng.",
+				"reply": "Lúc ấy Horbury đang ngồi trong rạp phim. Có người nhớ mặt."
+			}
+		],
+		"solved": "Tiếng thét là quả bóng hơi, bịt bằng chốt gỗ buộc vào dây. Sugden đã tráo vật Pilar nhặt được."
+	},
+	"Q5": {
+		"name": "Giờ chết thật",
+		"text": "Simeon chết lúc nào, và ai là người cuối cùng gặp ông?",
+		"opens": [
+			"Q3"
+		],
+		"needs": [
+			"Q1",
+			"Q2",
+			"Q3",
+			"st_hilda_truth",
+			"st_tressilian_visit",
+			"st_tressilian_doors"
+		],
+		"hints": [
+			{
+				"text": "Nếu tiếng đổ vỡ và tiếng thét đều là giả, thì 21:15 chẳng nói lên điều gì."
+			},
+			{
+				"until": "st_hilda_truth",
+				"text": "Hilda đứng ngay trước cửa mà không thấy ai đi ra. Vậy hung thủ đã đi từ trước đó."
+			},
+			{
+				"until": "st_tressilian_visit",
+				"text": "Trước bữa tối, Tressilian đã đưa một người khách lên phòng ông chủ."
+			},
+			{
+				"until": "st_tressilian_doors",
+				"text": "Sợi dây luồn qua cửa sổ phải có người đứng dưới vườn mà kéo. Vậy lúc 21:15 ai ở ngoài nhà? Hỏi người giữ cửa."
+			}
+		],
+		"options": [
+			{
+				"text": "Ông chết từ trước 21:15 khá lâu. Người cuối cùng gặp ông là thanh tra Sugden.",
+				"right": true,
+				"reply": "Khi cả nhà nghe tiếng thét, Simeon Lee đã chết hơn một giờ. Và lúc ấy, chỉ có một người đứng ngoài những cánh cửa cài then."
+			},
+			{
+				"text": "Ông chết lúc 21:15. Người cuối cùng gặp ông là Hilda.",
+				"reply": "Hilda gõ cửa mà không ai đáp. Lúc ấy bên trong đã im lặng từ lâu."
+			},
+			{
+				"text": "Ông chết khi mọi người đang phá cửa. Harry là kẻ ra tay.",
+				"reply": "Cả nhà cùng vào phòng một lúc. Ông đã nằm đó rồi."
+			}
+		],
+		"solved": "Simeon chết trước bữa tối, ngay sau 19:45. Người cuối cùng gặp ông là thanh tra Sugden. Lúc 21:15 mọi cửa đều cài then từ trong: chỉ mình ông ta đứng ngoài mà kéo dây."
+	}
+}

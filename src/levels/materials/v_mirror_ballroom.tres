@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://src/levels/materials/mirror.gdshader" id="e1"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/mirror_ballroom.png" id="e2"]
+
+
+[resource]
+shader = ExtResource("e1")
+shader_parameter/room_min = Vector3(7.3, 0, -1.6)
+shader_parameter/room_max = Vector3(17.9, 3.7, 8)
+shader_parameter/eye = Vector3(12.6, 1.85, 3.2)
+shader_parameter/facing = Vector3(0, 0, 1)
+shader_parameter/room_tex = ExtResource("e2")

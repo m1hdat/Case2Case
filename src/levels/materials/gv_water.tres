@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://src/levels/materials/water.gdshader" id="e1"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/sky_noise.png" id="e2"]
+
+
+[resource]
+shader = ExtResource("e1")
+shader_parameter/probe_origin = Vector3(0.7, -0.28, -37.5)
+shader_parameter/noise_tex = ExtResource("e2")

@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://src/levels/materials/manor.gdshader" id="e1"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/wall_gold.png" id="e2"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/wall_gold_n.png" id="e3"]
+
+
+[resource]
+shader = ExtResource("e1")
+shader_parameter/tint = Color(1.05, 1.0, 0.95, 1)
+shader_parameter/roughness = 0.6
+shader_parameter/metallic = 0.15
+shader_parameter/sheen = 0.5
+shader_parameter/use_light_tex = false
+shader_parameter/albedo_tex = ExtResource("e2")
+shader_parameter/normal_tex = ExtResource("e3")

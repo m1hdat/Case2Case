@@ -1,0 +1,199 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://src/ui/manor_theme.tres" id="1_manor_theme"]
+[ext_resource type="Script" path="res://src/ui/pause_view.gd" id="2_pause_view"]
+[ext_resource type="Texture2D" path="res://src/ui/art/blotter.webp" id="3_blotter"]
+[ext_resource type="Shader" path="res://src/ui/sepia_print.gdshader" id="4_sepia_print"]
+[ext_resource type="Texture2D" path="res://src/ui/art/watch.webp" id="5_watch"]
+[ext_resource type="Script" path="res://src/ui/watch_face.gd" id="6_watch_face"]
+[ext_resource type="Texture2D" path="res://src/ui/art/divider.png" id="7_divider"]
+[ext_resource type="PackedScene" path="res://src/ui/options_panel.tscn" id="8_options_panel"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1"]
+shader = ExtResource("4_sepia_print")
+
+[node name="PauseView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+theme = ExtResource("1_manor_theme")
+visible = false
+script = ExtResource("2_pause_view")
+mouse_filter = 0
+clip_contents = true
+
+[node name="Leather" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+expand_mode = 1
+texture = ExtResource("3_blotter")
+stretch_mode = 6
+
+[node name="Photo" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -590.0
+offset_top = -262.0
+offset_right = 26.0
+offset_bottom = 158.0
+mouse_filter = 2
+theme_type_variation = &"PhotoPanel"
+
+[node name="Box" type="VBoxContainer" parent="Photo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="Print" type="TextureRect" parent="Photo/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 3
+expand_mode = 1
+stretch_mode = 6
+material = SubResource("ShaderMaterial_1")
+
+[node name="Caption" type="Label" parent="Photo/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"HandLabel"
+
+[node name="Watch" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -166.0
+offset_top = -196.0
+offset_right = 202.0
+offset_bottom = 288.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+texture = ExtResource("5_watch")
+
+[node name="Face" type="Control" parent="Watch"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.59
+anchor_right = 0.5
+anchor_bottom = 0.59
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+script = ExtResource("6_watch_face")
+
+[node name="Column" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 240.0
+offset_top = 44.0
+offset_right = -40.0
+offset_bottom = -36.0
+mouse_filter = 2
+alignment = 1
+theme_override_constants/separation = 6
+
+[node name="Chapter" type="Label" parent="Column"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"HintLabel"
+
+[node name="Title" type="Label" parent="Column"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+autowrap_mode = 3
+theme_override_constants/line_spacing = -6
+theme_type_variation = &"NameLabel"
+
+[node name="Rule" type="TextureRect" parent="Column"]
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("7_divider")
+self_modulate = Color(0.86, 0.68, 0.38, 0.8)
+stretch_mode = 2
+
+[node name="Objective" type="Label" parent="Column"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+autowrap_mode = 3
+theme_type_variation = &"PieceTextLabel"
+
+[node name="Gap" type="Control" parent="Column"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 14)
+mouse_filter = 2
+
+[node name="ContinueButton" type="Button" parent="Column"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 64)
+text = "Điều tra tiếp"
+alignment = 0
+theme_type_variation = &"MenuLine"
+
+[node name="OptionsButton" type="Button" parent="Column"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 64)
+text = "Cài đặt"
+alignment = 0
+theme_type_variation = &"MenuLine"
+
+[node name="HomeButton" type="Button" parent="Column"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 64)
+text = "Lưu và rời vụ án"
+alignment = 0
+theme_type_variation = &"MenuLine"
+
+[node name="Options" parent="." instance=ExtResource("8_options_panel")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0

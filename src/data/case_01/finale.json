@@ -1,0 +1,569 @@
+{
+  "suspects": ["alfred", "lydia", "george", "magdalene", "david", "hilda", "harry", "stephen", "pilar", "sugden", "tressilian", "horbury"],
+  "opening": [
+    ["johnson:calm", "Mọi người đã đủ mặt, ông Poirot."],
+    ["P", "Thưa quý vị. Kẻ giết Simeon Lee đang ở trong phòng này."],
+    ["george:angry", "Vô lý! Tôi phản đối!"],
+    ["P", "Ngài cứ phản đối, thưa ngài. Còn tôi thì chứng minh."],
+    ["P", "Ai ở đây cũng có lý do. Vì tiền, vì nợ, vì một người mẹ. Tôi không hỏi ai muốn giết ông ấy. Tôi hỏi ai đã giết."],
+    ["harry:smile", "Vậy thì mời ông. Tôi cũng đang muốn biết mình có giết cha không đây."]
+  ],
+  "again": [
+    ["johnson:calm", "Mọi người vẫn ngồi đây cả, ông Poirot. Ta nói tiếp từ chỗ lúc nãy."]
+  ],
+  "steps": [
+    {
+      "id": "time",
+      "ask": "Simeon Lee chết lúc nào?",
+      "hint": "Tôi cần kết luận về giờ chết.",
+      "accept": ["Q5"],
+      "lines": [
+        ["P", "Không phải 21:15. Lúc ấy ông đã chết hơn một giờ rồi."],
+        ["harry:angry", "Nhưng cả nhà đều nghe thấy ông thét!"]
+      ],
+      "wrong": ["johnson:uneasy", "Ông Poirot, cái đó đâu có cho biết ông ấy chết lúc nào?"]
+    },
+    {
+      "id": "scream",
+      "ask": "Vậy tiếng thét lúc 21:15 là gì?",
+      "hint": "Tôi cần kết luận về tiếng thét.",
+      "accept": ["Q3"],
+      "lines": [
+        ["P", "Quý vị nghe thấy một quả bóng. Loại bán ở hội chợ, khi xì hơi thì rú lên như lợn bị chọc tiết."],
+        {
+          "who": "poirot",
+          "sound": "trap",
+          "text": "Kẻ ấy đứng dưới cửa sổ, kéo một sợi dây. Bàn ghế đổ, chốt bật ra, quả bóng thét."
+        },
+        ["pilar:shock", "Cái mẩu cao su! Là cái tôi đã nhặt!"]
+      ],
+      "wrong": ["lydia:uneasy", "Tôi không hiểu. Cái đó đâu có thét được, thưa ông?"]
+    },
+    {
+      "id": "door",
+      "ask": "Cửa khoá trái từ bên trong. Hắn ra bằng cách nào?",
+      "hint": "Tôi cần kết luận về ổ khoá.",
+      "accept": ["Q4"],
+      "lines": [
+        ["P", "Hắn đi ra bằng cửa, như mọi người. Rồi kẹp đầu chìa bằng một cái kìm, và xoay từ bên ngoài."],
+        ["stephen:uneasy", "Còn chúng tôi thì hì hục phá cái cửa ấy."]
+      ],
+      "wrong": ["alfred:sad", "Nhưng còn cánh cửa, ông Poirot? Cánh cửa khoá trái kia mà."]
+    },
+    {
+      "id": "diamonds",
+      "ask": "Còn những viên kim cương bị mất trộm?",
+      "hint": "Tôi cần kết luận về vụ trộm.",
+      "accept": ["Q6"],
+      "lines": [
+        ["P", "Chẳng có vụ trộm nào. Kim cương vẫn nằm ngoài hiên, giữa đám sỏi của bà Lydia."],
+        ["P", "Cả nhà không ai nghe Simeon nói mất gì. Chỉ có một người kể với tôi chuyện ấy. Một người thôi."]
+      ],
+      "wrong": ["magdalene:uneasy", "Thế còn kim cương thì sao? Ai lấy chúng?"]
+    },
+    {
+      "id": "culprit",
+      "kind": "suspect",
+      "ask": "Vậy thì ai đã giết Simeon Lee?",
+      "lines": [
+        ["P", "Kẻ giết Simeon Lee là {name}."]
+      ],
+      "before": [
+        ["P", "Đêm đầu tiên tới đây, tôi đã gặp một hồn ma: khuôn mặt Simeon Lee, trên một người đang sống."],
+        ["N", "Không ai nhúc nhích. Than trong lò đổ xuống một tiếng rất khẽ."]
+      ]
+    },
+    {
+      "id": "motive",
+      "ask": "Vì sao Sugden giết Simeon Lee?",
+      "hint": "Tôi cần kết luận về khuôn mặt của Simeon.",
+      "accept": ["Q7"],
+      "lines": [
+        ["P", "Hãy nhìn bức chân dung ngoài hành lang, rồi nhìn ông ấy. Cái mũi. Quai hàm. Cách ông ấy lấy tay vuốt cằm."],
+        ["P", "Simeon từng đưa tiền cho một cô gái rồi gả cô đi cho xong chuyện. Bà ấy có một người con trai."],
+        ["sugden:angry", "Mẹ tôi! Ông ta quẳng cho mẹ tôi một nắm tiền, rồi quên là có tôi trên đời!"],
+        ["sugden:angry", "Tôi đợi nửa đời người. Quỷ tha ma bắt ông ta đi! Tôi làm đấy, và tôi mừng là mình đã làm!"],
+        ["alfred:shock", "Một người em... Lạy Chúa tôi."],
+        ["harry:calm", "Vậy ra cha còn một đứa con nữa. Nó ngồi với chúng ta suốt mấy hôm nay."],
+        ["N", "Không ai nói gì. Ngoài hiên, gió thổi qua rặng thuỷ tùng."]
+      ],
+      "wrong": ["sugden:smile", "Thấy chưa, thưa đại tá. Ông ấy làm gì có lý do nào."],
+      "lead": [
+        ["johnson:uneasy", "Nhưng vì cớ gì chứ? Cậu ấy còn chẳng quen ông cụ!"]
+      ]
+    }
+  ],
+  "trials": {
+    "alfred": {
+      "reaction": [
+        ["alfred:shock", "Tôi ư? Cả đời tôi ở bên cha tôi. Ông... ông không thể nghĩ thế được."]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["harry:angry", "Nghe này. Tôi với Alfred chẳng ưa gì nhau, ai cũng biết. Nhưng lúc trên gác đổ ầm, anh ấy đang quát vào mặt tôi."]
+          ],
+          "replies": {
+            "st_alfred_family": [
+              ["harry:smile", "Di chúc à? Alfred mà ham tiền thì đã bỏ cái nhà này đi từ hai mươi năm trước rồi."]
+            ],
+            "st_harry_alibi|st_alfred_alibi": [
+              ["harry:calm", "Đấy, chính ông ghi lời chúng tôi còn gì. Cả nhà nghe thấy chúng tôi cãi nhau."]
+            ]
+          },
+          "otherwise": [
+            ["harry:calm", "Cái đó thì dính gì tới Alfred? Anh ấy ngồi ngay trước mặt tôi."]
+          ]
+        },
+        {
+          "lines": [
+            ["lydia:uneasy", "Ông vừa nói kẻ ấy kéo dây từ dưới vườn. Còn tôi thì chạy lên cầu thang ngay sau lưng chồng tôi."]
+          ],
+          "replies": {
+            "ev_pebbles": [
+              ["lydia:calm", "Ai trong nhà cũng biết mấy khu vườn của tôi, thưa ông. Cả khách nữa."]
+            ]
+          },
+          "otherwise": [
+            ["lydia:uneasy", "Chính ông vừa chứng minh là hắn đứng ngoài nhà. Sao giờ ông lại chỉ vào chồng tôi?"]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Cửa nẻo cài then từ bên trong cả, ông bạn ạ. Alfred ra vườn bằng lối nào?"]
+      ]
+    },
+    "lydia": {
+      "reaction": [
+        ["lydia:smile", "Động cơ thì tôi có thừa, tôi xin nhận. Còn gì nữa nào, thưa ông?"]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["tressilian:uneasy", "Thưa ông, lúc ấy tôi vào lấy khay cà phê. Bà chủ đang đứng bên cửa sổ phòng khách."]
+          ],
+          "replies": {
+            "st_tressilian_lydia": [
+              ["P", "Mắt ông kém. Ông chỉ thấy một cái váy, bên tấm màn."],
+              ["lydia:smile", "Thì tôi đang mặc nó mà, thưa ông."]
+            ]
+          },
+          "otherwise": [
+            ["tressilian:calm", "Tôi già rồi, nhưng bà chủ thì tôi không nhầm được, thưa ông."]
+          ]
+        },
+        {
+          "lines": [
+            ["alfred:angry", "Sao ông dám! Vợ tôi chịu đựng cha tôi bao nhiêu năm, chỉ vì tôi!"]
+          ],
+          "replies": {
+            "ev_pebbles": [
+              ["lydia:calm", "Nếu là tôi, tôi có đem giấu kim cương vào ngay khu vườn của mình không, thưa ông?"]
+            ]
+          },
+          "otherwise": [
+            ["alfred:angry", "Thế mà ông gọi là bằng chứng ư?"]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Bà ấy ở trong phòng khách. Còn sợi dây thì phải kéo từ dưới vườn. Chính ông nói thế, ông bạn."]
+      ]
+    },
+    "george": {
+      "reaction": [
+        ["george:angry", "Cái gì? Tôi là nghị sĩ Quốc hội! Tôi sẽ đưa chuyện này ra Bộ Nội vụ!"]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["magdalene:angry", "George ở trong phòng làm việc! Tôi canh cửa suốt, anh ấy có ra đâu!"]
+          ],
+          "replies": {
+            "st_george_truth": [
+              ["george:uneasy", "Tôi ngồi cân nhắc! Cân nhắc thì phạm tội gì?"]
+            ],
+            "ev_exchange": [
+              ["magdalene:uneasy", "Điện thoại dứt lúc 21:04, phải. Rồi anh ấy ngồi lì trong đó. Tôi đứng mỏi cả chân!"]
+            ]
+          },
+          "otherwise": [
+            ["magdalene:angry", "Thế thì sao? Anh ấy vẫn không hề ra khỏi phòng."]
+          ]
+        },
+        {
+          "lines": [
+            ["harry:smile", "George mà ra vườn giữa đêm đông ấy à? Anh ấy còn chẳng dám cãi cha một câu."]
+          ],
+          "replies": {
+            "st_alfred_family": [
+              ["george:uneasy", "Cha có doạ bớt tiền của tôi, nhưng... nhưng đó là chuyện trong nhà!"]
+            ]
+          },
+          "otherwise": [
+            ["harry:smile", "Thôi nào, ông Poirot. Ông nhìn anh ấy đi."]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Vợ ông ấy canh cửa phòng. Cửa ra vườn thì cài then. Không ổn rồi, ông bạn ạ."]
+      ]
+    },
+    "magdalene": {
+      "reaction": [
+        ["magdalene:shock", "Tôi? Không! George, anh nói gì đi chứ! Họ vu cho em kìa!"]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["george:angry", "Vợ tôi rất nhạy cảm, thưa ông! Cô ấy còn không dám nhìn vào căn phòng đó!"]
+          ],
+          "replies": {
+            "st_magdalene_truth": [
+              ["magdalene:uneasy", "Tôi nấp ở chỗ treo áo vì chuyện riêng! Chuyện riêng thôi!"]
+            ],
+            "st_magdalene_call": [
+              ["magdalene:angry", "Phải, tôi có nói dối! Nói dối chuyện điện thoại đâu phải là giết người!"]
+            ],
+            "ev_pebbles": [
+              ["magdalene:angry", "Tôi mà có chỗ kim cương ấy thì ông nghĩ tôi đem rải ra ngoài hiên à?"]
+            ]
+          },
+          "otherwise": [
+            ["george:angry", "Cái đó chẳng chứng minh được gì hết!"]
+          ]
+        },
+        {
+          "lines": [
+            ["hilda:calm", "Tôi đứng trước cửa phòng ông cụ khi tiếng thét tắt. Magdalene chạy lên gần như ngay sau đó."]
+          ],
+          "otherwise": [
+            ["hilda:calm", "Kéo dây dưới vườn, rồi vòng vào nhà, rồi chạy lên gác? Không kịp đâu, ông Poirot."]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Mà vào nhà bằng lối nào? Cửa nẻo đã cài then từ bên trong cả rồi."]
+      ]
+    },
+    "david": {
+      "reaction": [
+        ["david:sad", "Tôi đã từng muốn thế. Nhiều năm trời. Nhưng đêm ấy tôi chỉ chơi đàn thôi, thưa ông."]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["lydia:calm", "Tôi ở phòng bên. Tiếng đàn của David không hề ngừng, cho tới khi trên gác đổ ầm xuống."]
+          ],
+          "replies": {
+            "st_david_piano|st_hilda_truth": [
+              ["P", "Nghe tiếng đàn, thưa bà. Còn người chơi?"],
+              ["lydia:calm", "Hilda thì ở trên gác, cô Pilar đã thấy. Vậy ai chơi đàn, nếu không phải David?"]
+            ]
+          },
+          "otherwise": [
+            ["lydia:calm", "Nhưng không ai vừa chơi đàn vừa đứng dưới vườn được, ông Poirot."]
+          ]
+        },
+        {
+          "lines": [
+            ["hilda:calm", "Đêm qua anh ấy ngủ được, lần đầu tiên sau nhiều năm. Kẻ giết cha mình không ngủ như thế."]
+          ],
+          "replies": {
+            "st_alfred_family": [
+              ["david:sad", "Phải, ông ấy xúc phạm mẹ tôi. Tôi bỏ đi đánh đàn. Tôi chỉ biết làm có thế."]
+            ],
+            "st_david_truth": [
+              ["david:uneasy", "Tôi giấu chuyện Hilda rời phòng. Tôi sợ cho cô ấy, không phải cho tôi."]
+            ]
+          },
+          "otherwise": [
+            ["hilda:calm", "Không, ông Poirot. Không phải David."]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Một người đang ngồi bên đàn thì không kéo được sợi dây dưới vườn, ông bạn ạ."]
+      ]
+    },
+    "hilda": {
+      "reaction": [
+        ["hilda:calm", "Không, ông Poirot. Tôi không giết ông ấy."]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["david:uneasy", "Không phải cô ấy! Hilda lên đó chỉ để nói là chúng tôi sẽ đi!"]
+          ],
+          "replies": {
+            "st_hilda_alibi": [
+              ["hilda:sad", "Tôi đã nói dối ông, vì tôi sợ. Tôi xấu hổ về chuyện đó hơn ông tưởng."]
+            ],
+            "st_hilda_truth": [
+              ["hilda:calm", "Phải, tôi đứng trước cửa. Cửa khoá, còn đồ đạc thì đổ ở bên trong."]
+            ]
+          },
+          "otherwise": [
+            ["david:sad", "Tôi biết cô ấy. Cô ấy không làm chuyện đó."]
+          ]
+        },
+        {
+          "lines": [
+            ["pilar:uneasy", "Tôi thấy bà ấy mà! Bà ấy chỉ đứng gõ cửa. Rồi trong phòng đổ ầm ầm!"]
+          ],
+          "replies": {
+            "st_pilar_truth": [
+              ["pilar:uneasy", "Thì tôi nói thật với ông rồi đấy! Bà ấy đứng ngoài, cửa thì đóng!"]
+            ]
+          },
+          "otherwise": [
+            ["pilar:uneasy", "Bà ấy có chạm vào cái gì đâu! Tôi nấp ngay đó, tôi thấy hết!"]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Bà ấy đứng trên gác, còn sợi dây thì kéo từ dưới vườn. Hai chuyện ấy không đi với nhau được."]
+      ]
+    },
+    "harry": {
+      "reaction": [
+        ["harry:smile", "Đứa con phá gia! Dĩ nhiên rồi. Tôi cứ thắc mắc mãi sao ông chưa gọi tên tôi."]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["alfred:sad", "Tôi chẳng có lý do gì để bênh nó. Nhưng nó ở trong phòng ăn với tôi, thưa ông. Chúng tôi đang cãi nhau."]
+          ],
+          "replies": {
+            "st_harry_alibi|st_alfred_alibi": [
+              ["alfred:calm", "Hai lời khai khớp nhau, vì cả hai đều là thật."]
+            ],
+            "ob_harry|ev_gestures|ev_portrait|Q7": [
+              ["harry:smile", "Tôi giống cha tôi, thì đã sao? Con thì phải giống cha chứ."]
+            ]
+          },
+          "otherwise": [
+            ["alfred:sad", "Tôi không ưa nó, thưa ông. Nhưng nó ngồi ngay trước mặt tôi."]
+          ]
+        },
+        {
+          "lines": [
+            ["tressilian:calm", "Cậu Harry ăn nói bừa bãi, nhưng cậu ấy không ác, thưa ông. Tôi trông cậu ấy từ lúc còn bé xíu."]
+          ],
+          "otherwise": [
+            ["tressilian:uneasy", "Tôi thấy hai cậu chạy từ phòng ăn ra, thưa ông. Cả hai."]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Hai người chạy từ phòng ăn ra, quản gia trông thấy. Không ai trong họ ở dưới vườn cả, ông bạn ạ."]
+      ]
+    },
+    "stephen": {
+      "reaction": [
+        ["stephen:uneasy", "Tôi ư? Lúc ấy tôi ở trong phòng khiêu vũ. Tôi có giết ai đâu!"],
+        ["sugden:calm", "Để tôi còng tay luôn nhé, thưa đại tá."]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["tressilian:uneasy", "Cả phòng gia nhân nghe máy hát của ông Farr, thưa ông. Còn cửa nẻo thì tôi đã cài then hết."]
+          ],
+          "replies": {
+            "st_stephen_alibi": [
+              ["sugden:calm", "Máy hát thì nó tự chạy được, thưa đại tá."],
+              ["tressilian:calm", "Nhưng cửa thì không tự cài then được, thưa ông."]
+            ]
+          },
+          "otherwise": [
+            ["tressilian:uneasy", "Nhưng cửa nẻo cài từ bên trong cả, thưa ông. Ông Farr ra vườn bằng lối nào?"]
+          ]
+        },
+        {
+          "lines": [
+            ["pilar:uneasy", "Anh ấy chạy lên gần như trước mọi người! Anh ấy còn phá cửa nữa!"]
+          ],
+          "replies": {
+            "ev_telegram|st_stephen_name|st_stephen_grant|st_stephen_truth": [
+              ["stephen:calm", "Tôi mượn tên người khác, phải. Tôi tới để nhìn mặt cha tôi. Chỉ nhìn thôi."]
+            ],
+            "ev_gestures|ob_stephen|Q7": [
+              ["stephen:calm", "Tôi là con ông ấy, ông biết rồi. Nhưng đâu phải chỉ có mình tôi giống ông ấy."]
+            ]
+          },
+          "otherwise": [
+            ["pilar:shock", "Thế thì ai kéo dây dưới vườn? Anh ấy đâu có mọc cánh!"]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Gia nhân nghe máy hát, cửa thì cài then. Ông bạn ạ, lúc 21:15 cậu Farr ở trong nhà."]
+      ]
+    },
+    "pilar": {
+      "reaction": [
+        ["pilar:shock", "Không! Tôi không giết ông ấy! Tôi xin thề trước Đức Mẹ!"],
+        ["sugden:calm", "Tôi vẫn ngờ cô ta từ đầu, thưa đại tá."]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["stephen:uneasy", "Để cho cô ấy yên! Cô ấy nấp trong hốc tượng. Tôi chạy qua, thấy ba bóng trắng kia mà."]
+          ],
+          "replies": {
+            "st_pilar_name|ev_passport|ob_jennifer": [
+              ["pilar:uneasy", "Tôi nói dối về cái tên. Nhưng ông cụ tốt với tôi! Tôi thích ông cụ!"]
+            ],
+            "st_pilar_alibi|st_pilar_corridor": [
+              ["pilar:uneasy", "Tôi nói dối vì tôi sợ! Người nước ngoài thì ai mà tin!"]
+            ]
+          },
+          "otherwise": [
+            ["stephen:uneasy", "Nấp trên gác thì kéo dây dưới vườn bằng cách nào, hả ông?"]
+          ]
+        },
+        {
+          "lines": [
+            ["harry:angry", "Tôi về phe cô bé. Cháu tôi hay không cũng thế. Con bé không cắt cổ một ông già đâu."]
+          ],
+          "replies": {
+            "st_pilar_pickup|st_magdalene_pickup|ev_fake": [
+              ["pilar:uneasy", "Tôi nhặt cái mẩu ấy lên, chứ có vứt nó xuống đâu!"]
+            ],
+            "ev_ball": [
+              ["harry:angry", "Quả cầu đá ấy suýt rơi trúng đầu con bé! Nó tự gài bẫy mình chắc?"]
+            ]
+          },
+          "otherwise": [
+            ["lydia:calm", "Ông cụ chết trước khi sửa di chúc, cô ấy mất hết. Giết ông cụ thì được gì, thưa ông?"]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Cô ấy ở trên gác, và chẳng được lợi gì. Ta không bắt một cô gái chỉ vì cái tên giả được, ông bạn ạ."]
+      ]
+    },
+    "tressilian": {
+      "reaction": [
+        ["tressilian:shock", "Tôi... thưa ông? Tôi hầu ông chủ gần bốn mươi năm rồi."]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["lydia:uneasy", "Ông Poirot, xin ông. Tressilian bưng cái khay còn run tay."]
+          ],
+          "replies": {
+            "st_tressilian_doors": [
+              ["tressilian:calm", "Chính tay tôi cài then các cửa. Cài từ bên trong, thưa ông."]
+            ],
+            "st_tressilian_visit": [
+              ["tressilian:calm", "Tôi chỉ đưa khách lên, thưa ông. Lúc tôi quay xuống, ông chủ vẫn còn đang tiếp khách."]
+            ]
+          },
+          "otherwise": [
+            ["lydia:calm", "Không ai trong phòng này tin chuyện đó đâu, thưa ông."]
+          ]
+        },
+        {
+          "lines": [
+            ["alfred:angry", "Lúc trên gác đổ ầm, ông ấy đang bưng khay cà phê. Cả nhà trông thấy ông ấy trong sảnh."]
+          ],
+          "otherwise": [
+            ["alfred:angry", "Ông ấy như người trong nhà! Ông tìm người khác đi!"]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Một ông già run tay mà kéo đổ cả cái bàn gỗ dái ngựa? Thôi, ông bạn ạ."]
+      ]
+    },
+    "horbury": {
+      "reaction": [
+        ["horbury:shock", "Tôi ở trong rạp chiếu bóng, thưa ông. Tôi đã trình bày rồi."],
+        ["N", "Không ai lên tiếng bênh anh ta. Nhưng cũng không ai gật đầu."]
+      ],
+      "objections": [
+        {
+          "lines": [
+            ["johnson:calm", "Cô bạn gái và người bán vé đều nhớ mặt anh ta, ông bạn ạ. Chúng tôi đã hỏi rồi."]
+          ],
+          "replies": {
+            "st_horbury_call": [
+              ["horbury:uneasy", "Tôi có nghe lỏm, vâng. Nghe lỏm thì chưa ai bị treo cổ cả, thưa ông."]
+            ],
+            "ev_safe": [
+              ["horbury:uneasy", "Tôi không biết mã số két, thưa ông. Ông chủ không tin tôi đến thế đâu."]
+            ],
+            "st_horbury_cinema": [
+              ["johnson:calm", "Thì đấy. Lời anh ta đã được xác nhận."]
+            ]
+          },
+          "otherwise": [
+            ["johnson:uneasy", "Cái đó đâu có đưa anh ta ra khỏi rạp được."]
+          ]
+        },
+        {
+          "lines": [
+            ["tressilian:calm", "Tôi không ưa anh ta, thưa ông. Nhưng lúc anh ta ra khỏi nhà, trên gác ông chủ vẫn đang tiếp khách."]
+          ],
+          "otherwise": [
+            ["tressilian:calm", "Anh ta đi trước 20:00, thưa ông. Cả phòng gia nhân đều biết."]
+          ]
+        }
+      ],
+      "collapse": [
+        ["johnson:uneasy", "Không có anh ta thì vẫn còn kẻ kéo sợi dây, ông bạn ạ. Mà kẻ ấy thì không ở trong rạp."]
+      ]
+    },
+    "sugden": {
+      "reaction": [
+        ["N", "Cả phòng quay lại. Mặt Sugden trắng bệch."],
+        ["sugden:shock", "Ông mất trí rồi, thưa ông! Tôi ở ngoài nhà khi ông cụ bị giết kia mà!"]
+      ],
+      "objections": [
+        {
+          "lines": [],
+          "ask": "Sugden đứng ngoài bậc cửa lúc có tiếng thét. Vậy ông ta giết Simeon khi nào?",
+          "hint": "Tôi cần biết ai là người khách cuối cùng.",
+          "accept": ["st_tressilian_visit", "st_sugden_visit", "Q5"],
+          "reply": [
+            ["P", "Ông đứng ngoài nhà, đúng. Ngay dưới cửa sổ, sợi dây trong tay."],
+            ["P", "Còn Simeon thì đã chết từ trước 20:00. Sau khi ông xuống cầu thang, không ai thấy ông ấy còn sống nữa."],
+            ["tressilian:sad", "Chính tôi đưa ông ta lên... Chính tôi mở cửa cho ông ta, thưa ông."]
+          ],
+          "wrong": ["sugden:smile", "Cái đó thì liên quan gì tới tôi, thưa ông?"]
+        },
+        {
+          "lines": [
+            ["johnson:uneasy", "Khoan đã, ông Poirot! Cậu ấy nộp đủ vật chứng cho ta. Kẻ giết người nào lại làm thế?"]
+          ],
+          "ask": "Johnson tin Sugden. Vật chứng nào đã bị tráo?",
+          "hint": "Tôi cần thứ Sugden đưa ra không khớp với lời kể của người khác.",
+          "accept": ["ev_fake", "ev_sponge", "st_pilar_pickup", "Q3"],
+          "reply": [
+            ["P", "Cô Pilar nhặt được một mẩu cao su mỏng và nhăn. Ông ta lại đưa tôi một miếng dày, cắt từ túi bọt biển."],
+            ["pilar:shock", "Đúng rồi! Cái ấy đâu phải của tôi! Cái của tôi mỏng dính!"],
+            ["johnson:uneasy", "Sugden... cậu nói gì đi chứ."]
+          ],
+          "wrong": ["johnson:uneasy", "Tôi không thấy cái đó nói gì về Sugden cả, ông bạn ạ."]
+        }
+      ]
+    }
+  },
+  "answer": {
+    "ask": "Đáp lại {name} thế nào?",
+    "hint": "Chọn một mảnh trong sổ tay để đáp lời. Bấm Thôi nếu không có gì để đáp.",
+    "silent": [
+      ["P", "Tôi lật sổ tay. Không trang nào đáp được câu ấy.", "thought"]
+    ]
+  },
+  "wrong_end": [
+    ["N", "Người này rồi người khác đứng dậy. Không ai nhìn tôi."],
+    ["P", "Tôi nhìn thanh tra gập sổ lại, ngón tay vuốt dọc quai hàm. Và tôi hiểu mình đã sai.", "thought"]
+  ],
+  "lost_title": "Buộc tội sai",
+  "lost_text": "Không ai bị bắt đêm ấy. Sáng hôm sau mọi người thu xếp hành lý, và kẻ giết Simeon Lee bước ra khỏi Gorston Hall cùng với họ.",
+  "broken": [
+    ["johnson:uneasy", "Ông bạn, mọi người bắt đầu xì xào rồi. Ta ra ngoài một lát, rồi ông nói lại từ đầu nhé."]
+  ]
+}

@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://src/levels/materials/grounds.gdshader" id="e1"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/stone.png" id="e2"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/stone_n.png" id="e3"]
+
+
+[resource]
+shader = ExtResource("e1")
+shader_parameter/tint = Color(1, 0.95, 0.87, 1)
+shader_parameter/roughness = 0.75
+shader_parameter/metallic = 0
+shader_parameter/sheen = 0.3
+shader_parameter/use_light_tex = false
+shader_parameter/bake_range = 1.6
+shader_parameter/moon_gloss = 0.12
+shader_parameter/albedo_tex = ExtResource("e2")
+shader_parameter/normal_tex = ExtResource("e3")

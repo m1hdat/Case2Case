@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://src/levels/materials/ridge.gdshader" id="e1"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/yew.png" id="e2"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/sky_noise.png" id="e3"]
+
+
+[resource]
+shader = ExtResource("e1")
+shader_parameter/canopy_tex = ExtResource("e2")
+shader_parameter/noise_tex = ExtResource("e3")

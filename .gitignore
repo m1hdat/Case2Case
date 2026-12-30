@@ -1,0 +1,55 @@
+# Godot
+.godot/
+.import/
+*.translation
+export_credentials.cfg
+
+# Bản xuất
+build/
+*.apk
+*.aab
+*.idsig
+
+# Python (các tập lệnh dựng hình)
+__pycache__/
+*.pyc
+
+# Khoá và mật khẩu
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Hệ điều hành, trình soạn thảo
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# Bộ công cụ Claude Code Game Studios, chỉ dùng trên máy phát triển
+/.claude/
+/.github/
+/design/
+/docs/
+/production/
+/studio-tests/
+/.worktreeinclude
+/CHANGELOG.md
+/CLAUDE.md
+/CLAUDE.local.md
+/CONTRIBUTING.md
+/LICENSE
+/SECURITY.md
+/UPGRADING.md
+/project.yaml
+/project.local.yaml
+/src/CLAUDE.md
+/tests/CLAUDE.md
+/.scratch/

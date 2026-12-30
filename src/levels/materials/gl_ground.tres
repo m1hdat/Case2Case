@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://src/levels/materials/ground.gdshader" id="e1"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/grass.png" id="e2"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/grass_n.png" id="e3"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/gravel.png" id="e4"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/gravel_n.png" id="e5"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/forest_floor.png" id="e6"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/sky_noise.png" id="e7"]
+[ext_resource type="Texture2D" path="res://src/levels/textures/lightmap_grounds.png" id="e8"]
+
+
+[resource]
+shader = ExtResource("e1")
+shader_parameter/grass_tex = ExtResource("e2")
+shader_parameter/grass_normal = ExtResource("e3")
+shader_parameter/gravel_tex = ExtResource("e4")
+shader_parameter/gravel_normal = ExtResource("e5")
+shader_parameter/woods_tex = ExtResource("e6")
+shader_parameter/noise_tex = ExtResource("e7")
+shader_parameter/light_tex = ExtResource("e8")

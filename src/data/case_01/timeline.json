@@ -1,0 +1,21 @@
+[
+	{"time": "24/12, 15:30", "needs": ["st_alfred_family"], "text": "Simeon gọi cả nhà lên, bàn đổi di chúc và mắng từng người."},
+	{"time": "17:10", "needs": ["st_horbury_call"], "text": "Simeon nói chuyện điện thoại: trộm cắp, kim cương, không biết phải nghi ai."},
+	{"time": "17:10", "needs": ["ev_station_call"], "text": "Cuộc gọi ấy đi từ đồn cảnh sát Addlesfield. Simeon là người nghe máy."},
+	{"time": "19:45", "needs": ["st_tressilian_visit"], "text": "Sugden đến quyên tiền cho trại mồ côi. Tressilian đưa ông ta lên gặp Simeon."},
+	{"time": "Trước 20:00", "needs": ["Q5"], "text": "Simeon Lee bị giết."},
+	{"time": "Trước 20:00", "needs": ["st_horbury_cinema"], "text": "Horbury rời nhà đi xem phim."},
+	{"time": "20:59 - 21:04", "needs": ["ev_exchange"], "text": "George gọi điện về Westeringham."},
+	{"time": "21:04 - 21:15", "needs": ["st_george_truth"], "text": "George vẫn ở trong phòng làm việc. Ông nói là cân nhắc gọi thêm một cuộc."},
+	{"time": "21:04 - 21:15", "needs": ["st_magdalene_truth"], "text": "Magdalene nấp dưới gầm cầu thang, canh cửa phòng làm việc."},
+	{"time": "Khoảng 21:10", "needs": ["st_hilda_truth"], "text": "Hilda gõ cửa phòng Simeon. Không ai đáp."},
+	{"time": "Khoảng 21:12", "needs": ["st_pilar_truth"], "text": "Pilar thấy một phụ nữ trước cửa phòng Simeon, bèn nấp vào hốc tượng."},
+	{"time": "Ngay trước 21:15", "needs": ["st_tressilian_lydia"], "text": "Tressilian vào lấy khay cà phê, thấy Lydia bên cửa sổ phòng khách."},
+	{"time": "21:15", "needs": ["st_johnson_door"], "text": "Đồ đạc đổ. Tiếng thét. Harry và Stephen phá cửa."},
+	{"time": "21:15", "needs": ["Q3"], "text": "Sugden đứng dưới cửa sổ kéo dây: đồ đổ, quả bóng xì hơi."},
+	{"time": "Ngay sau đó", "needs": ["st_magdalene_pickup"], "text": "Pilar nhặt một vật nhỏ. Sugden bắt cô đưa lại."},
+	{"time": "25/12", "needs": ["ev_pebbles"], "text": "Tôi tìm thấy kim cương trong tiểu cảnh Biển Chết."},
+	{"time": "26/12", "needs": ["ev_scream_test"], "text": "Thử tiếng thét: phòng Pilar không nghe thấy gì."},
+	{"time": "27/12", "needs": ["st_pilar_balloon"], "text": "Quả bóng nổ. Pilar nhận ra thứ mình đã nhặt."},
+	{"time": "27/12", "needs": ["ev_ball"], "text": "Ai đó đặt quả cầu đá trên cửa phòng Pilar."}
+]

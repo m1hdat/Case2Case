@@ -1,0 +1,192 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://src/ui/manor_theme.tres" id="1_manor_theme"]
+[ext_resource type="Script" path="res://src/ui/story_view.gd" id="2_story_view"]
+[ext_resource type="Texture2D" path="res://src/ui/art/divider.png" id="3_divider"]
+[ext_resource type="PackedScene" path="res://src/ui/calendar_card.tscn" id="4_calendar_card"]
+
+[sub_resource type="Gradient" id="Gradient_1"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.022, 0.013, 0.01, 0, 0.022, 0.013, 0.01, 0.7, 0.022, 0.013, 0.01, 0.95)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2"]
+width = 64
+height = 64
+fill = 0
+fill_from = Vector2(0, 0)
+fill_to = Vector2(0, 1)
+gradient = SubResource("Gradient_1")
+
+[node name="StoryView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+visible = false
+theme = ExtResource("1_manor_theme")
+clip_contents = true
+script = ExtResource("2_story_view")
+
+[node name="Black" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+color = Color(0, 0, 0, 1)
+mouse_filter = 2
+
+[node name="PictureBack" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="PictureFront" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Shade" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0
+anchor_top = 0.46
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+mouse_filter = 2
+expand_mode = 1
+texture = SubResource("GradientTexture2D_2")
+
+[node name="Caption" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -510.0
+offset_top = -194.0
+offset_right = 510.0
+offset_bottom = -30.0
+mouse_filter = 2
+autowrap_mode = 3
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_type_variation = &"CaptionLabel"
+
+[node name="Card" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -590.0
+offset_top = -270.0
+offset_right = 590.0
+offset_bottom = 250.0
+mouse_filter = 2
+alignment = 1
+theme_override_constants/separation = 54
+
+[node name="Calendar" parent="Card" instance=ExtResource("4_calendar_card")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Words" type="VBoxContainer" parent="Card"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(620, 0)
+mouse_filter = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="Chapter" type="Label" parent="Card/Words"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"ChapterLabel"
+
+[node name="Title" type="Label" parent="Card/Words"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+theme_type_variation = &"BigTitleLabel"
+
+[node name="Rule" type="TextureRect" parent="Card/Words"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+custom_minimum_size = Vector2(0, 34)
+texture = ExtResource("3_divider")
+stretch_mode = 2
+self_modulate = Color(0.86, 0.68, 0.38, 1)
+
+[node name="SkipButton" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_left = -184.0
+offset_top = 24.0
+offset_right = -34.0
+offset_bottom = 86.0
+text = "Bỏ qua"
+
+[node name="RetryButton" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -108.0
+offset_right = 150.0
+offset_bottom = -42.0
+visible = false
+text = "Buộc tội lại"
