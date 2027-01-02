@@ -101,7 +101,7 @@ def back_stairs():
             pane(W0.at(0, 0, zb + .002), max(lob, xb - run), xb, 0, y - .03, 0, "wood", 3, (xb, 0, xb + run, y))
     box(W0, (x0, U - .3, za), (foot - run * n + .02, U, zb), "wood", .006); d = norm((-(foot - 14.6), U, 0)); rail = Fr((foot, .92, zb - .03), np.column_stack([d, np.cross((0, 0, 1), d) * (-1 if np.cross((0, 0, 1), d)[1] < 0 else 1), (0, 0, 0)])); rail.R[:, 2] = np.cross(rail.R[:, 0], rail.R[:, 1]); handrail(rail, (foot - lob) / (foot - 14.6) * math.hypot(foot - 14.6, U)); newel(W0.at(foot + .08, 0, zb - .03), 1.25); solid(W0, (lob, 0, zb - .06), (foot + .1, 2.6, zb + .02))
     L = math.hypot(foot - 14.6, U); q = Fr((foot, 1.0, za + .075), rail.R); tube(q, [(.05, 0, 0), (L - .1, 0, 0)], .024, "wood", 10, True); [tube(q.at(L * k), [(0, 0, 0), (0, -.06, 0), (0, -.08, -.07 * np.sign(rail.R[2, 2]))], .008, "brass", 6) for k in (.08, .3, .52, .74, .95)]
-    ramps.append([(xx, yy, zz) for zz in (za, zb) for xx, yy in ((foot + run, 0), (14.6, U), (14.6, 0))]); solid(W0, (x0 - .3, U - .3, za), (14.62, U, zb))
+    ramps.append([(xx, yy, zz) for zz in (za, zb) for xx, yy in ((foot + run, 0), (14.6, U), (14.6, 0))]); solid(W0, (x0 - .3, U - .3, za), (14.6, U, zb))
     # đồ ở chân cầu thang
     pegs(s.at(1.9), .8, ((-.5, "tweed", 1.05, 1), (.05, "wool", 1.0, -2), (.5, "leather", .95, 1))); [boot(s.at(1.3 + .16 * i + .05 * (i % 2), 0, .22, ry=4 * i), 1) for i in range(6)]; umbrella_stand(s.at(2.72, 0, .25)); broom(e.at(2.68, 0, .10), -5); bucket(e.at(2.5, 0, .34)); log_basket(e.at(.45, 0, .34)); sconce(N, 4.6, 2.35 + .6, 40); sconce(s, .75, 1.95, 26); sconce(N, .9, U + 1.75, 26); lantern_hook(W0.at(20.6, LOW, -.45), 60)
 

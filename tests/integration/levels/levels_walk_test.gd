@@ -67,3 +67,29 @@ func test_walk_every_person_and_clue_is_within_reach() -> void:
 			if clue.acts.has(act.id):
 				var reach: float = clue.get("reach", ClueSpot.DEFAULT_REACH)
 				expect(_is_near(places, ClueSpot.to_vector(clue.at), reach, EYE_HEIGHT), "%s: không với tới được \"%s\"" % [act.id, id])
+
+
+# Bản đồ ở trên dò từng ô nên không thấy gờ thấp vài phân; cầu thang phải thử bằng chính thân Poirot.
+func test_walk_back_stairs_can_be_climbed_and_descended() -> void:
+	var tree := Engine.get_main_loop() as SceneTree
+	var house := (load(HOUSE) as PackedScene).instantiate() as Mansion
+	var player := (load("res://src/player/player.tscn") as PackedScene).instantiate() as Player
+	tree.root.add_child(house)
+	tree.root.add_child(player)
+	await tree.physics_frame
+	await tree.physics_frame
+	await _walk(player, Vector3(20.7, 0.05, -2.5), 90.0)
+	expect(player.global_position.x < 14.2 and player.global_position.y > 3.9, "không lên hết cầu thang phụ: %s" % player.global_position)
+	await _walk(player, Vector3(13.2, 4.05, -2.5), -90.0)
+	expect(player.global_position.x > 20.2 and player.global_position.y < 0.1, "không xuống hết cầu thang phụ: %s" % player.global_position)
+	player.free()
+	house.free()
+
+
+# Đi thẳng theo một hướng đủ lâu để qua hết cầu thang.
+func _walk(player: Player, from: Vector3, yaw: float) -> void:
+	player.place(from, yaw)
+	player.move_input = Vector2.UP
+	for i in 300:
+		await (Engine.get_main_loop() as SceneTree).physics_frame
+	player.move_input = Vector2.ZERO
