@@ -1,7 +1,7 @@
 extends SceneTree
-## Chụp nửa căn phòng mà mỗi tấm gương soi thấy, để materials/mirror.gdshader phản chiếu lại.
+## Chụp cả căn phòng quanh một điểm cho mỗi khu có gương, để materials/mirror.gdshader phản chiếu lại.
 ## Chạy lại khi đổi đồ đạc hoặc nướng lại nhà: godot --path . -s res://src/levels/source/capture_mirror.gd, rồi mở Godot để nhập ảnh.
-## Ảnh trải theo góc: ngang là phương vị từ -90 đến 90 độ quanh hướng gương quay ra, dọc là từ đỉnh đầu xuống chân.
+## Ảnh trải theo góc: ngang là phương vị từ -180 đến 180 độ, giữa ảnh là hướng gương quay ra, dọc là từ đỉnh đầu xuống chân.
 
 const OUT := "res://src/levels/textures/mirror_%s.png"
 const POINTS := "res://src/levels/source/points.json"
@@ -52,7 +52,7 @@ func _run() -> void:
 		var side := forward.cross(Vector3.UP)
 		var faces: Array[Image] = []
 		var turns: Array[Basis] = []
-		for look: Vector3 in [forward, -side, side, Vector3.UP, Vector3.DOWN]:
+		for look: Vector3 in [forward, -forward, -side, side, Vector3.UP, Vector3.DOWN]:
 			camera.look_at_from_position(eye, eye + look, forward if absf(look.y) > 0.5 else Vector3.UP)
 			for i in 3:
 				await RenderingServer.frame_post_draw
@@ -64,11 +64,11 @@ func _run() -> void:
 
 
 func _unroll(faces: Array[Image], turns: Array[Basis], forward: Vector3, right: Vector3) -> Image:
-	var sheet := Image.create_empty(SIZE, SIZE, false, Image.FORMAT_RGB8)
+	var sheet := Image.create_empty(SIZE * 2, SIZE, false, Image.FORMAT_RGB8)
 	for y in SIZE:
 		var down := (y + 0.5) / SIZE * PI
-		for x in SIZE:
-			var turn := ((x + 0.5) / SIZE - 0.5) * PI
+		for x in SIZE * 2:
+			var turn := ((x + 0.5) / (SIZE * 2) - 0.5) * TAU
 			var ray := (right * sin(turn) + forward * cos(turn)) * sin(down) + Vector3.UP * cos(down)
 			var best := 0
 			var local := Vector3.ZERO
